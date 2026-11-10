@@ -1,0 +1,25 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and generated output
+node_modules/
+.next/
+.vinext/
+dist/
+build/
+coverage/
+.venv/
+__pycache__/
+*.pyc
+
+# Local runtime data and logs
+.cache/
+.local/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
