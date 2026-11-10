@@ -7,6 +7,7 @@ November 10, 2026. Covers the first implementation of issue #1.
 - TypeScript type checking passed.
 - Five Node tests passed, covering natural-language sample search, false substring matches, persistence round trips, malformed/future-version storage, sanitizing persisted records, and honest unmatched-idea responses.
 - Production Sites/Vinext build completed successfully. Vinext reported that automatic route classification is incomplete in this beta; the build itself succeeded.
+- Final preview logs exposed a decorative waveform hydration warning caused by floating-point style serialization. Waveform heights now use rounded integers so server and browser attributes agree.
 - Local HTTP response returned 200 and contained the application title and project content.
 
 ## Browser checks performed

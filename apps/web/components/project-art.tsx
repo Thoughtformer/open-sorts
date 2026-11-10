@@ -73,7 +73,7 @@ export function ProjectArt({ kind }: { kind: string }) {
               <i
                 key={i}
                 style={{
-                  height: `${15 + Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.3)) * 88}%`,
+                  height: `${Math.round(14 + Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.3)) * 80)}%`,
                 }}
               />
             ))}
