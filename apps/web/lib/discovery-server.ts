@@ -1,5 +1,6 @@
 import { categories, type Project, type SourceEvidence } from "./catalog.ts";
 import { findThumbnail } from "./thumbnails.ts";
+import { categorySearch, inferTaxonomy } from "./taxonomy.ts";
 
 export type SearchPage = {
   projects: Project[];
@@ -26,15 +27,6 @@ const stopWords = new Set(
     " ",
   ),
 );
-const categoryTerms: Record<string, string> = {
-  "Creative tools": "design",
-  "Music & media": "music",
-  "Everyday life": "self-hosted",
-  "Games & worlds": "game",
-  "Learning & research": "education",
-  "Business & community": "community",
-  "Data & maps": "data",
-};
 const repoPattern = /^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}\/[a-zA-Z0-9_.-]{1,100}$/;
 export function validRepo(repo: string) {
   return (
@@ -51,7 +43,12 @@ export function searchTerms(input: string) {
   if (words.includes("led")) return "led";
   return [...new Set(words)].slice(0, 6).join(" ");
 }
-export function buildQuery(input: string, category: string, license = "any") {
+export function buildQuery(
+  input: string,
+  category: string,
+  license = "any",
+  subcategory = "",
+) {
   if (input.length > 200 || !categories.includes(category))
     throw new DiscoveryError(
       400,
@@ -59,42 +56,29 @@ export function buildQuery(input: string, category: string, license = "any") {
     );
   if (!["any", "cc0-1.0", "mit", "apache-2.0", "gpl-3.0"].includes(license))
     throw new DiscoveryError(400, "Choose an available license filter.");
-  const terms = [searchTerms(input), categoryTerms[category]]
-    .filter(Boolean)
-    .join(" ");
+  let categoryTerms: string;
+  try {
+    categoryTerms = categorySearch(category, subcategory);
+  } catch {
+    throw new DiscoveryError(
+      400,
+      "Choose a subcategory within the selected category.",
+    );
+  }
+  const terms = [searchTerms(input), categoryTerms].filter(Boolean).join(" ");
   return {
     terms,
     query: `${terms ? terms + " in:name,description " : license === "any" ? "stars:>100 topic:self-hosted " : ""}is:public archived:false fork:false${license !== "any" ? ` license:${license}` : ""}`,
   };
 }
-export function classify(
-  repo: Record<string, unknown>,
-): Pick<Project, "category" | "art"> {
-  const words =
-    `${repo.name} ${repo.description} ${Array.isArray(repo.topics) ? repo.topics.join(" ") : ""}`.toLowerCase();
-  if (/\bled\b|lighting/.test(words))
-    return { category: "Everyday life", art: "lights" };
-  if (/\bgame\b|game-engine|godot|gaming/.test(words))
-    return { category: "Games & worlds", art: "game" };
-  if (/\b3d\b|blender|modeling/.test(words))
-    return { category: "Creative tools", art: "world" };
-  if (/photo|image-gallery|album/.test(words))
-    return { category: "Everyday life", art: "photos" };
-  if (/audio|music|sound|podcast/.test(words))
-    return { category: "Music & media", art: "audio" };
-  if (/media|video|movie|streaming/.test(words))
-    return { category: "Music & media", art: "media" };
-  if (/design|drawing|canvas|creative/.test(words))
-    return { category: "Creative tools", art: "design" };
-  if (/home|automation|sensor|iot/.test(words))
-    return { category: "Everyday life", art: "home" };
-  if (/education|learning|research|science/.test(words))
-    return { category: "Learning & research", art: "notes" };
-  if (/\bdata\b|\bmap\b|geographic/.test(words))
-    return { category: "Data & maps", art: "world" };
-  if (/community|business|crm|nonprofit/.test(words))
-    return { category: "Business & community", art: "notes" };
-  return { category: "Everyday life", art: "notes" };
+export function classify(repo: Record<string, unknown>) {
+  return inferTaxonomy(
+    typeof repo.name === "string" ? repo.name : "",
+    typeof repo.description === "string" ? repo.description : "",
+    Array.isArray(repo.topics)
+      ? repo.topics.filter((x): x is string => typeof x === "string")
+      : [],
+  );
 }
 function licenseName(value: unknown): string | null {
   if (!value || typeof value !== "object") return null;
@@ -275,6 +259,7 @@ export function createDiscoveryService({
       page = 1,
       license = "any",
       sort = "featured",
+      subcategory = "",
     ): Promise<SearchPage> {
       if (!Number.isInteger(page) || page < 1 || page > 10)
         throw new DiscoveryError(
@@ -283,7 +268,7 @@ export function createDiscoveryService({
         );
       if (!["featured", "stars", "updated"].includes(sort))
         throw new DiscoveryError(400, "Choose an available sort order.");
-      const query = buildQuery(input, category, license);
+      const query = buildQuery(input, category, license, subcategory);
       return cached(
         `search:${query.query}:${page}:${sort}`,
         300_000,

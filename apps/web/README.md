@@ -22,7 +22,8 @@ npm run build
 
 ## What works
 
-- Search public GitHub and GitLab projects, choose browsing topics, and load additional pages.
+- Search public GitHub and GitLab projects, browse 14 outcome categories plus three bonus areas and their subcategories, and load additional pages.
+- Cross-list projects by inferred goals, hide detected developer tools behind For tinkerers, and refine loaded matches by intent, platform clues, replacement claims, recent activity, and reviewed setup/skill states.
 - Sort by relevance, stars, recent activity, or the names already loaded. GitLab's default relevance order uses stars.
 - Filter GitHub's reported licenses, including a distinct CC0 filter. GitLab search does not report license information and disables this filter.
 - Keep a separate nine-project starter collection, with illustrated cards.

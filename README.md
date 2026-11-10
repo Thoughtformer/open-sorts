@@ -19,6 +19,7 @@ The catalog should feel expansive. A small initial set of supported execution en
 - [Product requirements](docs/product.md)
 - [Architecture and implementation sequence](docs/architecture.md)
 - [Build roadmap](docs/roadmap.md)
+- [Outcome-based categories and filtering](docs/discovery-taxonomy.md)
 
 ## Tracking and development
 

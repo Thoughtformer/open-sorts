@@ -20,8 +20,9 @@ export function createGitLabService({
       category = "Everything",
       page = 1,
       sort = "featured",
+      subcategory = "",
     ): Promise<SearchPage> {
-      const terms = buildQuery(input, category).terms;
+      const terms = buildQuery(input, category, "any", subcategory).terms;
       if (
         !Number.isInteger(page) ||
         page < 1 ||

@@ -6,6 +6,7 @@ import {
   type SourceEvidence,
 } from "./catalog.ts";
 import { safeThumbnailUrl } from "./thumbnails.ts";
+import { annotateProject } from "./taxonomy.ts";
 export const storageKey = "open-sauce-workspace-v1";
 export type Message = {
   id: string;
@@ -29,7 +30,7 @@ export const initialState: WorkspaceState = {
 };
 export function allProjects(state: WorkspaceState) {
   const byId = new Map(catalog.map((p) => [p.id, p]));
-  state.projects.forEach((p) => byId.set(p.id, p));
+  state.projects.forEach((p) => byId.set(p.id, annotateProject(p)));
   return [...byId.values()];
 }
 export function registerProjects(
@@ -116,7 +117,7 @@ function storedProject(value: unknown): Project | null {
     t.creditUrl.startsWith(source + "/blob/")
       ? { url: safeThumbnailUrl(t.url)!, creditUrl: t.creditUrl }
       : undefined;
-  return {
+  return annotateProject({
     id: p.id as string,
     repo: p.repo,
     source,
@@ -155,7 +156,7 @@ function storedProject(value: unknown): Project | null {
         : 0,
     ...(evidence ? { evidence } : {}),
     ...(thumbnail ? { thumbnail } : {}),
-  };
+  });
 }
 export function readState(raw: string | null): {
   state: WorkspaceState;

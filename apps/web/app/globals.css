@@ -2912,3 +2912,238 @@ dialog::backdrop {
   right: 12px;
   bottom: 12px;
 }
+/* Outcome browsing keeps the existing layout and visual tone. */
+.category-browser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 0 0 16px;
+  flex-wrap: wrap;
+}
+.category-browser > .outline-button {
+  font-size: 10px;
+  padding: 9px 12px;
+}
+.tinkerer-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  color: #526d44;
+  cursor: pointer;
+}
+.tinkerer-toggle > span {
+  font-size: 8px;
+  color: #819170;
+}
+.tinkerer-toggle input,
+.facet-check input {
+  accent-color: #3b5744;
+}
+.subcategory-row {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 14px;
+  background: #f0f3e8;
+  border: 1px solid #dfe7d5;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+.subcategory-row label {
+  font-size: 10px;
+  color: #5b754b;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.subcategory-row select {
+  border: 1px solid #dbe2d1;
+  border-radius: 5px;
+  padding: 7px;
+  background: #fffefa;
+  font-size: 10px;
+  max-width: 100%;
+}
+.subcategory-row p {
+  font-size: 10px;
+  color: #7a9068;
+  line-height: 1.7;
+}
+.facet-panel {
+  border: 1px solid #e1e5d9;
+  border-radius: 6px;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  background: #fffefa;
+}
+.facet-panel summary {
+  cursor: pointer;
+  font-size: 11px;
+  color: #526e43;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+.facet-panel summary:before {
+  content: "+";
+  margin-right: 8px;
+}
+.facet-panel[open] summary:before {
+  content: "−";
+}
+.facet-panel summary svg {
+  margin-left: auto;
+}
+.facet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 12px;
+}
+.facet-grid label {
+  font-size: 10px;
+  color: #657d55;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.facet-grid select,
+.facet-grid input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dfe5d5;
+  border-radius: 4px;
+  padding: 8px;
+  background: #fafcf6;
+  font-size: 10px;
+  color: #556e46;
+}
+.facet-grid label.facet-check {
+  flex-direction: row;
+  align-items: center;
+  line-height: 1.7;
+}
+.facet-panel > p {
+  font-size: 9px;
+  line-height: 1.8;
+  color: #849674;
+}
+.outcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 22px;
+}
+.outcome-grid > button {
+  text-align: left;
+  border: 1px solid #e0e5d7;
+  border-radius: 7px;
+  padding: 14px;
+  background: #f5f7ef;
+}
+.outcome-grid > button:hover {
+  background: #eaf0df;
+  border-color: #bfcfb0;
+}
+.outcome-grid strong {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.outcome-grid strong svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.outcome-grid span {
+  display: block;
+  font-size: 10px;
+  line-height: 1.8;
+  color: #7c906b;
+  margin: 7px 0;
+}
+.outcome-grid small {
+  font-size: 8px;
+  line-height: 1.7;
+  color: #8c9b7d;
+}
+.info-dialog:has(.outcome-grid) {
+  width: min(780px, calc(100vw - 30px));
+}
+.cross-listings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0;
+}
+.cross-listings button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: #eef3e5;
+  border: 1px solid #dfe7d3;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 9px;
+  color: #63814d;
+}
+.card-context {
+  font-size: 9px;
+  color: #879875;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+.card-context span + span:before {
+  content: "·";
+  margin-right: 5px;
+}
+.image-tag {
+  max-width: 72%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 900px) {
+  .facet-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tinkerer-toggle > span {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .outcome-grid,
+  .facet-grid {
+    grid-template-columns: 1fr;
+  }
+  .outcome-grid > button {
+    padding: 12px;
+  }
+  .subcategory-row label {
+    font-size: 9px;
+  }
+  .subcategory-row select {
+    font-size: 9px;
+  }
+  .category-browser {
+    gap: 10px;
+  }
+  .category-browser > .outline-button {
+    font-size: 9px;
+  }
+  .tinkerer-toggle {
+    font-size: 9px;
+  }
+}

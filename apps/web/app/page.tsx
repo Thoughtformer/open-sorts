@@ -33,6 +33,14 @@ import {
 import { ProjectArt } from "@/components/project-art";
 import { useDiscovery } from "@/hooks/use-discovery";
 import { ProjectVisual } from "@/components/project-visual";
+import {
+  taxonomy,
+  categoryByName,
+  matchesFacets,
+  matchesSubcategory,
+  licenseSummary,
+  type FacetFilters,
+} from "@/lib/taxonomy";
 type View = "explore" | "saved" | "workspace";
 
 export default function Home() {
@@ -47,7 +55,9 @@ export default function Home() {
     [sort, setSort] = useState("featured"),
     [prompt, setPrompt] = useState("");
   const [detail, setDetail] = useState<Project | null>(null),
-    [info, setInfo] = useState<"plans" | "about" | "reset" | null>(null),
+    [info, setInfo] = useState<
+      "plans" | "about" | "reset" | "categories" | null
+    >(null),
     [notice, setNotice] = useState("");
   const detailDialog = useRef<HTMLDialogElement>(null),
     infoDialog = useRef<HTMLDialogElement>(null),
@@ -60,6 +70,25 @@ export default function Home() {
     [previewsLoading, setPreviewsLoading] = useState(false);
   const attemptedPreviews = useRef(new Set<string>());
   const previewBusy = useRef(false);
+  const [subcategory, setSubcategory] = useState("");
+  const [intent, setIntent] = useState("remix");
+  const [facets, setFacets] = useState<FacetFilters>({
+    platform: "any",
+    effort: "any",
+    skill: "any",
+    recent: false,
+    replaces: "",
+    tinkerers: false,
+  });
+  const chosenCategory = categoryByName(category);
+  const visibleCategories = [
+    "Everything",
+    ...taxonomy.slice(0, 4).map((c) => c.name),
+    ...(category !== "Everything" &&
+    !taxonomy.slice(0, 4).some((c) => c.name === category)
+      ? [category]
+      : []),
+  ];
   const projects = allProjects(state);
   const discovery = useDiscovery(
     submittedQuery,
@@ -68,6 +97,7 @@ export default function Home() {
     source,
     license,
     sort === "name" ? "featured" : sort,
+    subcategory,
   );
   discovery.accept.current = (items) =>
     setState((s) => registerProjects(s, items));
@@ -91,10 +121,27 @@ export default function Home() {
       (p) =>
         ((view === "explore" && discoveryMode === "live") ||
           category === "Everything" ||
-          p.category === category) &&
-        (view !== "saved" || state.saved.includes(p.id)),
+          p.categoryIds?.includes(chosenCategory?.id ?? "")) &&
+        (view !== "saved" || state.saved.includes(p.id)) &&
+        matchesFacets(p, facets) &&
+        ((view === "explore" && discoveryMode === "live") ||
+          matchesSubcategory(p, category, subcategory)),
     )
-    .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name) : 0));
+    .sort((a, b) =>
+      sort === "name"
+        ? a.name.localeCompare(b.name)
+        : sort === "stars"
+          ? (b.stars ?? -1) - (a.stars ?? -1)
+          : sort === "updated"
+            ? (Date.parse(b.updatedAt ?? "") || 0) -
+              (Date.parse(a.updatedAt ?? "") || 0)
+            : 0,
+    );
+  function chooseCategory(name: string) {
+    setCategory(name);
+    setSubcategory("");
+    setInfo(null);
+  }
   useEffect(() => {
     setInspectionError("");
   }, [detail?.id]);
@@ -177,6 +224,7 @@ export default function Home() {
     setQuery(text.slice(0, 200));
     setSubmittedQuery(text.slice(0, 200));
     setCategory("Everything");
+    setSubcategory("");
     setDiscoveryMode("live");
     setView("explore");
   }
@@ -372,6 +420,7 @@ export default function Home() {
                 setView("explore");
                 setQuery("");
                 setCategory("Everything");
+                setSubcategory("");
               }}
             >
               Find your starting point <ArrowUpRight size={15} />
@@ -636,17 +685,183 @@ export default function Home() {
                   role="group"
                   aria-label="Project categories"
                 >
-                  {categories.map((c) => (
+                  {visibleCategories.map((c) => (
                     <button
                       aria-pressed={category === c}
                       className={`category ${category === c ? "selected" : ""}`}
-                      onClick={() => setCategory(c)}
+                      onClick={() => chooseCategory(c)}
                       key={c}
                     >
                       {c}
                     </button>
                   ))}
                 </div>
+                <div className="category-browser">
+                  <button
+                    className="outline-button"
+                    onClick={() => setInfo("categories")}
+                  >
+                    <Compass size={15} />
+                    Browse all 17 categories
+                  </button>
+                  <label className="tinkerer-toggle">
+                    <input
+                      type="checkbox"
+                      checked={facets.tinkerers}
+                      onChange={(e) =>
+                        setFacets((f) => ({
+                          ...f,
+                          tinkerers: e.target.checked,
+                        }))
+                      }
+                    />
+                    For tinkerers{" "}
+                    <span>Libraries, frameworks & developer tools</span>
+                  </label>
+                </div>
+                {chosenCategory && (
+                  <div className="subcategory-row">
+                    <label>
+                      Explore {chosenCategory.name}
+                      <select
+                        aria-label="Project subcategory"
+                        value={subcategory}
+                        onChange={(e) => setSubcategory(e.target.value)}
+                      >
+                        <option value="">All in this category</option>
+                        {chosenCategory.subcategories.map((s) => (
+                          <option key={s.id} value={s.id}>
+                            {s.name}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <p>{chosenCategory.description}</p>
+                  </div>
+                )}
+                <details className="facet-panel">
+                  <summary>
+                    Refine your discovery <SlidersHorizontal size={14} />
+                  </summary>
+                  <div className="facet-grid">
+                    <label>
+                      How you’ll use it
+                      <select
+                        aria-label="How you will use the project"
+                        value={intent}
+                        onChange={(e) => setIntent(e.target.value)}
+                      >
+                        <option value="remix">Customize or remix it</option>
+                        <option value="use">Just use it</option>
+                        <option value="contribute">Contribute to it</option>
+                      </select>
+                    </label>
+                    <label>
+                      Platform clues
+                      <select
+                        aria-label="Platform filter"
+                        value={facets.platform}
+                        onChange={(e) =>
+                          setFacets((f) => ({ ...f, platform: e.target.value }))
+                        }
+                      >
+                        <option value="any">Any / unknown</option>
+                        {[
+                          "Windows",
+                          "Mac",
+                          "Linux",
+                          "Web",
+                          "Mobile",
+                          "Hardware",
+                        ].map((x) => (
+                          <option key={x}>{x}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label>
+                      Effort to start
+                      <select
+                        aria-label="Starting effort filter"
+                        value={facets.effort}
+                        onChange={(e) =>
+                          setFacets((f) => ({ ...f, effort: e.target.value }))
+                        }
+                      >
+                        <option value="any">Any / not reviewed</option>
+                        <option value="unknown">Not reviewed yet</option>
+                        <option value="browser">
+                          Works in a browser · reviewed
+                        </option>
+                        <option value="install">
+                          One-click install · reviewed
+                        </option>
+                        <option value="setup">Needs setup · reviewed</option>
+                        <option value="server">
+                          Needs a server · reviewed
+                        </option>
+                      </select>
+                    </label>
+                    <label>
+                      Skill level
+                      <select
+                        aria-label="Skill level filter"
+                        value={facets.skill}
+                        onChange={(e) =>
+                          setFacets((f) => ({ ...f, skill: e.target.value }))
+                        }
+                      >
+                        <option value="any">Any / not reviewed</option>
+                        <option value="unknown">Not reviewed yet</option>
+                        <option value="beginner">Beginner · reviewed</option>
+                        <option value="hobbyist">Hobbyist · reviewed</option>
+                        <option value="pro">Pro · reviewed</option>
+                      </select>
+                    </label>
+                    <label>
+                      What would you like to replace?
+                      <input
+                        aria-label="Replacement filter"
+                        value={facets.replaces}
+                        onChange={(e) =>
+                          setFacets((f) => ({ ...f, replaces: e.target.value }))
+                        }
+                        placeholder="e.g. Photoshop or Notion"
+                        maxLength={80}
+                      />
+                    </label>
+                    <label className="facet-check">
+                      <input
+                        type="checkbox"
+                        checked={facets.recent}
+                        onChange={(e) =>
+                          setFacets((f) => ({ ...f, recent: e.target.checked }))
+                        }
+                      />
+                      Source activity in the past 90 days
+                    </label>
+                  </div>
+                  <p>
+                    These filters narrow loaded results. Platform clues and
+                    replacement claims come from metadata. Setup, skill,
+                    community health, and beginner-friendly documentation still
+                    need review.
+                  </p>
+                  <button
+                    className="text-button"
+                    onClick={() =>
+                      setFacets({
+                        platform: "any",
+                        effort: "any",
+                        skill: "any",
+                        recent: false,
+                        replaces: "",
+                        tinkerers: false,
+                      })
+                    }
+                  >
+                    Reset filters
+                  </button>
+                </details>
                 <div className="catalog-caption">
                   <span>
                     {results.length} starting point
@@ -760,6 +975,15 @@ export default function Home() {
                             <ArrowUpRight size={17} />
                           </div>
                           <p>{p.description}</p>
+                          <div className="card-context">
+                            <span>Setup needs review</span>
+                            {p.replaces?.length ? (
+                              <span>
+                                Alternative to{" "}
+                                {p.replaces.slice(0, 2).join(", ")} · reported
+                              </span>
+                            ) : null}
+                          </div>
                           <div className="project-provenance">
                             <span>
                               {p.origin === "gitlab"
@@ -777,9 +1001,21 @@ export default function Home() {
                             </span>
                             <button
                               className={`add-project ${state.selected.includes(p.id) ? "is-added" : ""}`}
-                              onClick={() => toggle(p.id, "selected")}
-                              aria-pressed={state.selected.includes(p.id)}
-                              aria-label={`${state.selected.includes(p.id) ? "Remove" : "Add"} ${p.name} ${state.selected.includes(p.id) ? "from" : "to"} workspace`}
+                              onClick={() =>
+                                intent === "remix"
+                                  ? toggle(p.id, "selected")
+                                  : setDetail(p)
+                              }
+                              aria-pressed={
+                                intent === "remix"
+                                  ? state.selected.includes(p.id)
+                                  : undefined
+                              }
+                              aria-label={
+                                intent === "remix"
+                                  ? `${state.selected.includes(p.id) ? "Remove" : "Add"} ${p.name} ${state.selected.includes(p.id) ? "from" : "to"} workspace`
+                                  : `Explore ${intent === "contribute" ? "contributing to " : ""}${p.name}`
+                              }
                             >
                               {state.selected.includes(p.id) ? (
                                 <Check size={16} />
@@ -787,9 +1023,13 @@ export default function Home() {
                                 <Plus size={16} />
                               )}
                               <span>
-                                {state.selected.includes(p.id)
-                                  ? "Added"
-                                  : "Add to idea"}
+                                {intent === "use"
+                                  ? "Explore project"
+                                  : intent === "contribute"
+                                    ? "Explore contributing"
+                                    : state.selected.includes(p.id)
+                                      ? "Added"
+                                      : "Add to idea"}
                               </span>
                             </button>
                           </div>
@@ -813,7 +1053,7 @@ export default function Home() {
                     <p>
                       {view === "saved" && !state.saved.length
                         ? "Use the bookmark on any project to save it here."
-                        : "Try a few specific words, like LED lights, photo library, or music. You can also save your idea in the workspace."}
+                        : "Try another search, load another page, or relax your filters. Some developer projects are hidden unless For tinkerers is on. Setup and skill ratings may still be unreviewed."}
                     </p>
                     <button
                       className="primary-button"
@@ -1192,6 +1432,24 @@ export default function Home() {
               </div>
               <h2 id="detail-title">{detail.title}</h2>
               <p className="detail-description">{detail.description}</p>
+              <div className="cross-listings">
+                {(detail.categoryIds ?? []).map((id) => {
+                  const c = taxonomy.find((c) => c.id === id);
+                  return c ? (
+                    <button
+                      key={id}
+                      onClick={() => {
+                        setDetail(null);
+                        chooseCategory(c.name);
+                        setView("explore");
+                      }}
+                    >
+                      {c.name}
+                      <ArrowUpRight size={12} />
+                    </button>
+                  ) : null;
+                })}
+              </div>
               {detail.origin && (
                 <p className="metadata-note">
                   Maintainer description ·{" "}
@@ -1229,6 +1487,26 @@ export default function Home() {
                   Source rights and compatibility must be reviewed before reuse.
                 </small>
                 <div className="source-facts">
+                  <span>
+                    License summary
+                    <strong>
+                      {licenseSummary(
+                        detail.evidence?.license ?? detail.license,
+                      )}
+                    </strong>
+                  </span>
+                  <span>
+                    Effort to start<strong>Not reviewed</strong>
+                  </span>
+                  <span>
+                    Skill level<strong>Not reviewed</strong>
+                  </span>
+                  {detail.platformHints?.length ? (
+                    <span>
+                      Platform clues · inferred
+                      <strong>{detail.platformHints.join(", ")}</strong>
+                    </span>
+                  ) : null}
                   <span>
                     Reported license{" "}
                     <strong>
@@ -1377,7 +1655,38 @@ export default function Home() {
         >
           <X size={20} />
         </button>
-        {info === "plans" ? (
+        {info === "categories" ? (
+          <>
+            <span className="eyebrow">FIND YOUR KIND OF POSSIBILITY</span>
+            <h2 id="info-title">What would you like to make?</h2>
+            <p>
+              Browse by your goal. Projects can belong in more than one place.
+            </p>
+            <div className="outcome-grid">
+              {taxonomy.map((c) => (
+                <button key={c.id} onClick={() => chooseCategory(c.name)}>
+                  <strong>
+                    {c.name}
+                    <ArrowUpRight size={15} />
+                  </strong>
+                  <span>{c.description}</span>
+                  <small>
+                    {c.subcategories
+                      .map((s) => s.name)
+                      .slice(0, 3)
+                      .join(" · ")}
+                  </small>
+                </button>
+              ))}
+            </div>
+            <button
+              className="text-button"
+              onClick={() => chooseCategory("Everything")}
+            >
+              Explore everything <ArrowUpRight size={14} />
+            </button>
+          </>
+        ) : info === "plans" ? (
           <>
             <span className="eyebrow">ROOM TO GROW</span>
             <h2 id="info-title">

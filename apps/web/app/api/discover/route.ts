@@ -26,6 +26,7 @@ export async function GET(request: Request) {
             params.get("category") ?? "Everything",
             Number(params.get("page") ?? "1"),
             sort,
+            params.get("subcategory") ?? "",
           )
         : await service.search(
             params.get("q") ?? "",
@@ -33,6 +34,7 @@ export async function GET(request: Request) {
             Number(params.get("page") ?? "1"),
             license,
             sort,
+            params.get("subcategory") ?? "",
           );
     return Response.json(result, {
       headers: { "Cache-Control": "private, max-age=60" },

@@ -6,6 +6,8 @@ People who want to create or adapt software through conversation, including peop
 
 ## Established requirements
 
+The approved browsing vocabulary and cross-cutting facets are recorded in [Discovery taxonomy](discovery-taxonomy.md): fourteen primary outcomes plus Free Assets, Weird & Experimental, and Accessibility & Utilities. Allow cross-listing and keep developer-focused tooling behind a For tinkerers option. Unknown setup, skill, platform support, and community quality must not become invented ratings.
+
 - Offer broad discovery across open-source projects rather than a narrow catalog of handpicked toys.
 - Present projects through accurate images, friendly descriptions, capabilities, and demonstrations where available.
 - Make the underlying source and attribution accessible without requiring repository terminology in the main experience.

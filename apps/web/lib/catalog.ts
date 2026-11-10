@@ -1,3 +1,4 @@
+import { taxonomy, annotateProject } from "./taxonomy.ts";
 export type Project = {
   id: string;
   name: string;
@@ -18,6 +19,13 @@ export type Project = {
   defaultBranch?: string;
   stars?: number;
   evidence?: SourceEvidence;
+  categoryIds?: string[];
+  developerOnly?: boolean;
+  platformHints?: string[];
+  replaces?: string[];
+  kind?: "software" | "library" | "assets" | "guide";
+  effort?: "browser" | "install" | "setup" | "server" | "unknown";
+  skillLevel?: "beginner" | "hobbyist" | "pro" | "unknown";
 };
 export type SourceEvidence = {
   revision: string;
@@ -27,17 +35,8 @@ export type SourceEvidence = {
   readmePath: string | null;
   readmeExcerpt: string | null;
 };
-export const categories = [
-  "Everything",
-  "Creative tools",
-  "Music & media",
-  "Everyday life",
-  "Games & worlds",
-  "Learning & research",
-  "Business & community",
-  "Data & maps",
-];
-export const catalog: Project[] = [
+export const categories = ["Everything", ...taxonomy.map((c) => c.name)];
+const starterProjects: Project[] = [
   {
     id: "wled",
     name: "WLED",
@@ -305,6 +304,7 @@ export const catalog: Project[] = [
       "Native 3D software; GPU, build, and asset requirements depend on the requested workflow.",
   },
 ];
+export const catalog: Project[] = starterProjects.map(annotateProject);
 export function findProjects(query: string): Project[] {
   const words =
     query

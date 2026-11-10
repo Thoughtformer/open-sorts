@@ -9,6 +9,7 @@ export function useDiscovery(
   source = "github",
   license = "any",
   sort = "featured",
+  subcategory = "",
 ) {
   const [data, setData] = useState<SearchPage | null>(null),
     [loading, setLoading] = useState(false),
@@ -33,6 +34,7 @@ export function useDiscovery(
         source,
         license,
         sort,
+        subcategory,
       });
       const response = await fetch(`/api/discover?${params}`, {
         signal: abort.signal,
@@ -88,7 +90,7 @@ export function useDiscovery(
     };
     // Query changes are submitted explicitly to conserve GitHub's search allowance.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [query, category, enabled, refresh, source, license, sort]);
+  }, [query, category, enabled, refresh, source, license, sort, subcategory]);
   return {
     data,
     loading,
