@@ -22,8 +22,8 @@ The catalog should feel expansive. A small initial set of supported execution en
 
 ## Tracking and development
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. Application setup commands will be documented once the first implementation selects a stack.
+Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. The first web workspace lives in [apps/web](apps/web/README.md), with local setup and verification commands there.
 
 ## Current status
 
-Product foundation only. No application, live catalog, provider integration, sandbox, billing, or deployment has been implemented. Suggested architecture and launch gates are proposals, not validated capabilities or financial forecasts.
+First interface prototype implemented with a sample catalog, project details, multi-project selection, browser-local conversation notes, bookmarks, and JSON export. Live discovery, AI editing, sandbox execution, accounts, and billing remain unimplemented. See the app README for current capabilities and limits.

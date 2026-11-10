@@ -24,4 +24,4 @@ Read README.md, docs/product.md, and docs/architecture.md before implementation.
 
 ## Current state
 
-This repository begins with product and architecture documents. No application stack or provider has been selected. See docs/roadmap.md for build order and GitHub Issues for current work.
+The first web interface is under apps/web using React, TypeScript, and the Sites Vinext starter. Read apps/web/README.md for setup and limits. The catalog and conversation currently use labeled sample data and deterministic matching. No inference provider or execution runtime is connected. See docs/roadmap.md for build order and GitHub Issues for current work.

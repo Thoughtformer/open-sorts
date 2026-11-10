@@ -1,6 +1,6 @@
 # Build roadmap
 
-Status: planning foundation. No application features are implemented yet.
+Status: first discovery and conversational interface implemented under apps/web. Catalog entries and conversation responses are explicitly labeled samples. Live discovery and AI execution remain future stages.
 
 ## 1. Discovery and creation workspace
 

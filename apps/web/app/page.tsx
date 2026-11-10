@@ -1,0 +1,1002 @@
+"use client";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import {
+  ArrowUp,
+  ArrowUpRight,
+  Search,
+  Plus,
+  X,
+  Check,
+  Compass,
+  Layers3,
+  Sparkles,
+  ArrowLeft,
+  ExternalLink,
+  Bookmark,
+  SlidersHorizontal,
+  ChevronDown,
+  Download,
+  Trash2,
+  CircleHelp,
+  Lightbulb,
+} from "lucide-react";
+import { catalog, categories, findProjects, type Project } from "@/lib/catalog";
+import {
+  initialState,
+  readState,
+  addMessage,
+  storageKey,
+  type WorkspaceState,
+} from "@/lib/workspace";
+import { ProjectArt } from "@/components/project-art";
+type View = "explore" | "saved" | "workspace";
+
+export default function Home() {
+  const [state, setState] = useState<WorkspaceState>(initialState),
+    [ready, setReady] = useState(false),
+    [warning, setWarning] = useState("");
+  const [view, setView] = useState<View>("explore"),
+    [query, setQuery] = useState(""),
+    [category, setCategory] = useState("Everything"),
+    [sort, setSort] = useState("featured"),
+    [prompt, setPrompt] = useState("");
+  const [detail, setDetail] = useState<Project | null>(null),
+    [info, setInfo] = useState<"plans" | "about" | "reset" | null>(null),
+    [notice, setNotice] = useState("");
+  const detailDialog = useRef<HTMLDialogElement>(null),
+    infoDialog = useRef<HTMLDialogElement>(null),
+    end = useRef<HTMLDivElement>(null),
+    composer = useRef<HTMLTextAreaElement>(null);
+  const selected = catalog.filter((p) => state.selected.includes(p.id));
+  const results = findProjects(query)
+    .filter(
+      (p) =>
+        (category === "Everything" || p.category === category) &&
+        (view !== "saved" || state.saved.includes(p.id)),
+    )
+    .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name) : 0));
+  useEffect(() => {
+    try {
+      const r = readState(localStorage.getItem(storageKey));
+      setState(r.state);
+      if (r.recovered)
+        setWarning(
+          "Your previous workspace could not be fully restored. You can keep working and export a new copy.",
+        );
+    } catch {
+      setWarning(
+        "Browser storage is unavailable. Export your work before leaving.",
+      );
+    }
+    setReady(true);
+  }, []);
+  useEffect(() => {
+    if (!ready) return;
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+    } catch {
+      setWarning(
+        "Your workspace could not be saved in this browser. Export it before leaving.",
+      );
+    }
+  }, [ready, state]);
+  useEffect(() => {
+    if (detail) detailDialog.current?.showModal();
+    else detailDialog.current?.close();
+  }, [detail]);
+  useEffect(() => {
+    if (info) infoDialog.current?.showModal();
+    else infoDialog.current?.close();
+  }, [info]);
+  useEffect(() => {
+    if (view === "workspace") end.current?.scrollIntoView({ block: "nearest" });
+  }, [state.messages, view]);
+  useEffect(() => {
+    if (!notice) return;
+    const t = setTimeout(() => setNotice(""), 3200);
+    return () => clearTimeout(t);
+  }, [notice]);
+  function toggle(id: string, key: "selected" | "saved") {
+    setState((s) => ({
+      ...s,
+      [key]: s[key].includes(id)
+        ? s[key].filter((x) => x !== id)
+        : [...s[key], id],
+    }));
+  }
+  function submit(event?: FormEvent, text = prompt) {
+    event?.preventDefault();
+    if (!text.trim() || !ready) return;
+    setState((s) => addMessage(s, text));
+    setPrompt("");
+    setView("workspace");
+  }
+  function openWorkspace() {
+    setView("workspace");
+    setTimeout(() => composer.current?.focus(), 0);
+  }
+  function exportNotes() {
+    const blob = new Blob(
+      [
+        JSON.stringify(
+          {
+            ...state,
+            exportedAt: new Date().toISOString(),
+            sources: selected.map((p) => ({ name: p.name, url: p.source })),
+            note: "Planning workspace only. No project source or generated application is included.",
+          },
+          null,
+          2,
+        ),
+      ],
+      { type: "application/json" },
+    );
+    const url = URL.createObjectURL(blob),
+      a = document.createElement("a");
+    a.href = url;
+    a.download = "open-sauce-workspace.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setNotice(
+      "Workspace exported with your ideas, selections, and source links.",
+    );
+  }
+
+  return (
+    <div className="app-shell">
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <aside className="sidebar">
+        <button
+          className="brand"
+          onClick={() => setView("explore")}
+          aria-label="Open Sauce home"
+        >
+          <span className="brand-symbol">
+            o<span>•</span>
+          </span>
+          <span>
+            open sauce<span className="brand-period">.</span>
+          </span>
+        </button>
+        <div className="sidebar-section">YOUR NEXT SOMETHING</div>
+        <nav aria-label="Main navigation">
+          <button
+            className={`nav-item ${view === "explore" ? "active" : ""}`}
+            onClick={() => setView("explore")}
+          >
+            <Compass size={19} />
+            Explore
+            <span className="nav-dot" />
+          </button>
+          <button
+            className={`nav-item ${view === "saved" ? "active" : ""}`}
+            onClick={() => setView("saved")}
+          >
+            <Bookmark size={19} />
+            Saved projects<span className="count">{state.saved.length}</span>
+          </button>
+          <button
+            className={`nav-item ${view === "workspace" ? "active" : ""}`}
+            onClick={openWorkspace}
+          >
+            <Layers3 size={19} />
+            My workspace
+            {selected.length > 0 && (
+              <span className="count">{selected.length}</span>
+            )}
+          </button>
+        </nav>
+        <div className="sidebar-projects">
+          <div className="sidebar-section">ON YOUR WORKBENCH</div>
+          {selected.length ? (
+            selected.slice(0, 5).map((p) => (
+              <button
+                className="mini-project"
+                key={p.id}
+                onClick={() => setDetail(p)}
+              >
+                <span className={`project-dot ${p.art}`} />
+                {p.name}
+                <ArrowUpRight size={13} />
+              </button>
+            ))
+          ) : (
+            <p>
+              Good ideas start somewhere.
+              <br />
+              Add a project that catches your eye.
+            </p>
+          )}
+        </div>
+        <div className="sidebar-bottom">
+          <div className="sidebar-note">
+            <Sparkles size={21} />
+            <strong>
+              A little inspiration.
+              <br />A lot of possibility.
+            </strong>
+            <p>
+              Start with what exists.
+              <br />
+              Make something that doesn’t.
+            </p>
+            <button
+              onClick={() => {
+                setView("explore");
+                setQuery("");
+                setCategory("Everything");
+              }}
+            >
+              Find your starting point <ArrowUpRight size={15} />
+            </button>
+          </div>
+          <button className="help-link" onClick={() => setInfo("about")}>
+            <CircleHelp size={17} />
+            How Open Sauce works
+          </button>
+          <div className="profile">
+            <span className="avatar">Y</span>
+            <div>
+              <strong>Your space</strong>
+              <small>Local prototype</small>
+            </div>
+            <button aria-label="View plans" onClick={() => setInfo("plans")}>
+              <ChevronDown size={16} />
+            </button>
+          </div>
+        </div>
+      </aside>
+      <div className="main-shell">
+        <header className="topbar">
+          <div className="breadcrumb">
+            Your ideas, with a head start <span>/</span>{" "}
+            <strong>
+              {view === "workspace"
+                ? "Workspace"
+                : view === "saved"
+                  ? "Saved projects"
+                  : "Explore"}
+            </strong>
+          </div>
+          <div className="top-actions">
+            <span className="prototype">
+              <i />
+              Prototype
+            </span>
+            <button
+              className="plain-button plans-button"
+              onClick={() => setInfo("plans")}
+            >
+              Plans <ArrowUpRight size={14} />
+            </button>
+          </div>
+        </header>
+        <main id="main">
+          {warning && (
+            <div className="storage-warning" role="status">
+              {warning}
+              <button onClick={exportNotes}>Export workspace</button>
+            </div>
+          )}
+          {view !== "workspace" ? (
+            <>
+              <section className="hero">
+                <div className="hero-copy">
+                  <div className="eyebrow">
+                    <span />
+                    OPEN POSSIBILITIES
+                  </div>
+                  <h1>
+                    {view === "saved" ? (
+                      <>
+                        A few things
+                        <br />
+                        worth <em>keeping.</em>
+                      </>
+                    ) : (
+                      <>
+                        You don’t have to
+                        <br />
+                        start from <em>scratch.</em>
+                      </>
+                    )}
+                  </h1>
+                  <p>
+                    {view === "saved"
+                      ? "Your collection of starting points. Pick one, or put a few together."
+                      : "An open world of software. A starting point for your idea.\nFind something you love. Make it something of your own."}
+                  </p>
+                </div>
+                <div className="hero-flower" aria-hidden="true">
+                  <svg viewBox="0 0 220 220">
+                    <path
+                      d="M110 20C140-14 160 39 150 57C195 32 218 76 184 98C233 111 202 158 170 148C183 194 133 214 115 177C94 220 50 193 61 158C16 179-6 130 36 114C-4 92 27 45 61 61C43 17 94-4 110 20Z"
+                      fill="currentColor"
+                    />
+                    <path
+                      d="M73 111c13 24 46 32 69 10M82 86l1 8m48-8 1 8"
+                      fill="none"
+                      stroke="#f9f6ef"
+                      strokeWidth="7"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                  <span>
+                    GOOD THINGS
+                    <br />
+                    START WITH A WHAT IF.
+                  </span>
+                </div>
+              </section>
+              <section className="idea-entry" aria-label="Start from an idea">
+                <span className="idea-icon">
+                  <Sparkles size={23} />
+                </span>
+                <div>
+                  <strong>Already have a what if?</strong>
+                  <span>
+                    Tell us what you want to make. Start from an idea, not a
+                    blank page.
+                  </span>
+                </div>
+                <button onClick={openWorkspace}>
+                  Start with an idea <ArrowUpRight size={17} />
+                </button>
+              </section>
+              <section
+                className="catalog-section"
+                aria-label="Project discovery"
+              >
+                <div className="section-heading">
+                  <div>
+                    <h2>
+                      {view === "saved"
+                        ? "Your saved projects"
+                        : "Find your next starting point"}
+                    </h2>
+                    <p>
+                      {view === "saved"
+                        ? "Saved in this browser. Ready whenever inspiration hits."
+                        : "Useful, playful, unexpected. There’s more out there than you think."}
+                    </p>
+                  </div>
+                  <span className="sample-label">
+                    Sample catalog · {catalog.length} projects
+                  </span>
+                </div>
+                <div className="search-row">
+                  <label className="search-box">
+                    <Search size={18} />
+                    <input
+                      value={query}
+                      onChange={(e) => setQuery(e.target.value)}
+                      placeholder="What would you like to make? Try music, photos, a smarter home…"
+                      aria-label="Search projects"
+                    />
+                    {query && (
+                      <button
+                        onClick={() => setQuery("")}
+                        aria-label="Clear search"
+                      >
+                        <X size={16} />
+                      </button>
+                    )}
+                  </label>
+                  <label className="sort-box">
+                    <SlidersHorizontal size={16} />
+                    <select
+                      aria-label="Sort projects"
+                      value={sort}
+                      onChange={(e) => setSort(e.target.value)}
+                    >
+                      <option value="featured">Featured</option>
+                      <option value="name">Name A–Z</option>
+                    </select>
+                  </label>
+                </div>
+                <div
+                  className="categories"
+                  role="group"
+                  aria-label="Project categories"
+                >
+                  {categories.map((c) => (
+                    <button
+                      aria-pressed={category === c}
+                      className={`category ${category === c ? "selected" : ""}`}
+                      onClick={() => setCategory(c)}
+                      key={c}
+                    >
+                      {c}
+                    </button>
+                  ))}
+                </div>
+                <div className="catalog-caption">
+                  <span>
+                    {results.length} starting point
+                    {results.length === 1 ? "" : "s"}
+                    {query ? ` for “${query}”` : " to explore"}
+                  </span>
+                  <span>Original illustrations · linked to real projects</span>
+                </div>
+                {results.length ? (
+                  <div className="project-grid">
+                    {results.map((p) => (
+                      <article className="project-card" key={p.id}>
+                        <div className="card-image">
+                          <button
+                            className="art-button"
+                            onClick={() => setDetail(p)}
+                            aria-label={`Explore ${p.name}`}
+                          >
+                            <ProjectArt kind={p.art} />
+                          </button>
+                          <button
+                            className={`save-button ${state.saved.includes(p.id) ? "saved" : ""}`}
+                            aria-pressed={state.saved.includes(p.id)}
+                            aria-label={`${state.saved.includes(p.id) ? "Unsave" : "Save"} ${p.name}`}
+                            onClick={() => toggle(p.id, "saved")}
+                          >
+                            <Bookmark
+                              size={17}
+                              fill={
+                                state.saved.includes(p.id)
+                                  ? "currentColor"
+                                  : "none"
+                              }
+                            />
+                          </button>
+                          <span className="image-tag">{p.category}</span>
+                        </div>
+                        <div className="card-body">
+                          <div className="card-title">
+                            <button onClick={() => setDetail(p)}>
+                              <h3>{p.title}</h3>
+                            </button>
+                            <ArrowUpRight size={17} />
+                          </div>
+                          <p>{p.description}</p>
+                          <div className="card-footer">
+                            <span>
+                              <span className={`project-dot ${p.art}`} />
+                              {p.name}
+                            </span>
+                            <button
+                              className={`add-project ${state.selected.includes(p.id) ? "is-added" : ""}`}
+                              onClick={() => toggle(p.id, "selected")}
+                              aria-pressed={state.selected.includes(p.id)}
+                              aria-label={`${state.selected.includes(p.id) ? "Remove" : "Add"} ${p.name} ${state.selected.includes(p.id) ? "from" : "to"} workspace`}
+                            >
+                              {state.selected.includes(p.id) ? (
+                                <Check size={16} />
+                              ) : (
+                                <Plus size={16} />
+                              )}
+                              <span>
+                                {state.selected.includes(p.id)
+                                  ? "Added"
+                                  : "Add to idea"}
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="empty-state">
+                    <Search size={28} />
+                    <h3>
+                      {view === "saved" && !state.saved.length
+                        ? "Keep something for later."
+                        : "Your idea might be bigger than this sample."}
+                    </h3>
+                    <p>
+                      {view === "saved" && !state.saved.length
+                        ? "Use the bookmark on any project to save it here."
+                        : "This prototype searches a small sample, not the full open-source world yet. Save your idea in the workspace."}
+                    </p>
+                    <button
+                      className="primary-button"
+                      onClick={() => {
+                        if (view === "saved" && !state.saved.length)
+                          setView("explore");
+                        else {
+                          setPrompt(query);
+                          openWorkspace();
+                        }
+                      }}
+                    >
+                      {view === "saved" && !state.saved.length
+                        ? "Explore projects"
+                        : "Take your idea to the workspace"}
+                      <ArrowUpRight size={16} />
+                    </button>
+                  </div>
+                )}
+                <div className="catalog-bottom">
+                  <span className="tiny-flower">✳</span>
+                  <h3>This is a starting point. Not the whole ocean.</h3>
+                  <p>
+                    Live discovery across the open-source world is coming.
+                    <br />
+                    For now, explore the sample and shape an idea.
+                  </p>
+                  <button className="text-button" onClick={openWorkspace}>
+                    What would you like to make? <ArrowUpRight size={16} />
+                  </button>
+                </div>
+              </section>
+            </>
+          ) : (
+            <section className="workspace">
+              <div className="workspace-header">
+                <div>
+                  <button
+                    className="back-link"
+                    onClick={() => setView("explore")}
+                  >
+                    <ArrowLeft size={15} />
+                    Back to exploring
+                  </button>
+                  <h1>
+                    Your next <em>something.</em>
+                  </h1>
+                  <p>
+                    Bring an idea. Borrow a starting point. See where it goes.
+                  </p>
+                </div>
+                <button className="outline-button" onClick={exportNotes}>
+                  <Download size={16} />
+                  Export notes
+                </button>
+              </div>
+              <div className="workspace-layout">
+                <div className="conversation">
+                  <div className="conversation-bar">
+                    <span>
+                      <Sparkles size={16} />
+                      Idea workspace
+                    </span>
+                    <span className="sample-label">Planning prototype</span>
+                  </div>
+                  <div
+                    className="messages"
+                    role="log"
+                    aria-label="Workspace conversation"
+                    aria-live="polite"
+                  >
+                    {!state.messages.length && (
+                      <div className="conversation-empty">
+                        <span className="conversation-mark">✳</span>
+                        <h2>
+                          What if you could
+                          <br />
+                          make it your own?
+                        </h2>
+                        <p>
+                          Describe something you wish existed, or select
+                          projects to bring together.
+                        </p>
+                        <div className="prompt-suggestions">
+                          {[
+                            "I want to build LED lighting software",
+                            "A private space for my family’s photos",
+                            "How could I combine my selected projects?",
+                          ].map((s) => (
+                            <button
+                              key={s}
+                              onClick={() => submit(undefined, s)}
+                            >
+                              {s}
+                              <ArrowUpRight size={15} />
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                    {state.messages.map((m) => (
+                      <div className={`message ${m.role}`} key={m.id}>
+                        {m.role === "assistant" && (
+                          <span className="message-label">
+                            <Sparkles size={14} />
+                            Workspace guide · sample matching, no AI connected
+                          </span>
+                        )}
+                        <p>{m.text}</p>
+                        {m.projectIds?.length ? (
+                          <div className="message-projects">
+                            {m.projectIds.map((id) => {
+                              const p = catalog.find((p) => p.id === id);
+                              return p ? (
+                                <button key={id} onClick={() => setDetail(p)}>
+                                  <span className={`project-dot ${p.art}`} />
+                                  {p.name}
+                                  <ArrowUpRight size={14} />
+                                </button>
+                              ) : null;
+                            })}
+                          </div>
+                        ) : null}
+                      </div>
+                    ))}
+                    <div ref={end} />
+                  </div>
+                  <form className="composer" onSubmit={submit}>
+                    <label className="sr-only" htmlFor="idea">
+                      Describe your idea or a change
+                    </label>
+                    <textarea
+                      id="idea"
+                      ref={composer}
+                      value={prompt}
+                      maxLength={6000}
+                      onChange={(e) => setPrompt(e.target.value)}
+                      placeholder="I want to make…"
+                      rows={3}
+                      onKeyDown={(e) => {
+                        if (
+                          e.key === "Enter" &&
+                          !e.shiftKey &&
+                          !e.nativeEvent.isComposing
+                        ) {
+                          e.preventDefault();
+                          submit();
+                        }
+                      }}
+                    />
+                    <div className="composer-footer">
+                      <span>
+                        {selected.length
+                          ? `${selected.length} project${selected.length === 1 ? "" : "s"} in your idea`
+                          : "Start anywhere. You can add projects later."}
+                      </span>
+                      <button
+                        type="submit"
+                        disabled={!ready || !prompt.trim()}
+                        aria-label="Send idea"
+                      >
+                        <ArrowUp size={19} />
+                      </button>
+                    </div>
+                  </form>
+                  <p className="workspace-disclosure">
+                    Ideas are saved in this browser. AI editing and project
+                    execution are not connected yet.
+                  </p>
+                </div>
+                <aside className="foundations">
+                  <div className="foundation-heading">
+                    <h2>
+                      Your starting points <span>{selected.length}</span>
+                    </h2>
+                    <Layers3 size={17} />
+                  </div>
+                  <p>
+                    One project is a foundation.
+                    <br />A few together could be something new.
+                  </p>
+                  {selected.length ? (
+                    selected.map((p) => (
+                      <div className="foundation-card" key={p.id}>
+                        <button
+                          className="foundation-art"
+                          onClick={() => setDetail(p)}
+                          aria-label={`View ${p.name}`}
+                        >
+                          <ProjectArt kind={p.art} />
+                        </button>
+                        <div>
+                          <button
+                            className="foundation-name"
+                            onClick={() => setDetail(p)}
+                          >
+                            {p.name}
+                          </button>
+                          <span>{p.category}</span>
+                        </div>
+                        <button
+                          className="icon-button"
+                          aria-label={`Remove ${p.name} from workspace`}
+                          onClick={() => toggle(p.id, "selected")}
+                        >
+                          <X size={15} />
+                        </button>
+                      </div>
+                    ))
+                  ) : (
+                    <div className="foundation-empty">
+                      <Plus size={24} />
+                      <strong>A little room for possibility.</strong>
+                      <p>
+                        Add projects while you explore. They’ll show up here.
+                      </p>
+                    </div>
+                  )}
+                  <button
+                    className="outline-button full-width"
+                    onClick={() => setView("explore")}
+                  >
+                    <Plus size={16} />
+                    Find a starting point
+                  </button>
+                  {selected.length > 1 && (
+                    <button
+                      className="primary-button full-width combine-button"
+                      onClick={() =>
+                        submit(
+                          undefined,
+                          "How could I combine these projects to make something new?",
+                        )
+                      }
+                    >
+                      <Sparkles size={16} />
+                      Explore this combination
+                    </button>
+                  )}
+                  <div className="readiness-note">
+                    <Lightbulb size={18} />
+                    <p>
+                      These projects need preparation before they can run here.
+                      Adding one saves a reference, not a running copy.
+                    </p>
+                  </div>
+                  {state.messages.length > 0 && (
+                    <button
+                      className="reset-button"
+                      onClick={() => setInfo("reset")}
+                    >
+                      <Trash2 size={14} />
+                      Clear conversation
+                    </button>
+                  )}
+                </aside>
+              </div>
+            </section>
+          )}
+        </main>
+        <footer className="page-footer">
+          <span>Built on open possibilities.</span>
+          <span>
+            Open Sauce <span className="footer-star">✳</span> Make it your own.
+          </span>
+        </footer>
+      </div>
+      {selected.length > 0 && view !== "workspace" && (
+        <div className="selection-tray">
+          <span className="tray-icon">
+            <Layers3 size={21} />
+          </span>
+          <div>
+            <strong>
+              {selected.length} starting point{selected.length === 1 ? "" : "s"}
+            </strong>
+            <span>
+              {selected
+                .slice(0, 3)
+                .map((p) => p.name)
+                .join(" + ")}
+              {selected.length > 3 ? ` + ${selected.length - 3} more` : ""}
+            </span>
+          </div>
+          <button className="primary-button" onClick={openWorkspace}>
+            {selected.length > 1 ? "Bring them together" : "Make it yours"}
+            <ArrowUpRight size={17} />
+          </button>
+          <button
+            className="icon-button"
+            aria-label="Clear project selections"
+            onClick={() => setState((s) => ({ ...s, selected: [] }))}
+          >
+            <X size={17} />
+          </button>
+        </div>
+      )}
+      <div role="status" className={`toast ${notice ? "visible" : ""}`}>
+        {notice}
+      </div>
+      <dialog
+        ref={detailDialog}
+        className="project-dialog"
+        onCancel={() => setDetail(null)}
+        onClick={(e) => {
+          if (e.target === e.currentTarget) setDetail(null);
+        }}
+        aria-labelledby="detail-title"
+      >
+        {detail && (
+          <>
+            <div className="detail-cover">
+              <ProjectArt kind={detail.art} />
+              <button
+                className="dialog-close"
+                aria-label="Close project details"
+                onClick={() => setDetail(null)}
+              >
+                <X size={20} />
+              </button>
+              <span className="illustration-label">
+                Illustration · not a product screenshot
+              </span>
+            </div>
+            <div className="detail-body">
+              <div className="eyebrow">
+                {detail.category} / {detail.name}
+              </div>
+              <h2 id="detail-title">{detail.title}</h2>
+              <p className="detail-description">{detail.description}</p>
+              <h3>A starting point for…</h3>
+              <ul>
+                {detail.possibilities.map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+              <div className="detail-warning">
+                <Lightbulb size={19} />
+                <div>
+                  <strong>Needs preparation</strong>
+                  <p>
+                    {detail.requirements} This prototype saves project
+                    references. It does not run or change this software yet.
+                  </p>
+                </div>
+              </div>
+              <div className="source-info">
+                <span>Original project</span>
+                <a
+                  href={detail.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {detail.repo}
+                  <ExternalLink size={14} />
+                </a>
+                <small>
+                  Source rights and compatibility must be reviewed before reuse.
+                </small>
+              </div>
+              <div className="detail-actions">
+                <button
+                  className="primary-button"
+                  onClick={() => {
+                    if (!state.selected.includes(detail.id))
+                      toggle(detail.id, "selected");
+                    setDetail(null);
+                    openWorkspace();
+                  }}
+                >
+                  Start an idea with {detail.name}
+                  <ArrowUpRight size={16} />
+                </button>
+                <button
+                  className="outline-button"
+                  onClick={() => toggle(detail.id, "saved")}
+                >
+                  <Bookmark size={16} />
+                  {state.saved.includes(detail.id) ? "Saved" : "Save for later"}
+                </button>
+              </div>
+            </div>
+          </>
+        )}
+      </dialog>
+      <dialog
+        ref={infoDialog}
+        className="info-dialog"
+        onCancel={() => setInfo(null)}
+        onClick={(e) => {
+          if (e.target === e.currentTarget) setInfo(null);
+        }}
+        aria-labelledby="info-title"
+      >
+        <button
+          className="dialog-close"
+          aria-label="Close dialog"
+          onClick={() => setInfo(null)}
+        >
+          <X size={20} />
+        </button>
+        {info === "plans" ? (
+          <>
+            <span className="eyebrow">ROOM TO GROW</span>
+            <h2 id="info-title">
+              Same possibilities.
+              <br />
+              Different ways to build.
+            </h2>
+            <p>
+              Planned tiers. Pricing, allowances, and provider connections are
+              not available in this prototype.
+            </p>
+            <div className="plan-list">
+              {[
+                [
+                  "Free",
+                  "A place to start",
+                  "Discovery and a daily allowance for supported changes.",
+                ],
+                [
+                  "Pro",
+                  "Keep the ideas coming",
+                  "Platform-funded AI and managed cloud workspaces with explicit usage budgets.",
+                ],
+                [
+                  "Dev / Connected",
+                  "Bring your own resources",
+                  "Our workflow and workspace, with supported external AI connections. Hosting is accounted for separately.",
+                ],
+              ].map(([name, title, body]) => (
+                <div key={name}>
+                  <span>{name}</span>
+                  <strong>{title}</strong>
+                  <p>{body}</p>
+                </div>
+              ))}
+            </div>
+          </>
+        ) : info === "reset" ? (
+          <>
+            <h2 id="info-title">Clear this conversation?</h2>
+            <p>
+              Your selected and saved projects will stay. Export your notes
+              first if you want to keep the conversation.
+            </p>
+            <div className="detail-actions">
+              <button className="outline-button" onClick={exportNotes}>
+                <Download size={16} />
+                Export notes
+              </button>
+              <button
+                className="primary-button"
+                onClick={() => {
+                  setState((s) => ({ ...s, messages: [] }));
+                  setInfo(null);
+                }}
+              >
+                Clear conversation
+              </button>
+            </div>
+          </>
+        ) : (
+          <>
+            <span className="eyebrow">A DIFFERENT STARTING POINT</span>
+            <h2 id="info-title">
+              Your idea.
+              <br />
+              An open world to build on.
+            </h2>
+            <p>
+              Explore existing software, choose a few foundations, and describe
+              what you want to make. Open Sauce is being built to handle the
+              development work around that conversation.
+            </p>
+            <ol className="how-list">
+              <li>
+                <strong>Find a spark.</strong> Browse or search this sample of
+                real open-source projects.
+              </li>
+              <li>
+                <strong>Bring it together.</strong> Add one or several projects
+                to your workspace.
+              </li>
+              <li>
+                <strong>Shape your idea.</strong> Save requests, follow sample
+                matches, and export your notes.
+              </li>
+            </ol>
+            <div className="detail-warning">
+              <Lightbulb size={18} />
+              <p>
+                This first version has browser-local saving and basic sample
+                matching. Live search, AI, code editing, cloud execution,
+                accounts, and billing are not connected. Avoid entering secrets
+                or private data.
+              </p>
+            </div>
+          </>
+        )}
+      </dialog>
+    </div>
+  );
+}
