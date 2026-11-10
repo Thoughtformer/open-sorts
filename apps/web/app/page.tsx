@@ -27,8 +27,12 @@ import {
   addMessage,
   storageKey,
   type WorkspaceState,
+  allProjects,
+  registerProjects,
 } from "@/lib/workspace";
 import { ProjectArt } from "@/components/project-art";
+import { useDiscovery } from "@/hooks/use-discovery";
+import { ProjectVisual } from "@/components/project-visual";
 type View = "explore" | "saved" | "workspace";
 
 export default function Home() {
@@ -37,6 +41,8 @@ export default function Home() {
     [warning, setWarning] = useState("");
   const [view, setView] = useState<View>("explore"),
     [query, setQuery] = useState(""),
+    [submittedQuery, setSubmittedQuery] = useState(""),
+    [discoveryMode, setDiscoveryMode] = useState<"live" | "collection">("live"),
     [category, setCategory] = useState("Everything"),
     [sort, setSort] = useState("featured"),
     [prompt, setPrompt] = useState("");
@@ -47,14 +53,60 @@ export default function Home() {
     infoDialog = useRef<HTMLDialogElement>(null),
     end = useRef<HTMLDivElement>(null),
     composer = useRef<HTMLTextAreaElement>(null);
-  const selected = catalog.filter((p) => state.selected.includes(p.id));
-  const results = findProjects(query)
+  const [inspecting, setInspecting] = useState(false),
+    [inspectionError, setInspectionError] = useState("");
+  const [source, setSource] = useState("github"),
+    [license, setLicense] = useState("any"),
+    [previewsLoading, setPreviewsLoading] = useState(false);
+  const attemptedPreviews = useRef(new Set<string>());
+  const previewBusy = useRef(false);
+  const projects = allProjects(state);
+  const discovery = useDiscovery(
+    submittedQuery,
+    category,
+    view === "explore" && discoveryMode === "live",
+    source,
+    license,
+    sort === "name" ? "featured" : sort,
+  );
+  discovery.accept.current = (items) =>
+    setState((s) => registerProjects(s, items));
+  const selected = projects.filter((p) => state.selected.includes(p.id));
+  const results = (
+    view === "saved"
+      ? projects.filter((p) =>
+          `${p.name} ${p.title} ${p.description}`
+            .toLowerCase()
+            .includes(query.toLowerCase()),
+        )
+      : discoveryMode === "live"
+        ? (discovery.data?.projects ?? []).map(
+            (p) => projects.find((x) => x.id === p.id) ?? p,
+          )
+        : findProjects(query).map(
+            (p) => projects.find((x) => x.id === p.id) ?? p,
+          )
+  )
     .filter(
       (p) =>
-        (category === "Everything" || p.category === category) &&
+        ((view === "explore" && discoveryMode === "live") ||
+          category === "Everything" ||
+          p.category === category) &&
         (view !== "saved" || state.saved.includes(p.id)),
     )
     .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name) : 0));
+  useEffect(() => {
+    setInspectionError("");
+  }, [detail?.id]);
+  useEffect(() => {
+    if (
+      discovery.data &&
+      view === "explore" &&
+      discoveryMode === "live" &&
+      source === "github"
+    )
+      void loadPreviews(true);
+  }, [discovery.data?.checkedAt, discovery.data?.page]);
   useEffect(() => {
     try {
       const r = readState(localStorage.getItem(storageKey));
@@ -97,6 +149,12 @@ export default function Home() {
     return () => clearTimeout(t);
   }, [notice]);
   function toggle(id: string, key: "selected" | "saved") {
+    if (!state[key].includes(id) && state[key].length >= 100) {
+      setNotice(
+        "This workspace can keep 100 projects in each collection. Export your notes or remove a project to make room.",
+      );
+      return;
+    }
     setState((s) => ({
       ...s,
       [key]: s[key].includes(id)
@@ -114,6 +172,93 @@ export default function Home() {
   function openWorkspace() {
     setView("workspace");
     setTimeout(() => composer.current?.focus(), 0);
+  }
+  function searchIdea(text: string) {
+    setQuery(text.slice(0, 200));
+    setSubmittedQuery(text.slice(0, 200));
+    setCategory("Everything");
+    setDiscoveryMode("live");
+    setView("explore");
+  }
+  async function loadPreviews(quiet = false) {
+    if (previewBusy.current) return;
+    const candidates = results
+      .filter(
+        (p) =>
+          p.origin !== "gitlab" &&
+          !p.thumbnail &&
+          !attemptedPreviews.current.has(p.id),
+      )
+      .slice(0, 3);
+    previewBusy.current = true;
+    setPreviewsLoading(true);
+    let found = 0;
+    for (const project of candidates) {
+      attemptedPreviews.current.add(project.id);
+      try {
+        const response = await fetch(
+          `/api/thumbnail?repo=${encodeURIComponent(project.repo)}`,
+        );
+        const payload = (await response.json()) as {
+          error?: string;
+          thumbnail?: Project["thumbnail"];
+        };
+        if (!response.ok) {
+          setNotice(
+            payload.error || "Project previews are resting. Try again later.",
+          );
+          break;
+        }
+        if (payload.thumbnail) {
+          found++;
+          setState((s) =>
+            registerProjects(s, [{ ...project, thumbnail: payload.thumbnail }]),
+          );
+        }
+      } catch {
+        setNotice("Preview images couldn’t be checked right now.");
+        break;
+      }
+    }
+    if (candidates.length && !quiet)
+      setNotice(
+        found
+          ? `Found ${found} project documentation preview${found === 1 ? "" : "s"}.`
+          : "No suitable preview was found in these project docs. Illustrations remain as fallbacks.",
+      );
+    previewBusy.current = false;
+    setPreviewsLoading(false);
+  }
+  async function inspectSource() {
+    if (!detail || inspecting) return;
+    const chosen = detail;
+    setInspecting(true);
+    setInspectionError("");
+    try {
+      const response = await fetch(
+        `/api/inspect?repo=${encodeURIComponent(chosen.repo)}`,
+      );
+      const payload = (await response.json()) as Project & { error?: string };
+      if (!response.ok)
+        throw new Error(payload.error || "Source inspection is unavailable.");
+      const enhanced = {
+        ...chosen,
+        evidence: payload.evidence,
+        license: payload.license,
+        defaultBranch: payload.defaultBranch,
+        thumbnail: payload.thumbnail ?? chosen.thumbnail,
+      };
+      setState((s) => registerProjects(s, [enhanced]));
+      setDetail((current) => (current?.id === chosen.id ? enhanced : current));
+    } catch (error) {
+      setInspectionError(
+        error instanceof Error
+          ? error.message
+          : "Source inspection couldn’t be reached.",
+      );
+    } finally {
+      setInspecting(false);
+    }
   }
   function exportNotes() {
     const blob = new Blob(
@@ -263,7 +408,7 @@ export default function Home() {
           <div className="top-actions">
             <span className="prototype">
               <i />
-              Prototype
+              Early access
             </span>
             <button
               className="plain-button plans-button"
@@ -363,27 +508,113 @@ export default function Home() {
                     </p>
                   </div>
                   <span className="sample-label">
-                    Sample catalog · {catalog.length} projects
+                    {view === "saved"
+                      ? "Your collection"
+                      : discoveryMode === "live"
+                        ? "Live project discovery"
+                        : "Starter collection · 9 projects"}
                   </span>
                 </div>
-                <div className="search-row">
+                {view === "explore" && (
+                  <div
+                    className="discovery-modes"
+                    role="group"
+                    aria-label="Discovery source"
+                  >
+                    <button
+                      aria-pressed={discoveryMode === "live"}
+                      onClick={() => setDiscoveryMode("live")}
+                    >
+                      Explore live projects <ArrowUpRight size={13} />
+                    </button>
+                    <button
+                      aria-pressed={discoveryMode === "collection"}
+                      onClick={() => setDiscoveryMode("collection")}
+                    >
+                      Starter collection
+                    </button>
+                    <span>Source rights and readiness need review.</span>
+                  </div>
+                )}
+                {view === "explore" && discoveryMode === "live" && (
+                  <div className="discovery-filters">
+                    <label>
+                      Look in
+                      <select
+                        aria-label="Project source"
+                        value={source}
+                        onChange={(e) => {
+                          setSource(e.target.value);
+                          setLicense("any");
+                        }}
+                      >
+                        <option value="github">GitHub</option>
+                        <option value="gitlab">GitLab</option>
+                      </select>
+                    </label>
+                    <label>
+                      Reported license
+                      <select
+                        aria-label="License filter"
+                        value={license}
+                        disabled={source !== "github"}
+                        onChange={(e) => setLicense(e.target.value)}
+                      >
+                        <option value="any">Any / unreviewed</option>
+                        <option value="cc0-1.0">
+                          CC0 public-domain dedication
+                        </option>
+                        <option value="mit">MIT</option>
+                        <option value="apache-2.0">Apache 2.0</option>
+                        <option value="gpl-3.0">GPL 3.0</option>
+                      </select>
+                    </label>
+                    <span>
+                      {source === "gitlab"
+                        ? "GitLab search does not report licenses. Review at source."
+                        : "Licenses are reported by GitHub, not approved for your intended use."}
+                    </span>
+                  </div>
+                )}
+                <form
+                  className="search-row"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    if (query === submittedQuery) discovery.retry();
+                    else setSubmittedQuery(query);
+                  }}
+                >
                   <label className="search-box">
                     <Search size={18} />
                     <input
                       value={query}
+                      maxLength={200}
                       onChange={(e) => setQuery(e.target.value)}
                       placeholder="What would you like to make? Try music, photos, a smarter home…"
                       aria-label="Search projects"
                     />
                     {query && (
                       <button
-                        onClick={() => setQuery("")}
+                        type="button"
+                        onClick={() => {
+                          setQuery("");
+                          setSubmittedQuery("");
+                        }}
                         aria-label="Clear search"
                       >
                         <X size={16} />
                       </button>
                     )}
                   </label>
+                  {view === "explore" && discoveryMode === "live" && (
+                    <button
+                      className="primary-button search-submit"
+                      type="submit"
+                      disabled={discovery.loading}
+                    >
+                      Search <Search size={14} />
+                    </button>
+                  )}
                   <label className="sort-box">
                     <SlidersHorizontal size={16} />
                     <select
@@ -391,11 +622,15 @@ export default function Home() {
                       value={sort}
                       onChange={(e) => setSort(e.target.value)}
                     >
-                      <option value="featured">Featured</option>
-                      <option value="name">Name A–Z</option>
+                      <option value="featured">
+                        {discoveryMode === "live" ? "Relevant" : "Featured"}
+                      </option>
+                      <option value="stars">Most starred</option>
+                      <option value="updated">Recently active</option>
+                      <option value="name">Name A–Z (loaded)</option>
                     </select>
                   </label>
-                </div>
+                </form>
                 <div
                   className="categories"
                   role="group"
@@ -416,10 +651,78 @@ export default function Home() {
                   <span>
                     {results.length} starting point
                     {results.length === 1 ? "" : "s"}
-                    {query ? ` for “${query}”` : " to explore"}
+                    {(discoveryMode === "live" ? submittedQuery : query)
+                      ? ` for “${discoveryMode === "live" ? submittedQuery : query}”`
+                      : " to explore"}
                   </span>
-                  <span>Original illustrations · linked to real projects</span>
+                  <span>
+                    {discoveryMode === "live" &&
+                    view === "explore" &&
+                    discovery.data
+                      ? discovery.data.totalIsEstimate
+                        ? "Public source results · illustrated fallbacks"
+                        : `${discovery.data.total.toLocaleString()} public matches · illustrated fallbacks`
+                      : "Original illustrations · linked to real projects"}
+                  </span>
                 </div>
+                {view === "explore" && discoveryMode === "live" && (
+                  <div
+                    className="discovery-status"
+                    role="status"
+                    aria-live="polite"
+                  >
+                    {discovery.loading ? (
+                      <span>Finding your next starting point…</span>
+                    ) : discovery.error ? (
+                      <div>
+                        <strong>{discovery.error}</strong>
+                        {discovery.error.startsWith("Sign in") && (
+                          <p>
+                            <a
+                              href="/signin-with-chatgpt?return_to=/"
+                              target="_top"
+                            >
+                              Sign in to continue discovery
+                            </a>
+                          </p>
+                        )}
+                        {discovery.retryAt && (
+                          <p>
+                            Try again after{" "}
+                            {new Date(discovery.retryAt).toLocaleTimeString(
+                              [],
+                              { hour: "numeric", minute: "2-digit" },
+                            )}
+                            . Saved projects and the starter collection are
+                            still available.
+                          </p>
+                        )}
+                        <button
+                          className="text-button"
+                          onClick={discovery.retry}
+                        >
+                          Try again <ArrowUpRight size={14} />
+                        </button>
+                      </div>
+                    ) : discovery.data?.incomplete ? (
+                      <span>
+                        The source returned partial results. Try a more specific
+                        search.
+                      </span>
+                    ) : discovery.data?.query ? (
+                      <span>
+                        Searching public project names and descriptions for “
+                        {discovery.data.query}”.
+                      </span>
+                    ) : (
+                      <span>
+                        {source === "github" && license === "any"
+                          ? "Start with community favorites in self-hosted software, or search for anything."
+                          : "Explore public projects from this source."}
+                      </span>
+                    )}
+                  </div>
+                )}
                 {results.length ? (
                   <div className="project-grid">
                     {results.map((p) => (
@@ -430,7 +733,7 @@ export default function Home() {
                             onClick={() => setDetail(p)}
                             aria-label={`Explore ${p.name}`}
                           >
-                            <ProjectArt kind={p.art} />
+                            <ProjectVisual project={p} />
                           </button>
                           <button
                             className={`save-button ${state.saved.includes(p.id) ? "saved" : ""}`}
@@ -457,6 +760,16 @@ export default function Home() {
                             <ArrowUpRight size={17} />
                           </div>
                           <p>{p.description}</p>
+                          <div className="project-provenance">
+                            <span>
+                              {p.origin === "gitlab"
+                                ? "GitLab"
+                                : p.origin === "github"
+                                  ? "GitHub"
+                                  : "Starter"}
+                            </span>
+                            <span>{p.license ?? "License unreviewed"}</span>
+                          </div>
                           <div className="card-footer">
                             <span>
                               <span className={`project-dot ${p.art}`} />
@@ -484,18 +797,23 @@ export default function Home() {
                       </article>
                     ))}
                   </div>
-                ) : (
+                ) : !discovery.loading &&
+                  !(
+                    view === "explore" &&
+                    discoveryMode === "live" &&
+                    discovery.error
+                  ) ? (
                   <div className="empty-state">
                     <Search size={28} />
                     <h3>
                       {view === "saved" && !state.saved.length
                         ? "Keep something for later."
-                        : "Your idea might be bigger than this sample."}
+                        : "A different search could be the start."}
                     </h3>
                     <p>
                       {view === "saved" && !state.saved.length
                         ? "Use the bookmark on any project to save it here."
-                        : "This prototype searches a small sample, not the full open-source world yet. Save your idea in the workspace."}
+                        : "Try a few specific words, like LED lights, photo library, or music. You can also save your idea in the workspace."}
                     </p>
                     <button
                       className="primary-button"
@@ -514,14 +832,57 @@ export default function Home() {
                       <ArrowUpRight size={16} />
                     </button>
                   </div>
+                ) : null}
+                {view === "explore" &&
+                  discoveryMode === "live" &&
+                  discovery.data?.hasMore && (
+                    <div className="load-more">
+                      <button
+                        className="outline-button"
+                        onClick={discovery.loadMore}
+                        disabled={discovery.loading}
+                      >
+                        {discovery.loading
+                          ? "Finding more…"
+                          : "Explore more projects"}
+                        <Plus size={15} />
+                      </button>
+                      <span>
+                        Page {discovery.data.page} · up to 10 pages per search
+                      </span>
+                    </div>
+                  )}
+                {results.some(
+                  (p) =>
+                    p.origin !== "gitlab" &&
+                    !p.thumbnail &&
+                    !attemptedPreviews.current.has(p.id),
+                ) && (
+                  <div className="preview-enrichment">
+                    <button
+                      className="text-button"
+                      onClick={() => void loadPreviews()}
+                      disabled={previewsLoading}
+                    >
+                      {previewsLoading
+                        ? "Looking for project images…"
+                        : "Find more documentation previews"}
+                      <ArrowUpRight size={14} />
+                    </button>
+                    <span>
+                      Checks three projects at a time. Missing images keep an
+                      illustrated fallback.
+                    </span>
+                  </div>
                 )}
                 <div className="catalog-bottom">
                   <span className="tiny-flower">✳</span>
-                  <h3>This is a starting point. Not the whole ocean.</h3>
+                  <h3>Your next idea is out there.</h3>
                   <p>
-                    Live discovery across the open-source world is coming.
+                    Discover public projects. Collect the pieces that inspire
+                    you.
                     <br />
-                    For now, explore the sample and shape an idea.
+                    Then tell us what you’d like to make your own.
                   </p>
                   <button className="text-button" onClick={openWorkspace}>
                     What would you like to make? <ArrowUpRight size={16} />
@@ -601,14 +962,22 @@ export default function Home() {
                         {m.role === "assistant" && (
                           <span className="message-label">
                             <Sparkles size={14} />
-                            Workspace guide · sample matching, no AI connected
+                            Workspace guide · no AI connected
                           </span>
                         )}
                         <p>{m.text}</p>
+                        {m.role === "user" && (
+                          <button
+                            className="text-button"
+                            onClick={() => searchIdea(m.text)}
+                          >
+                            Find foundations for this idea <Search size={14} />
+                          </button>
+                        )}
                         {m.projectIds?.length ? (
                           <div className="message-projects">
                             {m.projectIds.map((id) => {
-                              const p = catalog.find((p) => p.id === id);
+                              const p = projects.find((p) => p.id === id);
                               return p ? (
                                 <button key={id} onClick={() => setDetail(p)}>
                                   <span className={`project-dot ${p.art}`} />
@@ -808,7 +1177,7 @@ export default function Home() {
         {detail && (
           <>
             <div className="detail-cover">
-              <ProjectArt kind={detail.art} />
+              <ProjectVisual project={detail} />
               <button
                 className="dialog-close"
                 aria-label="Close project details"
@@ -816,9 +1185,6 @@ export default function Home() {
               >
                 <X size={20} />
               </button>
-              <span className="illustration-label">
-                Illustration · not a product screenshot
-              </span>
             </div>
             <div className="detail-body">
               <div className="eyebrow">
@@ -826,6 +1192,13 @@ export default function Home() {
               </div>
               <h2 id="detail-title">{detail.title}</h2>
               <p className="detail-description">{detail.description}</p>
+              {detail.origin && (
+                <p className="metadata-note">
+                  Maintainer description ·{" "}
+                  {detail.origin === "gitlab" ? "GitLab" : "GitHub"}. Browsing
+                  topic inferred from metadata.
+                </p>
+              )}
               <h3>A starting point for…</h3>
               <ul>
                 {detail.possibilities.map((x) => (
@@ -855,6 +1228,113 @@ export default function Home() {
                 <small>
                   Source rights and compatibility must be reviewed before reuse.
                 </small>
+                <div className="source-facts">
+                  <span>
+                    Reported license{" "}
+                    <strong>
+                      {detail.evidence?.license ??
+                        detail.license ??
+                        "Not identified"}
+                    </strong>
+                  </span>
+                  <span>
+                    Source{" "}
+                    <strong>
+                      {detail.origin === "gitlab" ? "GitLab" : "GitHub"}
+                    </strong>
+                  </span>
+                  {detail.updatedAt && (
+                    <span>
+                      Last activity{" "}
+                      <strong>{detail.updatedAt.slice(0, 10)}</strong>
+                    </span>
+                  )}
+                </div>
+                {detail.thumbnail && (
+                  <a
+                    className="thumbnail-credit"
+                    href={detail.thumbnail.creditUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Preview credit and original documentation{" "}
+                    <ExternalLink size={13} />
+                  </a>
+                )}
+                {detail.origin !== "gitlab" && (
+                  <button
+                    className="outline-button"
+                    onClick={inspectSource}
+                    disabled={inspecting}
+                  >
+                    {inspecting
+                      ? "Checking source snapshot…"
+                      : detail.evidence
+                        ? "Refresh source evidence"
+                        : "Check source snapshot & license"}
+                    <ExternalLink size={14} />
+                  </button>
+                )}
+                {inspectionError && (
+                  <p className="inspection-error" role="status">
+                    {inspectionError}
+                  </p>
+                )}
+                {detail.origin === "gitlab" && (
+                  <small>
+                    GitLab source pinning and preview extraction are not
+                    connected yet. Use the original project link to review its
+                    files and license.
+                  </small>
+                )}
+                {detail.evidence && (
+                  <div className="source-evidence">
+                    <strong>Source snapshot recorded</strong>
+                    <a
+                      href={`${detail.source}/tree/${detail.evidence.revision}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Revision {detail.evidence.revision.slice(0, 12)}{" "}
+                      <ExternalLink size={12} />
+                    </a>
+                    <small>
+                      Checked {detail.evidence.checkedAt.slice(0, 10)}. This
+                      records files and metadata; it does not establish
+                      compatibility or permission for your use.
+                    </small>
+                    {detail.evidence.licensePath ? (
+                      <a
+                        href={`${detail.source}/blob/${detail.evidence.revision}/${detail.evidence.licensePath.split("/").map(encodeURIComponent).join("/")}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Read license at this revision <ExternalLink size={12} />
+                      </a>
+                    ) : (
+                      <small>
+                        No license file was returned by GitHub’s license
+                        endpoint. Review the source manually.
+                      </small>
+                    )}
+                    {detail.evidence.readmePath && (
+                      <details>
+                        <summary>Read documentation excerpt</summary>
+                        <pre>
+                          {detail.evidence.readmeExcerpt ??
+                            "Documentation text was unavailable."}
+                        </pre>
+                        <a
+                          href={`${detail.source}/blob/${detail.evidence.revision}/${detail.evidence.readmePath.split("/").map(encodeURIComponent).join("/")}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Read full documentation <ExternalLink size={12} />
+                        </a>
+                      </details>
+                    )}
+                  </div>
+                )}
               </div>
               <div className="detail-actions">
                 <button
@@ -973,25 +1453,26 @@ export default function Home() {
             </p>
             <ol className="how-list">
               <li>
-                <strong>Find a spark.</strong> Browse or search this sample of
-                real open-source projects.
+                <strong>Find a spark.</strong> Browse live public projects or
+                explore the starter collection. Choose a source, topic, or
+                reported license.
               </li>
               <li>
                 <strong>Bring it together.</strong> Add one or several projects
                 to your workspace.
               </li>
               <li>
-                <strong>Shape your idea.</strong> Save requests, follow sample
-                matches, and export your notes.
+                <strong>Shape your idea.</strong> Save requests, find
+                foundations, and export your notes.
               </li>
             </ol>
             <div className="detail-warning">
               <Lightbulb size={18} />
               <p>
-                This first version has browser-local saving and basic sample
-                matching. Live search, AI, code editing, cloud execution,
-                accounts, and billing are not connected. Avoid entering secrets
-                or private data.
+                This version has live public discovery and browser-local saving.
+                The workspace guide uses templates. AI, code editing, cloud
+                execution, accounts, and billing are not connected. Avoid
+                entering secrets or private data.
               </p>
             </div>
           </>

@@ -10,6 +10,22 @@ export type Project = {
   keywords: string[];
   possibilities: string[];
   requirements: string;
+  origin?: "github" | "gitlab";
+  thumbnail?: { url: string; creditUrl: string };
+  license?: string | null;
+  updatedAt?: string;
+  discoveredAt?: string;
+  defaultBranch?: string;
+  stars?: number;
+  evidence?: SourceEvidence;
+};
+export type SourceEvidence = {
+  revision: string;
+  checkedAt: string;
+  license: string | null;
+  licensePath: string | null;
+  readmePath: string | null;
+  readmeExcerpt: string | null;
 };
 export const categories = [
   "Everything",
@@ -17,6 +33,9 @@ export const categories = [
   "Music & media",
   "Everyday life",
   "Games & worlds",
+  "Learning & research",
+  "Business & community",
+  "Data & maps",
 ];
 export const catalog: Project[] = [
   {

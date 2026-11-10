@@ -26,4 +26,4 @@ Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for the 
 
 ## Current status
 
-First interface prototype implemented with a sample catalog, project details, multi-project selection, browser-local conversation notes, bookmarks, and JSON export. Live discovery, AI editing, sandbox execution, accounts, and billing remain unimplemented. See the app README for current capabilities and limits.
+The workspace now includes live public GitHub and GitLab discovery, browsing topics, sorting, GitHub license filters, source-linked details, GitHub source snapshots and documentation previews, multi-project selection, browser-local notes, bookmarks, and JSON export. A starter collection remains available. AI editing, sandbox execution, user workspace accounts, and billing remain unimplemented. See the app README for current capabilities and limits.

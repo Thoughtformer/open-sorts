@@ -32,7 +32,7 @@ test("saved selections and conversation survive a round trip", () => {
   assert.match(state.messages[1].text, /has not inspected/);
 });
 test("corrupt or future-version storage recovers without crashing", () => {
-  for (const raw of ["{broken", "null", '{"version":2}', '{"version":1}']) {
+  for (const raw of ["{broken", "null", '{"version":3}', '{"version":1}']) {
     const restored = readState(raw);
     assert.equal(restored.recovered, true);
     assert.deepEqual(restored.state, initialState);
