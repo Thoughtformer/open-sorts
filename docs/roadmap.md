@@ -1,6 +1,6 @@
 # Build roadmap
 
-Status: planning foundation. No application features are implemented yet.
+Status: a discovery and browsing prototype is under review in pull request #7 on the codex/discovery-workspace branch. The default branch is documentation-only pending that merge. Later execution and commercial stages remain proposals.
 
 ## 1. Discovery and creation workspace
 
@@ -34,4 +34,4 @@ Done when each advertised connector works end to end and distinguishes AI allowa
 
 ## Tracking
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for actionable work. Early issue order follows these stages. Keep acceptance criteria and verification evidence with each implementation change.
+Use [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues) for actionable work. Early issue order follows these stages. Keep acceptance criteria and verification evidence with each implementation change.

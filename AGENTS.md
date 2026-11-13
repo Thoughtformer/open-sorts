@@ -1,4 +1,4 @@
-# Working on Open Sauce
+# Working on OpenSorts
 
 Read README.md, docs/product.md, and docs/architecture.md before implementation. The product requirements reflect an established conversation; do not reopen settled requirements without a concrete conflict.
 
@@ -24,4 +24,4 @@ Read README.md, docs/product.md, and docs/architecture.md before implementation.
 
 ## Current state
 
-This repository begins with product and architecture documents. No application stack or provider has been selected. See docs/roadmap.md for build order and GitHub Issues for current work.
+The default branch currently contains project documentation. A working discovery UI and live read-only GitHub/GitLab retrieval are under review in pull request #7 on codex/discovery-workspace. Read that branch's app README for implemented behavior and evidence. No AI inference provider or isolated code-execution runtime is connected. See docs/roadmap.md and GitHub Issues for next work.

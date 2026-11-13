@@ -1,6 +1,6 @@
-# Open Sauce
+# OpenSorts
 
-Working name for a consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
+An early-stage consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
 
 ## Product promise
 
@@ -22,8 +22,8 @@ The catalog should feel expansive. A small initial set of supported execution en
 
 ## Tracking and development
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. Application setup commands will be documented once the first implementation selects a stack.
+Use [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. Application setup commands will be documented once the first implementation selects a stack.
 
 ## Current status
 
-Product foundation only. No application, live catalog, provider integration, sandbox, billing, or deployment has been implemented. Suggested architecture and launch gates are proposals, not validated capabilities or financial forecasts.
+This default branch holds the product foundation. A working discovery and browsing prototype is being developed in [pull request #7](https://github.com/Thoughtformer/open-sorts/pull/7), which includes live public GitHub and GitLab retrieval, an interface for browsing and refining projects, browser-local workspaces, and documented development checks. That implementation has not yet been merged into this branch. AI code editing, isolated execution, user accounts, and billing are not implemented; product plans and launch gates are not validated capabilities or financial forecasts.
