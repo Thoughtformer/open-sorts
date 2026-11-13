@@ -1,6 +1,6 @@
-# Open Sauce
+# OpenSorts
 
-Working name for a consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
+An early-stage consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
 
 ## Product promise
 
@@ -23,7 +23,7 @@ The catalog should feel expansive. A small initial set of supported execution en
 
 ## Tracking and development
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. The first web workspace lives in [apps/web](apps/web/README.md), with local setup and verification commands there.
+Use [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. The first web workspace lives in [apps/web](apps/web/README.md), with local setup and verification commands there.
 
 ## Current status
 

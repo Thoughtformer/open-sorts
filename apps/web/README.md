@@ -1,4 +1,4 @@
-# Open Sauce web workspace
+# OpenSorts web workspace
 
 Discovery workspace for GitHub issues #1 and #2. Built with React, TypeScript, and the Sites Vinext starter. The app is in `app/`, starter collection metadata is in `lib/catalog.ts`, source adapters are in `lib/discovery-server.ts` and `lib/gitlab-server.ts`, and browser persistence is in `lib/workspace.ts`.
 

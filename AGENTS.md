@@ -1,4 +1,4 @@
-# Working on Open Sauce
+# Working on OpenSorts
 
 Read README.md, docs/product.md, and docs/architecture.md before implementation. The product requirements reflect an established conversation; do not reopen settled requirements without a concrete conflict.
 

@@ -34,4 +34,4 @@ Done when each advertised connector works end to end and distinguishes AI allowa
 
 ## Tracking
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sauce/issues) for actionable work. Early issue order follows these stages. Keep acceptance criteria and verification evidence with each implementation change.
+Use [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues) for actionable work. Early issue order follows these stages. Keep acceptance criteria and verification evidence with each implementation change.

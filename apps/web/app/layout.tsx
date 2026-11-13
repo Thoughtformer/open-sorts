@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Open Sauce — Make it your own",
+  title: "OpenSorts — Make it your own",
   description:
     "Discover open-source software, collect starting points, and shape your next idea in a friendly creation workspace.",
   icons: {

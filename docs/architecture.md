@@ -71,7 +71,7 @@ Implement supported customer-funded provider integrations and local/cloud execut
 - Initial frontend/backend stack and hosting service.
 - Source-host API authentication and ingestion scale.
 - Initial inference and execution providers.
-- Consumer-facing product name and visual identity.
+- Consumer-facing visual identity and brand presentation.
 - Specific free allowance, paid pricing, and workspace storage quotas.
 - First supported runtime and hardware integration approach.
 
