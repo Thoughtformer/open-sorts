@@ -26,6 +26,7 @@ import {
   readState,
   addMessage,
   storageKey,
+  legacyStorageKey,
   type WorkspaceState,
   allProjects,
   registerProjects,
@@ -156,7 +157,7 @@ export default function Home() {
   }, [discovery.data?.checkedAt, discovery.data?.page]);
   useEffect(() => {
     try {
-      const r = readState(localStorage.getItem(storageKey));
+      const r = readState(localStorage.getItem(storageKey) ?? localStorage.getItem(legacyStorageKey));
       setState(r.state);
       if (r.recovered)
         setWarning(
@@ -327,7 +328,7 @@ export default function Home() {
     const url = URL.createObjectURL(blob),
       a = document.createElement("a");
     a.href = url;
-    a.download = "open-sauce-workspace.json";
+    a.download = "open-sorts-workspace.json";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     setNotice(
@@ -344,13 +345,13 @@ export default function Home() {
         <button
           className="brand"
           onClick={() => setView("explore")}
-          aria-label="Open Sauce home"
+          aria-label="OpenSorts home"
         >
           <span className="brand-symbol">
             o<span>•</span>
           </span>
           <span>
-            open sauce<span className="brand-period">.</span>
+            OpenSorts<span className="brand-period">.</span>
           </span>
         </button>
         <div className="sidebar-section">YOUR NEXT SOMETHING</div>
@@ -428,7 +429,7 @@ export default function Home() {
           </div>
           <button className="help-link" onClick={() => setInfo("about")}>
             <CircleHelp size={17} />
-            How Open Sauce works
+            How OpenSorts works
           </button>
           <div className="profile">
             <span className="avatar">Y</span>
@@ -1368,7 +1369,7 @@ export default function Home() {
         <footer className="page-footer">
           <span>Built on open possibilities.</span>
           <span>
-            Open Sauce <span className="footer-star">✳</span> Make it your own.
+            OpenSorts <span className="footer-star">✳</span> Make it your own.
           </span>
         </footer>
       </div>
@@ -1757,7 +1758,7 @@ export default function Home() {
             </h2>
             <p>
               Explore existing software, choose a few foundations, and describe
-              what you want to make. Open Sauce is being built to handle the
+              what you want to make. OpenSorts is being built to handle the
               development work around that conversation.
             </p>
             <ol className="how-list">
