@@ -1,11 +1,14 @@
 @import "tailwindcss";
+/* OpenSorts surfaces share a quiet ink-blue palette and warm accent tiles. */
 :root {
-  --paper: #faf9f6;
-  --ink: #252824;
-  --muted: #73796b;
-  --line: #e3e5da;
-  --orange: #df582f;
-  --green: #3b5744;
+  --paper: #fbfaf7;
+  --ink: #232c43;
+  --muted: #59637b;
+  --line: #dce2ef;
+  --orange: #a84c38;
+  --green: #263c73;
+  --sort-wash: #eef2fc;
+  --sort-tile: #e2e9fb;
   color-scheme: light;
 }
 * {
@@ -97,7 +100,7 @@ em {
   width: 230px;
   position: fixed;
   inset: 0 auto 0 0;
-  background: #f1f1e9;
+  background: var(--sort-wash);
   border-right: 1px solid var(--line);
   display: flex;
   flex-direction: column;
@@ -116,24 +119,9 @@ em {
   white-space: nowrap;
 }
 .brand-symbol {
-  background: var(--orange);
-  color: #fff4dc;
-  border-radius: 10px;
   width: 34px;
   height: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font: 36px Georgia;
-  line-height: 1;
-}
-.brand-symbol span {
-  font: 19px Arial;
-  margin-left: -3px;
-  margin-top: -9px;
-}
-.brand-period {
-  color: var(--orange);
+  flex: none;
 }
 .sidebar-section {
   font-size: 9px;
@@ -155,8 +143,8 @@ em {
   border-radius: 6px;
 }
 .nav-item.active {
-  background: #e5e9dc;
-  color: #324e39;
+  background: var(--sort-tile);
+  color: var(--green);
   font-weight: 600;
 }
 .nav-dot {
@@ -385,10 +373,10 @@ em {
   letter-spacing: -2.2px;
 }
 .hero p {
-  font-size: 12px;
-  line-height: 1.9;
-  color: #7c876e;
-  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 46ch;
 }
 .hero-flower {
   width: 190px;
@@ -3145,5 +3133,69 @@ dialog::backdrop {
   }
   .tinkerer-toggle {
     font-size: 9px;
+  }
+}
+
+.sort-artwork {
+  flex: 0 1 280px;
+  min-width: 160px;
+  margin: 0 0 0 22px;
+}
+.sort-artwork svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.catalog-mark {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 13px;
+}
+.conversation-mark {
+  width: 44px;
+  height: 44px;
+  margin-inline: auto;
+}
+.idea-entry,
+.sidebar-note,
+.catalog-bottom,
+.outcome-grid > button {
+  background: var(--sort-wash);
+  border-color: var(--line);
+}
+.category.selected,
+.discovery-modes button[aria-pressed="true"] {
+  background: var(--sort-tile);
+  color: var(--green);
+  border-color: #b9c7eb;
+}
+.search-row .browse-button {
+  align-self: stretch;
+  justify-content: center;
+}
+.search-box:focus-within {
+  outline-color: #647eae;
+}
+.search-box input::placeholder,
+.eyebrow,
+.sidebar-section {
+  color: var(--muted);
+}
+@media (max-width: 740px) {
+  .search-row {
+    flex-wrap: wrap;
+  }
+  .search-row .search-box {
+    flex-basis: 100%;
+  }
+  .sort-artwork {
+    flex-basis: 140px;
+    min-width: 112px;
+    margin-left: 10px;
+  }
+}
+@media (max-width: 420px) {
+  .sort-artwork {
+    display: none;
   }
 }

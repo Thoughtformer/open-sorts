@@ -33,6 +33,7 @@ import {
 import { ProjectArt } from "@/components/project-art";
 import { useDiscovery } from "@/hooks/use-discovery";
 import { ProjectVisual } from "@/components/project-visual";
+import { SortArtwork, SortMark } from "@/components/sort-mark";
 import {
   taxonomy,
   categoryByName,
@@ -42,6 +43,16 @@ import {
   type FacetFilters,
 } from "@/lib/taxonomy";
 type View = "explore" | "saved" | "workspace";
+const categoryLabels: Record<string, string> = {
+  "Make Art & Design": "Make Art",
+  "Make Music & Audio": "Make Music",
+  "Writing, Publishing & Knowledge": "Tell a Story",
+  "Games & Interactive Experiences": "Build a Game",
+  "Make Physical Things": "Make Something Physical",
+  "Run a Project, Business or Site": "Run a Project",
+  "Weird & Experimental": "Odd Sorts",
+};
+const categoryLabel = (name: string) => categoryLabels[name] ?? name;
 
 export default function Home() {
   const [state, setState] = useState<WorkspaceState>(initialState),
@@ -327,7 +338,7 @@ export default function Home() {
     const url = URL.createObjectURL(blob),
       a = document.createElement("a");
     a.href = url;
-    a.download = "open-sauce-workspace.json";
+    a.download = "open-sorts-workspace.json";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     setNotice(
@@ -344,16 +355,12 @@ export default function Home() {
         <button
           className="brand"
           onClick={() => setView("explore")}
-          aria-label="Open Sauce home"
+          aria-label="OpenSorts home"
         >
-          <span className="brand-symbol">
-            o<span>•</span>
-          </span>
-          <span>
-            open sauce<span className="brand-period">.</span>
-          </span>
+          <SortMark className="brand-symbol" />
+          <span>OpenSorts</span>
         </button>
-        <div className="sidebar-section">YOUR NEXT SOMETHING</div>
+        <div className="sidebar-section">YOUR CREATIVE SPACE</div>
         <nav aria-label="Main navigation">
           <button
             className={`nav-item ${view === "explore" ? "active" : ""}`}
@@ -428,7 +435,7 @@ export default function Home() {
           </div>
           <button className="help-link" onClick={() => setInfo("about")}>
             <CircleHelp size={17} />
-            How Open Sauce works
+            How OpenSorts works
           </button>
           <div className="profile">
             <span className="avatar">Y</span>
@@ -445,7 +452,7 @@ export default function Home() {
       <div className="main-shell">
         <header className="topbar">
           <div className="breadcrumb">
-            Your ideas, with a head start <span>/</span>{" "}
+            OpenSorts <span>/</span>{" "}
             <strong>
               {view === "workspace"
                 ? "Workspace"
@@ -480,7 +487,7 @@ export default function Home() {
                 <div className="hero-copy">
                   <div className="eyebrow">
                     <span />
-                    OPEN POSSIBILITIES
+                    {view === "saved" ? "YOUR LIBRARY" : "OPEN SOURCE FOR CURIOUS PEOPLE"}
                   </div>
                   <h1>
                     {view === "saved" ? (
@@ -491,52 +498,32 @@ export default function Home() {
                       </>
                     ) : (
                       <>
-                        You don’t have to
+                        Have an idea?
                         <br />
-                        start from <em>scratch.</em>
+                        <em>Let’s sort it out.</em>
                       </>
                     )}
                   </h1>
                   <p>
                     {view === "saved"
                       ? "Your collection of starting points. Pick one, or put a few together."
-                      : "An open world of software. A starting point for your idea.\nFind something you love. Make it something of your own."}
+                      : "Find open-source projects that fit what you want to make. Save what inspires you and work out your next step. No coding knowledge needed to explore."}
                   </p>
                 </div>
-                <div className="hero-flower" aria-hidden="true">
-                  <svg viewBox="0 0 220 220">
-                    <path
-                      d="M110 20C140-14 160 39 150 57C195 32 218 76 184 98C233 111 202 158 170 148C183 194 133 214 115 177C94 220 50 193 61 158C16 179-6 130 36 114C-4 92 27 45 61 61C43 17 94-4 110 20Z"
-                      fill="currentColor"
-                    />
-                    <path
-                      d="M73 111c13 24 46 32 69 10M82 86l1 8m48-8 1 8"
-                      fill="none"
-                      stroke="#f9f6ef"
-                      strokeWidth="7"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                  <span>
-                    GOOD THINGS
-                    <br />
-                    START WITH A WHAT IF.
-                  </span>
-                </div>
+                <SortArtwork />
               </section>
               <section className="idea-entry" aria-label="Start from an idea">
                 <span className="idea-icon">
                   <Sparkles size={23} />
                 </span>
                 <div>
-                  <strong>Already have a what if?</strong>
+                  <strong>Start with an idea</strong>
                   <span>
-                    Tell us what you want to make. Start from an idea, not a
-                    blank page.
+                    Describe what you want to make and find projects to build on.
                   </span>
                 </div>
-                <button onClick={openWorkspace}>
-                  Start with an idea <ArrowUpRight size={17} />
+                <button onClick={openWorkspace} aria-label="Sort It Out — open idea workspace">
+                  Sort It Out <ArrowUpRight size={17} />
                 </button>
               </section>
               <section
@@ -548,7 +535,7 @@ export default function Home() {
                     <h2>
                       {view === "saved"
                         ? "Your saved projects"
-                        : "Find your next starting point"}
+                        : "Find a project"}
                     </h2>
                     <p>
                       {view === "saved"
@@ -556,13 +543,6 @@ export default function Home() {
                         : "Useful, playful, unexpected. There’s more out there than you think."}
                     </p>
                   </div>
-                  <span className="sample-label">
-                    {view === "saved"
-                      ? "Your collection"
-                      : discoveryMode === "live"
-                        ? "Live project discovery"
-                        : "Starter collection · 9 projects"}
-                  </span>
                 </div>
                 {view === "explore" && (
                   <div
@@ -582,7 +562,6 @@ export default function Home() {
                     >
                       Starter collection
                     </button>
-                    <span>Source rights and readiness need review.</span>
                   </div>
                 )}
                 {view === "explore" && discoveryMode === "live" && (
@@ -661,9 +640,17 @@ export default function Home() {
                       type="submit"
                       disabled={discovery.loading}
                     >
-                      Search <Search size={14} />
+                      Get Sorted <Search size={14} />
                     </button>
                   )}
+                  <button
+                    className="outline-button browse-button"
+                    type="button"
+                    aria-label="Browse project categories"
+                    onClick={() => setInfo("categories")}
+                  >
+                    <Compass size={15} /> Browse
+                  </button>
                   <label className="sort-box">
                     <SlidersHorizontal size={16} />
                     <select
@@ -692,18 +679,11 @@ export default function Home() {
                       onClick={() => chooseCategory(c)}
                       key={c}
                     >
-                      {c}
+                      {categoryLabel(c)}
                     </button>
                   ))}
                 </div>
                 <div className="category-browser">
-                  <button
-                    className="outline-button"
-                    onClick={() => setInfo("categories")}
-                  >
-                    <Compass size={15} />
-                    Browse all 17 categories
-                  </button>
                   <label className="tinkerer-toggle">
                     <input
                       type="checkbox"
@@ -722,7 +702,7 @@ export default function Home() {
                 {chosenCategory && (
                   <div className="subcategory-row">
                     <label>
-                      Explore {chosenCategory.name}
+                      Explore {categoryLabel(chosenCategory.name)}
                       <select
                         aria-label="Project subcategory"
                         value={subcategory}
@@ -887,7 +867,7 @@ export default function Home() {
                     aria-live="polite"
                   >
                     {discovery.loading ? (
-                      <span>Finding your next starting point…</span>
+                      <span>Sorting odds and ends…</span>
                     ) : discovery.error ? (
                       <div>
                         <strong>{discovery.error}</strong>
@@ -965,7 +945,7 @@ export default function Home() {
                               }
                             />
                           </button>
-                          <span className="image-tag">{p.category}</span>
+                          <span className="image-tag">{categoryLabel(p.category)}</span>
                         </div>
                         <div className="card-body">
                           <div className="card-title">
@@ -1048,7 +1028,7 @@ export default function Home() {
                     <h3>
                       {view === "saved" && !state.saved.length
                         ? "Keep something for later."
-                        : "A different search could be the start."}
+                        : "Nothing of that sort. Try another?"}
                     </h3>
                     <p>
                       {view === "saved" && !state.saved.length
@@ -1116,7 +1096,7 @@ export default function Home() {
                   </div>
                 )}
                 <div className="catalog-bottom">
-                  <span className="tiny-flower">✳</span>
+                  <SortMark className="catalog-mark" />
                   <h3>Your next idea is out there.</h3>
                   <p>
                     Discover public projects. Collect the pieces that inspire
@@ -1142,7 +1122,7 @@ export default function Home() {
                     Back to exploring
                   </button>
                   <h1>
-                    Your next <em>something.</em>
+                    Your idea <em>workspace.</em>
                   </h1>
                   <p>
                     Bring an idea. Borrow a starting point. See where it goes.
@@ -1170,7 +1150,7 @@ export default function Home() {
                   >
                     {!state.messages.length && (
                       <div className="conversation-empty">
-                        <span className="conversation-mark">✳</span>
+                        <SortMark className="conversation-mark" />
                         <h2>
                           What if you could
                           <br />
@@ -1303,7 +1283,7 @@ export default function Home() {
                           >
                             {p.name}
                           </button>
-                          <span>{p.category}</span>
+                          <span>{categoryLabel(p.category)}</span>
                         </div>
                         <button
                           className="icon-button"
@@ -1368,7 +1348,7 @@ export default function Home() {
         <footer className="page-footer">
           <span>Built on open possibilities.</span>
           <span>
-            Open Sauce <span className="footer-star">✳</span> Make it your own.
+            OpenSorts <span className="footer-star">✦</span> Make it your own.
           </span>
         </footer>
       </div>
@@ -1428,7 +1408,7 @@ export default function Home() {
             </div>
             <div className="detail-body">
               <div className="eyebrow">
-                {detail.category} / {detail.name}
+                {categoryLabel(detail.category)} / {detail.name}
               </div>
               <h2 id="detail-title">{detail.title}</h2>
               <p className="detail-description">{detail.description}</p>
@@ -1444,7 +1424,7 @@ export default function Home() {
                         setView("explore");
                       }}
                     >
-                      {c.name}
+                      {categoryLabel(c.name)}
                       <ArrowUpRight size={12} />
                     </button>
                   ) : null;
@@ -1666,7 +1646,7 @@ export default function Home() {
               {taxonomy.map((c) => (
                 <button key={c.id} onClick={() => chooseCategory(c.name)}>
                   <strong>
-                    {c.name}
+                    {categoryLabel(c.name)}
                     <ArrowUpRight size={15} />
                   </strong>
                   <span>{c.description}</span>
@@ -1690,9 +1670,7 @@ export default function Home() {
           <>
             <span className="eyebrow">ROOM TO GROW</span>
             <h2 id="info-title">
-              Same possibilities.
-              <br />
-              Different ways to build.
+              Ways to build with OpenSorts
             </h2>
             <p>
               Planned tiers. Pricing, allowances, and provider connections are
@@ -1757,7 +1735,7 @@ export default function Home() {
             </h2>
             <p>
               Explore existing software, choose a few foundations, and describe
-              what you want to make. Open Sauce is being built to handle the
+              what you want to make. OpenSorts is being built to handle the
               development work around that conversation.
             </p>
             <ol className="how-list">
