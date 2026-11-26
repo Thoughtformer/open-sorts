@@ -7,7 +7,9 @@ import {
 } from "./catalog.ts";
 import { safeThumbnailUrl } from "./thumbnails.ts";
 import { annotateProject } from "./taxonomy.ts";
-export const storageKey = "open-sauce-workspace-v1";
+export const storageKey = "open-sorts-workspace-v1";
+// Read the old key on first load so existing local work survives the rename.
+export const legacyStorageKey = "open-sauce-workspace-v1";
 export type Message = {
   id: string;
   role: "user" | "assistant";

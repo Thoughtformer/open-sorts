@@ -1,6 +1,6 @@
 # OpenSorts
 
-Working name for a consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
+An early-stage consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
 
 ## Product promise
 

@@ -186,7 +186,7 @@ export function createDiscoveryService({
         headers: {
           Accept: "application/vnd.github+json",
           "X-GitHub-Api-Version": "2022-11-28",
-          "User-Agent": "Open-Sauce-Discovery",
+          "User-Agent": "OpenSorts-Discovery",
           ...(token ? { Authorization: `Bearer ${token}` } : {}),
         },
         signal: AbortSignal.timeout(12_000),
