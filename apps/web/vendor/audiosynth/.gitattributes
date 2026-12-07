@@ -1,0 +1,3 @@
+# Keep downloaded upstream bytes intact for SHA-256 verification.
+LICENSE -text
+audiosynth.js -text

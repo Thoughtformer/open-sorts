@@ -1,0 +1,21 @@
+CREATE TABLE `project_index` (
+	`id` text PRIMARY KEY NOT NULL,
+	`forge` text NOT NULL,
+	`name` text NOT NULL,
+	`url` text NOT NULL,
+	`description` text DEFAULT '' NOT NULL,
+	`topics` text DEFAULT '' NOT NULL,
+	`list_headings` text DEFAULT '' NOT NULL,
+	`readme_headings` text DEFAULT '' NOT NULL,
+	`readme_excerpt` text DEFAULT '' NOT NULL,
+	`license_spdx` text,
+	`revision` text,
+	`kind` text DEFAULT 'unknown' NOT NULL,
+	`archived` integer DEFAULT false NOT NULL,
+	`fork_of` text,
+	`stars` integer DEFAULT 0 NOT NULL,
+	`pushed_at` integer,
+	`provenance` text NOT NULL,
+	`evidence_url` text NOT NULL,
+	`fetched_at` integer NOT NULL
+);

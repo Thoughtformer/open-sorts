@@ -1,0 +1,72 @@
+[
+  {
+    "intent": "I want to make a utility for public domain books where readers highlight text to look up locations on a map, historical chronology, etymology, phrase definitions and images.",
+    "anchors": [
+      "github:johnfactotum/foliate-js",
+      "github:futurepress/epub.js",
+      "github:leaflet/leaflet",
+      "github:garethbjohnson/gutendex"
+    ]
+  },
+  {
+    "intent": "I want to analyze my Spotify liked songs to explore what music preferences might say about my personality and listening patterns.",
+    "anchors": [
+      "github:yooooomi/your_spotify"
+    ]
+  },
+  {
+    "intent": "I want to make a VST plugin that simulates interactive circuit bending, captures system audio from any source on my computer, and samples, triggers or exports it.",
+    "anchors": [
+      "github:iplug2/iplug2",
+      "github:robbert-vdh/nih-plug",
+      "github:juce-framework/juce",
+      "github:existentialaudio/blackhole"
+    ]
+  },
+  {
+    "intent": "I want to make a streamlined skill creator utility for writing, validating, testing and exporting agent skills.",
+    "anchors": [
+      "github:agentskills/agentskills",
+      "github:anthropics/skills"
+    ]
+  },
+  {
+    "intent": "I want an app that creates artistic glitches and vintage camera feedback with live and uploaded footage, warping tape and exporting different formats and sizes.",
+    "anchors": [
+      "github:ntsc-rs/ntsc-rs",
+      "github:hydra-synth/hydra",
+      "github:ffmpegwasm/ffmpeg.wasm"
+    ]
+  },
+  {
+    "intent": "I want a lightweight app that rephrases words or sentences based on a selected historical time period and location.",
+    "anchors": []
+  },
+  {
+    "intent": "I want a chord creator for piano or guitar that names chords note by note, plays strums and arpeggios, saves progressions and exports MIDI.",
+    "anchors": [
+      "github:tonaljs/tonal",
+      "github:tonejs/tone.js",
+      "github:grimmdude/midiwriterjs"
+    ]
+  },
+  {
+    "intent": "I want a movie utility that finds a spoken word in a script and makes a timestamped supercut from the matching scenes.",
+    "anchors": [
+      "github:antiboredom/videogrep",
+      "github:m-bain/whisperx"
+    ]
+  },
+  {
+    "intent": "I want an animated low-resource desktop companion with custom characters and updates from user-defined feeds like my X account.",
+    "anchors": [
+      "github:tauri-apps/tauri"
+    ]
+  },
+  {
+    "intent": "I want a CC0 aggregator that crawls for a broad range of public-domain creative assets, validates licenses and categorizes them.",
+    "anchors": [
+      "github:wordpress/openverse"
+    ]
+  }
+]

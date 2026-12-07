@@ -1,0 +1,36 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and generated output
+node_modules/
+.next/
+.vinext/
+dist/
+build/
+coverage/
+.venv/
+__pycache__/
+*.pyc
+
+# Local runtime data and logs
+.cache/
+.local/
+.wrangler/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Local reviews, internal trials, and scratch archives
+claude-reviews/
+gemini-reviews/
+trial-results/
+trial-tools/
+CC00N-HANDOFF.md
+/tests/
+*.7z
+thoughtformer-release-review-playbook*.zip

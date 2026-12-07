@@ -1,0 +1,9 @@
+# Sample public GitHub shortlist fixture for OpenSorts verification & timing
+https://github.com/markedjs/marked
+https://github.com/ggerganov/ggml
+https://github.com/rust-lang/rust
+https://github.com/antiboredom/videogrep
+https://github.com/atom/atom
+https://github.com/octocat/Spoon-Knife
+https://github.com/gorious/gutendex
+https://gitlab.com/invalid/host
