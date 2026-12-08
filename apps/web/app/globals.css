@@ -9090,3 +9090,90 @@ html[data-a11y-motion="reduce"] *::after {
     font-size: 0.78rem;
   }
 }
+
+/* Contextual "Got it" tutorial tip modal (Section 2c) */
+.tutorial-tip-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 980;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(4px);
+  animation: tutorial-tip-fade 180ms ease-out;
+}
+
+.tutorial-tip-dialog {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface-raised, #141416);
+  color: var(--ink, #f4f2ec);
+  border: 1px solid var(--border-strong, rgba(255, 255, 255, 0.14));
+  border-radius: 16px;
+  padding: 1.4rem 1.5rem 1.35rem;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+  animation: tutorial-tip-pop 180ms ease-out;
+}
+
+.tutorial-tip-header {
+  margin-bottom: 0.45rem;
+}
+
+.tutorial-tip-header .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.tutorial-tip-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.tutorial-tip-summary {
+  margin: 0 0 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.tutorial-tip-detail {
+  margin: 0 0 1.2rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  opacity: 0.82;
+}
+
+.tutorial-tip-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@keyframes tutorial-tip-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tutorial-tip-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-tip-backdrop,
+  .tutorial-tip-dialog {
+    animation: none !important;
+  }
+}

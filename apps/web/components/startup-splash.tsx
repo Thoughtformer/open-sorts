@@ -113,10 +113,10 @@ export function StartupSplash({
     );
 
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        event.preventDefault();
-        onCompleteRef.current();
-      }
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (["Shift", "Control", "Alt", "Meta", "CapsLock", "Tab"].includes(event.key)) return;
+      event.preventDefault();
+      onCompleteRef.current();
     };
     window.addEventListener("keydown", onKeyDown);
 
@@ -134,6 +134,7 @@ export function StartupSplash({
       aria-label="OpenSorts startup introduction"
       data-testid="startup-splash"
       data-replay={replay ? "true" : undefined}
+      onClick={onComplete}
     >
       <button
         type="button"

@@ -155,3 +155,37 @@ export const onboardingSteps: readonly OnboardingStep[] = [
       "Click Sync across devices in the bottom-left menu whenever you want optional phone-to-desktop sync.",
   },
 ] as const;
+
+export const gettingStartedStepIds = [
+  "welcome",
+  "explore-shelves",
+  "create-board",
+] as const satisfies readonly OnboardingStepId[];
+
+export type GettingStartedStepId = (typeof gettingStartedStepIds)[number];
+
+export const contextualTutorialStepIds = [
+  "topics-carousel",
+  "search-filters",
+  "source-details",
+  "saved-library",
+  "source-board",
+  "planning-flow",
+  "creative-projects",
+  "export-portable",
+  "signin-sync",
+] as const satisfies readonly OnboardingStepId[];
+
+export type ContextualTutorialStepId =
+  (typeof contextualTutorialStepIds)[number];
+
+const stepById = new Map<OnboardingStepId, OnboardingStep>(
+  onboardingSteps.map((step) => [step.id, step]),
+);
+
+export const gettingStartedSteps: readonly OnboardingStep[] =
+  gettingStartedStepIds.map((id) => stepById.get(id)!);
+
+export function getOnboardingStep(id: OnboardingStepId): OnboardingStep {
+  return stepById.get(id) ?? onboardingSteps[0];
+}

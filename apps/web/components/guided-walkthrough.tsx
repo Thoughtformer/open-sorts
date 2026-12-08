@@ -35,7 +35,7 @@ import {
   ThumbsUp,
 } from "lucide-react";
 import {
-  onboardingSteps,
+  gettingStartedSteps,
   type OnboardingStepId,
 } from "@/lib/onboarding-steps";
 import { SortMark } from "@/components/sort-mark";
@@ -452,8 +452,8 @@ export function GuidedWalkthrough({
   const [prevResetKey, setPrevResetKey] = useState(`${open}-${runId}`);
   const windowRef = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
-  const total = onboardingSteps.length;
-  const step = onboardingSteps[index] ?? onboardingSteps[0];
+  const total = gettingStartedSteps.length;
+  const step = gettingStartedSteps[index] ?? gettingStartedSteps[0];
   const isFirst = index === 0;
   const isLast = index === total - 1;
 
@@ -578,7 +578,7 @@ export function GuidedWalkthrough({
           aria-label="Onboarding steps"
           data-testid="onboarding-progress"
         >
-          {onboardingSteps.map((item, stepIndex) => {
+          {gettingStartedSteps.map((item, stepIndex) => {
             const active = stepIndex === index;
             const completed = stepIndex < index;
             return (

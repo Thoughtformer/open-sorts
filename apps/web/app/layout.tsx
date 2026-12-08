@@ -35,7 +35,13 @@ const introCoverInitScript = `
   var root = document.documentElement;
   var replay = new URLSearchParams(location.search).get("intro") === "replay";
   var reduced = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  if (replay || !reduced) {
+  var seen = false;
+  try {
+    seen = localStorage.getItem("opensorts-intro-seen") === "1";
+  } catch (e) {
+    seen = false;
+  }
+  if (replay || (!seen && !reduced)) {
     root.dataset.introCover = "active";
     window.__osIntroCoverTimer = setTimeout(function() {
       delete root.dataset.introCover;

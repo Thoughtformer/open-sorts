@@ -173,6 +173,17 @@ import { CommunityLeadsDialog } from "@/components/community-leads-dialog";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { GuidedWalkthrough } from "@/components/guided-walkthrough";
 import { StartupSplash } from "@/components/startup-splash";
+import { TutorialTipModal } from "@/components/tutorial-tip-modal";
+import type { ContextualTutorialStepId } from "@/lib/onboarding-steps";
+import {
+  dismissActiveTutorialTip,
+  enqueueTutorialTip,
+  markTutorialSeen,
+  readTutorialSeen,
+  resetTutorialSeen,
+  type TutorialQueueState,
+  type TutorialSeenMap,
+} from "@/lib/tutorial-tips";
 import { ActiveBoardWorkspace } from "@/components/active-board-workspace";
 import { CreativeProjectsView } from "@/components/creative-projects-view";
 import {
@@ -186,6 +197,7 @@ import type { CommunityProjectCard } from "@/lib/community-projects-server";
 import { SavedLibraryView } from "@/components/saved-library-view";
 import { LocalImage } from "@/components/local-image";
 import {
+  introSeenStorageKey,
   onboardingStorageKey,
   resolveInitialIntroFlow,
   type InitialIntroPhase,
@@ -244,6 +256,12 @@ export default function Home() {
     "checking",
   );
   const [splashReplay, setSplashReplay] = useState(false);
+  const [tutorialSeen, setTutorialSeen] = useState<TutorialSeenMap>({});
+  const [tutorialStorageOk, setTutorialStorageOk] = useState(false);
+  const [tutorialQueue, setTutorialQueue] = useState<TutorialQueueState>({
+    active: null,
+    queue: [],
+  });
   const [splashFadingToGuide, setSplashFadingToGuide] = useState(false);
   const [guideRunId, setGuideRunId] = useState(0);
   const [optionsMenuOpen, setOptionsMenuOpen] = useState(false);
@@ -856,6 +874,11 @@ export default function Home() {
   }, [syncMeta.signedIn]);
 
   function finishSplash() {
+    try {
+      localStorage.setItem(introSeenStorageKey, "1");
+    } catch {
+      // Ignore storage errors in restricted browsing modes.
+    }
     if (introPhase === "splash-to-guide") {
       setSplashFadingToGuide(false);
       setIntroPhase("guide");
@@ -866,6 +889,7 @@ export default function Home() {
 
   function finishOnboarding() {
     try {
+      localStorage.setItem(introSeenStorageKey, "1");
       localStorage.setItem(onboardingStorageKey, "done");
     } catch {
       // Ignore storage errors in restricted browsing modes.
@@ -892,7 +916,7 @@ export default function Home() {
       new URLSearchParams(window.location.search).get("intro") === "replay";
     let onboardingDone = false;
     try {
-      onboardingDone = localStorage.getItem(onboardingStorageKey) === "done";
+      onboardingDone = localStorage.getItem(introSeenStorageKey) === "1";
     } catch {
       onboardingDone = false;
     }
@@ -903,6 +927,9 @@ export default function Home() {
     });
     queueMicrotask(() => {
       if (!active) return;
+      const tutorialState = readTutorialSeen();
+      setTutorialStorageOk(tutorialState.available);
+      setTutorialSeen(tutorialState.seen);
       setSplashReplay(resolved.replay);
       setSplashFadingToGuide(false);
       setIntroPhase(resolved.phase);
@@ -956,8 +983,57 @@ export default function Home() {
     setDismissedTips(dismissContextualTip(id));
   }
 
+  function triggerTutorialTip(stepId: ContextualTutorialStepId) {
+    if (introPhase !== "done") return;
+    setTutorialQueue((current) =>
+      enqueueTutorialTip(current, stepId, tutorialSeen, tutorialStorageOk),
+    );
+  }
+
+  function handleDismissTutorialTip(stepId: ContextualTutorialStepId) {
+    const updated = markTutorialSeen(stepId);
+    setTutorialStorageOk(updated.available);
+    setTutorialSeen(updated.seen);
+    setTutorialQueue((current) => dismissActiveTutorialTip(current));
+  }
+
+  useEffect(() => {
+    if (introPhase !== "done" || !tutorialStorageOk || !detail) return;
+    queueMicrotask(() => {
+      setTutorialQueue((c) => enqueueTutorialTip(c, "source-details", tutorialSeen, true));
+    });
+  }, [introPhase, tutorialStorageOk, detail, tutorialSeen]);
+
+  useEffect(() => {
+    if (introPhase !== "done" || !tutorialStorageOk) return;
+    queueMicrotask(() => {
+      if (view === "saved") {
+        setTutorialQueue((c) => enqueueTutorialTip(c, "saved-library", tutorialSeen, true));
+      } else if (view === "workspace") {
+        setTutorialQueue((c) => enqueueTutorialTip(c, "source-board", tutorialSeen, true));
+        if (state.selected.length > 0) {
+          setTutorialQueue((c) => enqueueTutorialTip(c, "export-portable", tutorialSeen, true));
+        }
+      } else if (view === "projects") {
+        setTutorialQueue((c) => enqueueTutorialTip(c, "creative-projects", tutorialSeen, true));
+      }
+    });
+  }, [introPhase, tutorialStorageOk, view, state.selected.length, tutorialSeen]);
+
+  useEffect(() => {
+    if (introPhase !== "done" || !tutorialStorageOk || (!settingsOpen && !syncDialogOpen)) return;
+    queueMicrotask(() => {
+      setTutorialQueue((c) => enqueueTutorialTip(c, "signin-sync", tutorialSeen, true));
+    });
+  }, [introPhase, tutorialStorageOk, settingsOpen, syncDialogOpen, tutorialSeen]);
+
   function handleResetTips() {
     resetAllContextualTips();
+    resetTutorialSeen();
+    const fresh = readTutorialSeen();
+    setTutorialStorageOk(fresh.available);
+    setTutorialSeen(fresh.seen);
+    setTutorialQueue({ active: null, queue: [] });
     setDismissedTips(new Set());
     setOptionsMenuOpen(false);
     setNotice("Inline feature tips are enabled again.");
@@ -2369,7 +2445,10 @@ export default function Home() {
                   : null
               }
               prompt={prompt}
-              onPromptChange={setPrompt}
+              onPromptChange={(value) => {
+                setPrompt(value);
+                triggerTutorialTip("planning-flow");
+              }}
               onSubmitNote={submit}
               onUpdateBoard={(patch) =>
                 setState((s) => updateBoardDetails(s, patch))
@@ -2672,7 +2751,10 @@ export default function Home() {
                         aria-controls="filters-drawer"
                         aria-label={`Filters${activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ""}`}
                         data-testid="toolbar-filters-btn"
-                        onClick={() => setFiltersOpen((open) => !open)}
+                        onClick={() => {
+                          setFiltersOpen((open) => !open);
+                          triggerTutorialTip("search-filters");
+                        }}
                         {...tipProps}
                       >
                         <SlidersHorizontal size={16} aria-hidden="true" />
@@ -2850,6 +2932,7 @@ export default function Home() {
                     <input
                       value={view === "saved" ? libraryQuery : query}
                       maxLength={600}
+                      onFocus={() => triggerTutorialTip("search-filters")}
                       onChange={(e) =>
                         (view === "saved" ? setLibraryQuery : setQuery)(
                           e.target.value,
@@ -2929,7 +3012,7 @@ export default function Home() {
                   >
                     <ChevronLeft size={18} aria-hidden="true" />
                   </button>
-                  <div ref={topicsRow} id="project-topics" className="categories-row" role="group" aria-label="Project topics">
+                  <div ref={topicsRow} id="project-topics" className="categories-row" role="group" aria-label="Project topics" onScroll={() => triggerTutorialTip("topics-carousel")}>
                     {["Everything", ...taxonomy.map(({ name }) => name)].map((c) => (
                       <button
                         type="button"
@@ -4957,6 +5040,11 @@ export default function Home() {
       projectId={publicProfileTarget?.projectId ?? null}
       fallbackName={publicProfileTarget?.displayName}
       onClose={() => setPublicProfileTarget(null)}
+    />
+
+    <TutorialTipModal
+      stepId={introPhase === "done" ? tutorialQueue.active : null}
+      onDismiss={handleDismissTutorialTip}
     />
 
     {/* Single Persistent Onboarding Window */}

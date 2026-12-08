@@ -1,4 +1,5 @@
 export const splashSessionKey = "open-sorts.splash.v1";
+export const introSeenStorageKey = "opensorts-intro-seen";
 export const onboardingStorageKey = "open-sorts.onboarding.v3";
 
 export const splashTiming = {
@@ -63,32 +64,34 @@ export type InitialIntroResolution = {
 
 /**
  * Mirrors the synchronous pre-paint <head> cover decision so the main GUI
- * never flashes before the splash or explicit guide replay mounts.
+ * never flashes before the first-visit splash or explicit replay mounts.
  */
 export function shouldCoverOnInitialLoad({
   replay,
   reducedMotion,
+  onboardingDone,
 }: {
   replay: boolean;
   reducedMotion: boolean;
   onboardingDone: boolean;
 }): boolean {
-  return replay || !reducedMotion;
+  if (replay) return true;
+  if (onboardingDone || reducedMotion) return false;
+  return true;
 }
 
 /**
  * Resolves the startup sequence for a full page load or explicit ?intro=replay:
- * - Explicit ?intro=replay (or "Replay quick guide"): plays splash then opens
- *   the visual quick guide without erasing saved history, boards, or library data.
- * - Normal page load (first visit or returning):
- *   - Normal motion: plays the approved splash then fades straight into the app
- *     (features are taught contextually as people encounter them, with no
- *     mandatory blocking walkthrough modal on first load).
- *   - Reduced motion: lands directly on the app with zero delay or flash.
+ * - Explicit ?intro=replay: plays splash then opens Getting Started.
+ * - Returning visit (`onboardingDone` / `opensorts-intro-seen` set): lands directly on app.
+ * - First visit:
+ *   - Normal motion: plays splash then opens the 3-card Getting Started guide.
+ *   - Reduced motion: skips splash animation and opens Getting Started directly.
  */
 export function resolveInitialIntroFlow({
   replay,
   reducedMotion,
+  onboardingDone,
 }: {
   replay: boolean;
   reducedMotion: boolean;
@@ -97,8 +100,11 @@ export function resolveInitialIntroFlow({
   if (replay) {
     return { phase: "splash-to-guide", replay: true, concealMainGui: true };
   }
-  if (reducedMotion) {
+  if (onboardingDone) {
     return { phase: "done", replay: false, concealMainGui: false };
   }
-  return { phase: "splash-to-app", replay: false, concealMainGui: false };
+  if (reducedMotion) {
+    return { phase: "guide", replay: false, concealMainGui: false };
+  }
+  return { phase: "splash-to-guide", replay: false, concealMainGui: true };
 }

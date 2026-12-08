@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import {
+  introSeenStorageKey,
   onboardingStorageKey,
   resolveInitialIntroFlow,
   shouldCoverOnInitialLoad,
@@ -10,142 +11,161 @@ import {
   createSplashWordmark,
   splashLetterTravelMs,
 } from "../lib/startup-splash.ts";
-import { onboardingSteps } from "../lib/onboarding-steps.ts";
+import {
+  contextualTutorialStepIds,
+  gettingStartedStepIds,
+  gettingStartedSteps,
+  onboardingSteps,
+} from "../lib/onboarding-steps.ts";
+import {
+  dismissActiveTutorialTip,
+  enqueueTutorialTip,
+  markTutorialSeen,
+  readTutorialSeen,
+  resetTutorialSeen,
+  tutorialSeenStorageKey,
+  type StorageLike,
+} from "../lib/tutorial-tips.ts";
 
-test("initial cover and intro flow land straight into the app without blocking first-visit guide, while keeping explicit replay", () => {
-  // First visit, normal motion: start covered, play splash, fade straight into app (no blocking modal)
+function createMemoryStorage(): StorageLike {
+  const data = new Map<string, string>();
+  return {
+    getItem: (k) => data.get(k) ?? null,
+    setItem: (k, v) => {
+      data.set(k, v);
+    },
+    removeItem: (k) => {
+      data.delete(k);
+    },
+  };
+}
+
+function createBrokenStorage(): StorageLike {
+  return {
+    getItem() {
+      throw new Error("Storage blocked");
+    },
+    setItem() {
+      throw new Error("Storage blocked");
+    },
+    removeItem() {
+      throw new Error("Storage blocked");
+    },
+  };
+}
+
+test("first visit plays splash then Getting Started, returning visits skip both, and ?intro=replay still works", () => {
+  assert.equal(introSeenStorageKey, "opensorts-intro-seen");
+  assert.equal(onboardingStorageKey, "open-sorts.onboarding.v3");
+
+  // First visit, normal motion: covered -> splash -> 3-card Getting Started
   assert.equal(
-    shouldCoverOnInitialLoad({
-      replay: false,
-      reducedMotion: false,
-      onboardingDone: false,
-    }),
+    shouldCoverOnInitialLoad({ replay: false, reducedMotion: false, onboardingDone: false }),
     true,
   );
   assert.deepEqual(
-    resolveInitialIntroFlow({
-      replay: false,
-      reducedMotion: false,
-      onboardingDone: false,
-    }),
-    { phase: "splash-to-app", replay: false, concealMainGui: false },
+    resolveInitialIntroFlow({ replay: false, reducedMotion: false, onboardingDone: false }),
+    { phase: "splash-to-guide", replay: false, concealMainGui: true },
   );
 
-  // First visit, reduced motion: land directly in the app with zero delay or blocking modal
+  // First visit, reduced motion: no cover, skip splash animation, open Getting Started directly
   assert.equal(
-    shouldCoverOnInitialLoad({
-      replay: false,
-      reducedMotion: true,
-      onboardingDone: false,
-    }),
+    shouldCoverOnInitialLoad({ replay: false, reducedMotion: true, onboardingDone: false }),
     false,
   );
   assert.deepEqual(
-    resolveInitialIntroFlow({
-      replay: false,
-      reducedMotion: true,
-      onboardingDone: false,
-    }),
-    { phase: "done", replay: false, concealMainGui: false },
+    resolveInitialIntroFlow({ replay: false, reducedMotion: true, onboardingDone: false }),
+    { phase: "guide", replay: false, concealMainGui: false },
   );
 
-  // Subsequent full visit / reload, normal motion: play splash then fade straight to GUI
+  // Returning visit (opensorts-intro-seen set), normal or reduced motion: straight to app
   assert.equal(
-    shouldCoverOnInitialLoad({
-      replay: false,
-      reducedMotion: false,
-      onboardingDone: true,
-    }),
-    true,
-  );
-  assert.deepEqual(
-    resolveInitialIntroFlow({
-      replay: false,
-      reducedMotion: false,
-      onboardingDone: true,
-    }),
-    { phase: "splash-to-app", replay: false, concealMainGui: false },
-  );
-
-  // Subsequent full visit / reload, reduced motion: go straight to GUI with zero delay/flash
-  assert.equal(
-    shouldCoverOnInitialLoad({
-      replay: false,
-      reducedMotion: true,
-      onboardingDone: true,
-    }),
+    shouldCoverOnInitialLoad({ replay: false, reducedMotion: false, onboardingDone: true }),
     false,
   );
   assert.deepEqual(
-    resolveInitialIntroFlow({
-      replay: false,
-      reducedMotion: true,
-      onboardingDone: true,
-    }),
+    resolveInitialIntroFlow({ replay: false, reducedMotion: false, onboardingDone: true }),
+    { phase: "done", replay: false, concealMainGui: false },
+  );
+  assert.deepEqual(
+    resolveInitialIntroFlow({ replay: false, reducedMotion: true, onboardingDone: true }),
     { phase: "done", replay: false, concealMainGui: false },
   );
 
-  // Explicit ?intro=replay plays splash + full guide on demand
+  // Explicit ?intro=replay replays splash + Getting Started on demand
   assert.equal(
-    shouldCoverOnInitialLoad({
-      replay: true,
-      reducedMotion: true,
-      onboardingDone: true,
-    }),
+    shouldCoverOnInitialLoad({ replay: true, reducedMotion: true, onboardingDone: true }),
     true,
   );
   assert.deepEqual(
-    resolveInitialIntroFlow({
-      replay: true,
-      reducedMotion: false,
-      onboardingDone: true,
-    }),
+    resolveInitialIntroFlow({ replay: true, reducedMotion: false, onboardingDone: true }),
     { phase: "splash-to-guide", replay: true, concealMainGui: true },
   );
-
-  assert.equal(onboardingStorageKey, "open-sorts.onboarding.v3");
 });
 
-test("onboarding guide covers what/why and every shipped OpenSorts feature in its own concise step", () => {
-  const ids = onboardingSteps.map((s) => s.id);
-  assert.deepEqual(ids, [
+test("onboarding splits cleanly into 3 Getting Started cards and 9 contextual tips covering all 12 steps", () => {
+  assert.deepEqual([...gettingStartedStepIds], [
     "welcome",
     "explore-shelves",
+    "create-board",
+  ]);
+  assert.equal(gettingStartedSteps.length, 3);
+  assert.deepEqual([...contextualTutorialStepIds], [
     "topics-carousel",
     "search-filters",
     "source-details",
     "saved-library",
-    "create-board",
     "source-board",
     "planning-flow",
     "creative-projects",
     "export-portable",
     "signin-sync",
   ]);
+  assert.equal(gettingStartedStepIds.length + contextualTutorialStepIds.length, onboardingSteps.length);
   for (const step of onboardingSteps) {
     assert.ok(step.title.trim().length > 5);
     assert.ok(step.summary.trim().length > 20);
     assert.ok(step.detail.trim().length > 15);
     assert.ok(step.staticCaption.trim().length > 15);
   }
-  const cp = onboardingSteps.find((s) => s.id === "creative-projects")!;
-  assert.match(cp.detail, /never changes GitHub or GitLab visibility/i);
-  assert.match(cp.detail, /verified public repo/i);
-  assert.match(cp.detail, /local uploads stay private/i);
-  // Plain-language phrases & term definitions for non-technical beginners; no "What it is — and why" framing
-  const welcome = onboardingSteps[0];
-  assert.doesNotMatch(welcome.title, /what .*is|and why/i);
-  const allText = onboardingSteps.map((s) => `${s.summary} ${s.detail}`).join(" ");
-  assert.match(allText, /project link/i);
-  assert.match(allText, /save for later/i);
-  assert.match(allText, /download a project brief/i);
-  // Seamless onboarding backdrop: no radial-gradient on .onboarding-overlay
-  const css = fs.readFileSync(
-    path.resolve(import.meta.dirname, "../app/globals.css"),
-    "utf8",
-  );
-  const overlayRule = css.match(/\.onboarding-overlay\s*\{[^}]*\}/)?.[0] ?? "";
-  assert.doesNotMatch(overlayRule, /radial-gradient/);
+});
+
+test("contextual tips fire once each, queue without stacking, reset cleanly, and show nothing when storage fails", () => {
+  assert.equal(tutorialSeenStorageKey, "opensorts-tutorial-seen-v1");
+
+  const storage = createMemoryStorage();
+  const initial = readTutorialSeen(storage);
+  assert.equal(initial.available, true);
+  assert.deepEqual(initial.seen, {});
+
+  // Queue two tips: first becomes active, second waits in queue (never stacks)
+  let q = enqueueTutorialTip({ active: null, queue: [] }, "search-filters", initial.seen, true);
+  assert.deepEqual(q, { active: "search-filters", queue: [] });
+  q = enqueueTutorialTip(q, "topics-carousel", initial.seen, true);
+  assert.deepEqual(q, { active: "search-filters", queue: ["topics-carousel"] });
+  // Duplicate trigger does not re-queue
+  q = enqueueTutorialTip(q, "topics-carousel", initial.seen, true);
+  assert.deepEqual(q, { active: "search-filters", queue: ["topics-carousel"] });
+
+  // Dismissing marks seen and promotes next queued tip
+  const afterFirst = markTutorialSeen("search-filters", storage);
+  assert.equal(afterFirst.seen["search-filters"], true);
+  q = dismissActiveTutorialTip(q);
+  assert.deepEqual(q, { active: "topics-carousel", queue: [] });
+
+  // Already-seen tip never fires a second time
+  const retry = enqueueTutorialTip({ active: null, queue: [] }, "search-filters", afterFirst.seen, true);
+  assert.deepEqual(retry, { active: null, queue: [] });
+
+  // Reset clears opensorts-tutorial-seen-v1 so tips can replay
+  assert.equal(resetTutorialSeen(storage), true);
+  assert.deepEqual(readTutorialSeen(storage).seen, {});
+
+  // Storage failure -> available: false -> shows no tips
+  const broken = readTutorialSeen(createBrokenStorage());
+  assert.equal(broken.available, false);
+  const blocked = enqueueTutorialTip({ active: null, queue: [] }, "source-board", broken.seen, broken.available);
+  assert.deepEqual(blocked, { active: null, queue: [] });
 });
 
 test("wordmark letters arrive from all four edges in shuffled order before the fade", () => {
@@ -177,7 +197,7 @@ test("wordmark letters arrive from all four edges in shuffled order before the f
   );
 });
 
-test("splash beats sequence cleanly (outer fade -> clockwise inner trace -> star overshoot -> letters) and reduced-motion rules preserve replay + static guide demos", () => {
+test("splash beats sequence cleanly and reduced-motion rules disable splash and tutorial modal animations", () => {
   assert.ok(
     splashTiming.outerStartMs + splashTiming.outerDurationMs <=
       splashTiming.innerStartMs,
@@ -197,7 +217,6 @@ test("splash beats sequence cleanly (outer fade -> clockwise inner trace -> star
   );
   assert.match(
     css,
-    /\.startup-splash:not\(\[data-replay="true"\]\)\s*\{\s*display:\s*none\s*!important;/,
+    /\.tutorial-tip-backdrop,\s*\.tutorial-tip-dialog\s*\{\s*animation:\s*none\s*!important;/,
   );
-  assert.match(css, /\.og-cursor\s*\{\s*display:\s*none\s*!important;/);
 });

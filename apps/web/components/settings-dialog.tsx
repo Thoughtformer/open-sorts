@@ -430,7 +430,7 @@ export function SettingsDialog({
                 onClose();
               }}
             >
-              Reset inline tips
+              Replay tips
             </button>
             <button
               type="button"
