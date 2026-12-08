@@ -1,25 +1,29 @@
-# Contributing
+# Contributing & Feedback
 
-Thanks for helping. Read [AGENTS.md](AGENTS.md) first, then the app README in [apps/web](apps/web/README.md).
+OpenSorts is published under an **All Rights Reserved (Source-Available)** license ([LICENSE](LICENSE)) by Thoughtformer Studio Commons for inspection, review, and portfolio evaluation.
 
-## Local checks
+- **Bug reports & feedback:** Welcome via [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues).
+- **Security reports:** Please follow [SECURITY.md](SECURITY.md) rather than opening a public issue.
+- **External code pull requests:** Not accepted at this stage without a prior written contributor agreement.
 
-From `apps/web`:
+## Local verification (maintainers)
+
+Read [AGENTS.md](AGENTS.md) and [apps/web/README.md](apps/web/README.md), then from `apps/web`:
 
 ```bash
 npm ci
 npm run typecheck
 npm run lint
 npm test
-npm run build   # needs the two Newsreader .ttf files in app/share/fonts (see THIRD_PARTY_NOTICES.md)
+npm run build:pages
 ```
 
-CI runs the first three plus a production dependency audit.
+CI runs `typecheck`, `lint`, `test`, `build:pages`, and a production dependency audit.
 
-## Guidelines
+## Engineering standards
 
-- Keep changes focused and describe what you actually verified in the pull request.
-- New API routes must bound request bodies, check `Origin` on mutations, and use the shared rate limiter in `lib/http-guards.ts`.
+- Keep changes focused and record what was actually verified.
+- New API routes must bound request bodies, check `Origin` on mutations, and use the shared guards in `lib/http-guards.ts` and `lib/community-auth.ts`.
 - Treat all repository metadata, READMEs, and user text as untrusted. Validate URLs before fetching or rendering them.
 - Never log or persist a user-supplied access token.
-- New test files in `apps/web/tests/*.test.ts` are picked up automatically.
+- New test files in `apps/web/tests/*.test.ts` are picked up automatically by `npm test`.

@@ -400,9 +400,12 @@ export function createDiscoveryService({
     minuteStart = 0,
     minuteCount = 0,
     hourStart = 0,
-    hourCount = 0;
+    hourCount = 0,
+    dayStart = 0,
+    dayCount = 0;
   const searchLimit = token ? 20 : 8;
   const hourlyLimit = token ? 480 : 48;
+  const dailyLimit = token ? 4_000 : 400;
   const inspectionReserve = 12;
   function reserve(search: boolean, purpose: "search" | "inspect" | "thumbnail") {
     const t = now();
@@ -420,21 +423,32 @@ export function createDiscoveryService({
       hourStart = t;
       hourCount = 0;
     }
+    if (t - dayStart >= 86_400_000) {
+      dayStart = t;
+      dayCount = 0;
+    }
     const hourlyCeiling = purpose === "thumbnail"
       ? hourlyLimit - inspectionReserve
       : hourlyLimit;
-    if ((search && minuteCount >= searchLimit) || hourCount >= hourlyCeiling)
+    if (
+      (search && minuteCount >= searchLimit) ||
+      hourCount >= hourlyCeiling ||
+      dayCount >= dailyLimit
+    )
       throw new DiscoveryError(
         429,
         "GitHub request limit reached.",
         new Date(
-          search && minuteCount >= searchLimit
-            ? minuteStart + 60_000
-            : hourStart + 3_600_000,
+          dayCount >= dailyLimit
+            ? dayStart + 86_400_000
+            : search && minuteCount >= searchLimit
+              ? minuteStart + 60_000
+              : hourStart + 3_600_000,
         ).toISOString(),
       );
     if (search) minuteCount++;
     hourCount++;
+    dayCount++;
   }
   async function request(
     path: string,
@@ -450,6 +464,8 @@ export function createDiscoveryService({
       if (retry <= time)
         retry = (await store.reserve("github:core", time, 3_600_000,
           purpose === "thumbnail" ? hourlyLimit - inspectionReserve : hourlyLimit).catch(() => undefined)) ?? 0;
+      if (retry <= time)
+        retry = (await store.reserve("github:daily", time, 86_400_000, dailyLimit).catch(() => undefined)) ?? 0;
       if (retry > time)
         throw new DiscoveryError(429, "GitHub request limit reached.", new Date(retry).toISOString());
     }

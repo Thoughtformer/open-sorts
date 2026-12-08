@@ -1,42 +1,11 @@
-import { env } from "cloudflare:workers";
-import { getChatGPTUser } from "../../chatgpt-auth";
+import { authorizeDiscovery } from "@/lib/community-auth";
 import { service, gitlab, routeError } from "@/lib/discovery-route";
-import {
-  checkSlidingRateLimit,
-  clientRateKey,
-  isScopedLanHost,
-} from "@/lib/http-guards";
 
 const ALLOWED_PER_PAGE = new Set([12, 24, 36]);
 
 export async function GET(request: Request) {
-  const actor = await getChatGPTUser();
-  const lanDiscoveryAllowed =
-    env.OPENSORTS_LAN_DISCOVERY === "1" && isScopedLanHost(request.url);
-  if (!actor && !lanDiscoveryAllowed)
-    return Response.json(
-      { error: "Sign in to search GitHub and GitLab." },
-      { status: 401 },
-    );
-  if (!actor && lanDiscoveryAllowed) {
-    const rate = checkSlidingRateLimit(
-      clientRateKey("lan-discover", request),
-      12,
-      60_000,
-    );
-    if (!rate.allowed) {
-      return Response.json(
-        {
-          error: "LAN discovery rate limit reached. Try again in a moment.",
-          retryAt: new Date(Date.now() + rate.retryAfterSec * 1000).toISOString(),
-        },
-        {
-          status: 429,
-          headers: { "Retry-After": String(rate.retryAfterSec) },
-        },
-      );
-    }
-  }
+  const auth = await authorizeDiscovery(request, "discover");
+  if (!auth.ok) return auth.response;
   try {
     const params = new URL(request.url).searchParams;
     const source = params.get("source") ?? "github",
@@ -72,7 +41,9 @@ export async function GET(request: Request) {
             perPage,
           );
     return Response.json(result, {
-      headers: { "Cache-Control": "private, max-age=60" },
+      headers: {
+        "Cache-Control": "public, max-age=60, s-maxage=120, stale-while-revalidate=300",
+      },
     });
   } catch (error) {
     return routeError(error);

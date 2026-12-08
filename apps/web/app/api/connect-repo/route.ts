@@ -22,12 +22,12 @@ export async function GET() {
   const blockers: string[] = [];
   if (!githubAppConfigured) {
     blockers.push(
-      "One-click private GitHub App OAuth is not configured on this deployment (requires OPENSORTS_GITHUB_APP_ID). Read-only fine-grained token import works now.",
+      "One-click private GitHub sign-in is not available on this host yet. Read-only fine-grained token import works now.",
     );
   }
   if (!gitlabOAuthConfigured) {
     blockers.push(
-      "One-click private GitLab OAuth is not configured on this deployment (requires OPENSORTS_GITLAB_OAUTH_CLIENT_ID). Read-only token import works now.",
+      "One-click private GitLab sign-in is not available on this host yet. Read-only token import works now.",
     );
   }
   return json({

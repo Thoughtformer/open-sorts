@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OpenSorts — Local open-source project board",
+  title: "OpenSorts — Discover and combine open-source foundations",
   description:
-    "Browse public open-source software, organize chosen sources in your browser, record optional commit-pinned GitHub license evidence, and export portable Markdown, JSON, or ZIP records.",
+    "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -24,7 +24,7 @@ const introCoverInitScript = `
     root.dataset.introCover = "active";
     window.__osIntroCoverTimer = setTimeout(function() {
       delete root.dataset.introCover;
-    }, 12000);
+    }, 3000);
   }
 })();
 `;
@@ -52,6 +52,9 @@ export default function RootLayout({
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
         <style>{`html[data-intro-cover="active"]{overflow:hidden}html[data-intro-cover="active"]::before{content:"";position:fixed;inset:0;background:#000;z-index:990}html[data-intro-cover="active"] .app-shell{visibility:hidden!important}`}</style>
+        <noscript>
+          <style>{`html[data-intro-cover="active"]::before{display:none!important}html[data-intro-cover="active"] .app-shell{visibility:visible!important}`}</style>
+        </noscript>
         <script dangerouslySetInnerHTML={{ __html: introCoverInitScript }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link

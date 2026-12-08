@@ -31,11 +31,14 @@ export async function GET(request: Request) {
   }
   const db = env.DB;
   if (!db) {
-    return json({
-      cards: [],
-      available: false,
-      reason: "Shared catalog database binding (DB) is not configured on this environment.",
-    });
+    return json(
+      {
+        cards: [],
+        available: false,
+        reason: "Community projects are not enabled on this host yet.",
+      },
+      503,
+    );
   }
   const actor = await resolveCommunityActor(request);
   const store = createD1CommunityStore(db);
@@ -54,13 +57,16 @@ export async function GET(request: Request) {
     }
     const cards = await listPublishedCommunityProjects(store, actor?.id ?? null);
     return json({ cards, available: true });
-  } catch {
-    return json({
-      cards: [],
-      available: false,
-      reason:
-        "Shared projects tables are not migrated yet (run D1 migrations 0004_shared_projects.sql and 0005_community_votes_reviews.sql).",
-    });
+  } catch (error) {
+    console.error("[shared-projects] GET failed:", error);
+    return json(
+      {
+        cards: [],
+        available: false,
+        reason: "Community projects are temporarily unavailable. Please try again shortly.",
+      },
+      503,
+    );
   }
 }
 
@@ -69,8 +75,7 @@ export async function POST(request: Request) {
   if (!db) {
     return json(
       {
-        error:
-          "Publishing an OpenSorts project card requires the site database binding (DB) and a signed-in account.",
+        error: "Publishing community project cards is not enabled on this host yet.",
       },
       503,
     );
@@ -103,11 +108,11 @@ export async function POST(request: Request) {
       return json({ error: res.error || "Could not publish project card." }, res.status);
     }
     return json({ card: res.card }, 200);
-  } catch {
+  } catch (error) {
+    console.error("[shared-projects] POST failed:", error);
     return json(
       {
-        error:
-          "Shared projects database table is not initialized yet. Run D1 migration 0004_shared_projects.sql.",
+        error: "Community publishing is temporarily unavailable. Please try again shortly.",
       },
       503,
     );

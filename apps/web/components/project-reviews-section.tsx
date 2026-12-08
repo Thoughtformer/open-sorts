@@ -285,6 +285,15 @@ export function ProjectReviewsSection({
               >
                 {submitting ? "Posting…" : "Post review"}
               </button>
+              <a
+                href={`mailto:thoughtformerstudio@proton.me?subject=${encodeURIComponent(
+                  `OpenSorts Report: ${publishedCardId ?? project.repo}`,
+                )}`}
+                className="outline-button compact-btn"
+                data-testid="report-community-item"
+              >
+                Report / Takedown
+              </a>
               {statusMessage && (
                 <span className="reviews-status" role="status">
                   {statusMessage}

@@ -1,17 +1,19 @@
-import { getChatGPTUser } from "../../chatgpt-auth";
+import { authorizeDiscovery } from "@/lib/community-auth";
 import { service, routeError } from "@/lib/discovery-route";
+
 export async function GET(request: Request) {
-  if (!(await getChatGPTUser()))
-    return Response.json(
-      { error: "Sign in to inspect sources." },
-      { status: 401 },
-    );
+  const auth = await authorizeDiscovery(request, "inspect");
+  if (!auth.ok) return auth.response;
   try {
     return Response.json(
       await service.inspect(
         new URL(request.url).searchParams.get("repo") ?? "",
       ),
-      { headers: { "Cache-Control": "private, max-age=60" } },
+      {
+        headers: {
+          "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+        },
+      },
     );
   } catch (error) {
     return routeError(error);

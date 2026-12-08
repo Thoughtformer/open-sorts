@@ -21,7 +21,7 @@ export async function POST(request: Request) {
   const db = env.DB;
   if (!db) {
     return json(
-      { error: "Community upvotes require the site database binding (DB)." },
+      { error: "Community upvotes are not enabled on this host yet." },
       503,
     );
   }
@@ -56,11 +56,11 @@ export async function POST(request: Request) {
       { upvoted: res.upvoted, upvoteCount: res.upvoteCount },
       200,
     );
-  } catch {
+  } catch (error) {
+    console.error("[shared-projects/vote] POST failed:", error);
     return json(
       {
-        error:
-          "Community upvotes table is not initialized yet. Run D1 migration 0005_community_votes_reviews.sql.",
+        error: "Community upvotes are temporarily unavailable. Please try again shortly.",
       },
       503,
     );

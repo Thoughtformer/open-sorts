@@ -1,5 +1,10 @@
 import { env } from "cloudflare:workers";
 import { getChatGPTUser } from "@/app/chatgpt-auth";
+import {
+  evaluateDiscoveryAccess,
+  type DiscoveryAuthResult,
+  type DiscoveryRouteKey,
+} from "@/lib/discovery-auth";
 import { checkSlidingRateLimit, clientRateKey } from "@/lib/http-guards";
 
 export type CommunityActor = {
@@ -65,4 +70,17 @@ export async function resolveCommunityActor(
     id: `sites:${chatUser.userId}`,
     label: label.slice(0, 60),
   };
+}
+
+/**
+ * Shared access & rate-limit guard for public discovery, inspect, and
+ * foundations routes. Anonymous callers are permitted under tight per-IP
+ * limits; Sites and Supabase signed-in actors receive higher per-actor limits.
+ */
+export async function authorizeDiscovery(
+  request: Request,
+  route: DiscoveryRouteKey,
+): Promise<DiscoveryAuthResult> {
+  const actor = await resolveCommunityActor(request);
+  return evaluateDiscoveryAccess(request, route, actor);
 }

@@ -21,11 +21,14 @@ function json(body: unknown, status = 200) {
 export async function GET(request: Request) {
   const db = env.DB;
   if (!db) {
-    return json({
-      reviews: [],
-      available: false,
-      reason: "Community reviews require the site database binding (DB).",
-    });
+    return json(
+      {
+        reviews: [],
+        available: false,
+        reason: "Community reviews are not enabled on this host yet.",
+      },
+      503,
+    );
   }
   const projectId = new URL(request.url).searchParams.get("id")?.trim() ?? "";
   if (!projectId) {
@@ -48,13 +51,16 @@ export async function GET(request: Request) {
       viewerUpvoted: res.card?.viewerUpvoted ?? false,
       available: true,
     });
-  } catch {
-    return json({
-      reviews: [],
-      available: false,
-      reason:
-        "Community reviews table is not initialized yet. Run D1 migration 0005_community_votes_reviews.sql.",
-    });
+  } catch (error) {
+    console.error("[shared-projects/reviews] GET failed:", error);
+    return json(
+      {
+        reviews: [],
+        available: false,
+        reason: "Community reviews are temporarily unavailable. Please try again shortly.",
+      },
+      503,
+    );
   }
 }
 
@@ -62,7 +68,7 @@ export async function POST(request: Request) {
   const db = env.DB;
   if (!db) {
     return json(
-      { error: "Submitting a review requires the site database binding (DB)." },
+      { error: "Community reviews are not enabled on this host yet." },
       503,
     );
   }
@@ -103,11 +109,11 @@ export async function POST(request: Request) {
       return json({ error: res.error }, res.status);
     }
     return json({ review: res.review }, 201);
-  } catch {
+  } catch (error) {
+    console.error("[shared-projects/reviews] POST failed:", error);
     return json(
       {
-        error:
-          "Community reviews table is not initialized yet. Run D1 migration 0005_community_votes_reviews.sql.",
+        error: "Community reviews are temporarily unavailable. Please try again shortly.",
       },
       503,
     );

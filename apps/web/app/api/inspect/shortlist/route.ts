@@ -1,23 +1,30 @@
-import { getChatGPTUser } from "../../../chatgpt-auth";
+import { authorizeDiscovery } from "@/lib/community-auth";
 import { service } from "@/lib/discovery-route";
+import { readBoundedJson } from "@/lib/http-guards";
 import { verifyGitHubShortlist } from "@/lib/shortlist-brief";
 
+const MAX_SHORTLIST_BODY_BYTES = 16_384;
+
 export async function POST(request: Request) {
-  if (!(await getChatGPTUser())) {
+  if (request.headers.get("origin") !== new URL(request.url).origin) {
     return Response.json(
-      { error: "Sign in to verify repository shortlists." },
-      { status: 401 },
+      { error: "Cross-origin requests are not allowed." },
+      { status: 403, headers: { "Cache-Control": "no-store" } },
     );
   }
-  let body: { input?: unknown; goal?: unknown };
-  try {
-    body = (await request.json()) as { input?: unknown; goal?: unknown };
-  } catch {
+  const auth = await authorizeDiscovery(request, "inspect-shortlist");
+  if (!auth.ok) return auth.response;
+  const parsed = await readBoundedJson<{ input?: unknown; goal?: unknown }>(
+    request,
+    MAX_SHORTLIST_BODY_BYTES,
+  );
+  if (!parsed.ok) {
     return Response.json(
-      { error: "Send JSON with a multiline GitHub URL shortlist in `input`." },
-      { status: 400 },
+      { error: parsed.error },
+      { status: parsed.status, headers: { "Cache-Control": "no-store" } },
     );
   }
+  const body = parsed.value;
   if (typeof body.input !== "string" || !body.input.trim()) {
     return Response.json(
       { error: "Paste at least one public GitHub URL or owner/repo line." },

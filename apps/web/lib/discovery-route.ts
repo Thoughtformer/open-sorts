@@ -12,6 +12,13 @@ export { service };
 export const gitlab = createGitLabService({ store });
 export function routeError(error: unknown) {
   const known = error instanceof DiscoveryError;
+  const headers: Record<string, string> = { "Cache-Control": "no-store" };
+  if (known && error.status === 429 && error.retryAt) {
+    const ms = Date.parse(error.retryAt) - Date.now();
+    if (Number.isFinite(ms) && ms > 0) {
+      headers["Retry-After"] = String(Math.max(1, Math.ceil(ms / 1000)));
+    }
+  }
   return Response.json(
     {
       error: known
@@ -21,7 +28,7 @@ export function routeError(error: unknown) {
     },
     {
       status: known ? error.status : 500,
-      headers: { "Cache-Control": "no-store" },
+      headers,
     },
   );
 }

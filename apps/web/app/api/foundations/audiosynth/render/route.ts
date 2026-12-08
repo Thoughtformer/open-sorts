@@ -1,40 +1,34 @@
-import { getChatGPTUser } from "../../../../chatgpt-auth";
+import { authorizeDiscovery } from "@/lib/community-auth";
 import { buildSynthHtml, validateSynthSettings } from "@/lib/foundation-builder";
+import { readBoundedJson } from "@/lib/http-guards";
 import upstream from "@/vendor/audiosynth/audiosynth.js?raw";
 import license from "@/vendor/audiosynth/LICENSE?raw";
 
-const maxBodyBytes = 1024;
-
-async function readSettings(request: Request) {
-  const reader = request.body?.getReader();
-  if (!reader) return null;
-  const decoder = new TextDecoder();
-  let size = 0;
-  let body = "";
-  try {
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) return validateSynthSettings(JSON.parse(body + decoder.decode()));
-      size += value.byteLength;
-      if (size > maxBodyBytes) {
-        await reader.cancel();
-        return null;
-      }
-      body += decoder.decode(value, { stream: true });
-    }
-  } catch {
-    return null;
-  } finally {
-    reader.releaseLock();
-  }
-}
+const MAX_BODY_BYTES = 1024;
 
 export async function POST(request: Request) {
-  if (!(await getChatGPTUser()))
-    return Response.json({ error: "Sign in to build a remix." }, { status: 401 });
-  const settings = await readSettings(request);
-  if (!settings)
-    return Response.json({ error: "Choose a supported instrument, octave, and note length." }, { status: 400 });
+  if (request.headers.get("origin") !== new URL(request.url).origin) {
+    return Response.json(
+      { error: "Cross-origin requests are not allowed." },
+      { status: 403, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+  const auth = await authorizeDiscovery(request, "foundations-render");
+  if (!auth.ok) return auth.response;
+  const parsed = await readBoundedJson(request, MAX_BODY_BYTES);
+  if (!parsed.ok) {
+    return Response.json(
+      { error: parsed.error },
+      { status: parsed.status, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+  const settings = validateSynthSettings(parsed.value);
+  if (!settings) {
+    return Response.json(
+      { error: "Choose a supported instrument, octave, and note length." },
+      { status: 400, headers: { "Cache-Control": "no-store" } },
+    );
+  }
   return new Response(buildSynthHtml(settings, upstream, license), {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
@@ -44,4 +38,3 @@ export async function POST(request: Request) {
     },
   });
 }
-

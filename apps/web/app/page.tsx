@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import {
   useEffect,
   useLayoutEffect,
@@ -3699,7 +3700,8 @@ export default function Home() {
 
         <footer className="page-footer" data-testid="page-footer">
           <span className="page-footer-line">
-            OpenSorts <span className="footer-star">✦</span> Browser-local open-source board · Pinned evidence for human review.
+            OpenSorts <span className="footer-star">✦</span> Browser-local open-source board · Pinned evidence for human review ·{" "}
+            <Link href="/legal">Privacy, Terms &amp; Takedown</Link>
           </span>
         </footer>
       </div>

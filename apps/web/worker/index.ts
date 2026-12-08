@@ -31,6 +31,7 @@ function withSecurityHeaders(response: Response): Response {
     if (!headers.has(name)) headers.set(name, value);
   };
   set("Content-Security-Policy", CONTENT_SECURITY_POLICY);
+  set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
   set("X-Frame-Options", "DENY");
   set("X-Content-Type-Options", "nosniff");
   set("Referrer-Policy", "strict-origin-when-cross-origin");

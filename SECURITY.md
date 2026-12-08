@@ -4,7 +4,9 @@ OpenSorts is an early-stage project. Please report vulnerabilities privately rat
 
 ## Reporting
 
-Use GitHub's **Report a vulnerability** button on the repository's Security tab (private advisory). Include what you found, how to reproduce it, and the impact you believe it has. You should get an acknowledgement within a few days.
+Use GitHub's **Report a vulnerability** button on the repository's Security tab (private advisory), or email `thoughtformerstudio@proton.me` if private advisories are unavailable. Include what you found, how to reproduce it, and the impact you believe it has. You should get an acknowledgement within a few days.
+
+For abuse reports, privacy requests, or DMCA / copyright takedowns, see `/legal` in the app or email `thoughtformerstudio@proton.me`.
 
 ## Scope
 

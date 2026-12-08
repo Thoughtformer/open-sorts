@@ -26,7 +26,7 @@ This document describes the private, account-scoped **Model Context Protocol (MC
 4. **`preview_project_draft`** (`readOnlyHint: true`) — Turns a brainstorm into a private draft preview (title, original notes, guidelines, goals, milestones, requested research, optional vetted `sourceIds`, **supports zero-source drafts** `sourceIds: []`, optional `suggestKeywords` review suggestions). Writes **nothing** to `workspace_sync`; issues a 15-minute single-use server-stored `confirmationToken` bound to `owner_id` + `idempotencyKey`.
 5. **`confirm_save_project_draft`** (`readOnlyHint: false`, `idempotentHint: true`) — Requires `confirm: true` and an unexpired, owner-matching `confirmationToken`. Uses `mcp_idempotency` to prevent duplicate saves and optimistic revision checks on `workspace_sync`. Saved drafts are strictly **private** (`publishedCardId` is never set; `shared_projects` is never written).
 
-## 3. Live HTTPS Configuration Prerequisites (Owner & Codex Handoff)
+## 3. Live HTTPS Configuration Prerequisites
 
 Live end-to-end testing in ChatGPT requires the following deployment configuration (never commit secrets to git):
 
