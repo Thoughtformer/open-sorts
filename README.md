@@ -1,34 +1,49 @@
 # OpenSorts
 
-An early-stage consumer workspace that helps people discover existing open-source software and turn it into something of their own with AI.
+**Status: early public demo** · Live demo: [opensorts.pages.dev](https://opensorts.pages.dev)
 
-## Product promise
+OpenSorts is a browser-first workspace for finding open-source projects, saving what inspires you, and turning ideas into boards and project briefs — with commit-pinned license details one click away.
 
-Describe an idea, discover useful foundations, combine capabilities, and iterate in ordinary language. People should not need to understand repositories, package managers, terminals, or development environments to get started.
+## Quick start
+
+```bash
+cd apps/web
+npm ci
+npm run dev
+```
+
+Verify locally with `npm test`, `npm run typecheck`, `npm run lint`, and `npm run build:pages`. See [apps/web/README.md](apps/web/README.md) and [docs/deploy-pages.md](docs/deploy-pages.md) for deployment details.
 
 ## Three entrances, one workspace
 
-1. **Start with an idea.** Describe what you want. The platform searches for applicable projects and components, verifies promising candidates, and proposes foundations.
-2. **Start by exploring.** Browse friendly images, demonstrations, and descriptions of what software does. Open an interesting project and describe changes.
-3. **Start by combining.** Select multiple projects and ask what they could become together, or request a specific capability from one with an experience inspired by another.
+1. **Start with an idea.** Describe what you want in ordinary language. OpenSorts searches public GitHub and GitLab repositories, checks license evidence, and proposes foundations.
+2. **Start by exploring.** Browse curated shelves with real screenshots and plain-language descriptions.
+3. **Start by combining.** Collect multiple projects onto a Source board, add notes/goals/milestones, and export portable Markdown, JSON, or ZIP briefs.
 
-The catalog should feel expansive. A small initial set of supported execution environments must not redefine the product as a gallery of coding toys.
+## Roadmap
 
-## Product documents
+- **Now:** public demo, contextual tutorials, first-visit splash, security and accessibility pass
+- **Next:** read-only AI assistant connector (search, compare, project brief)
+- **Then:** assistant-assisted boards (add foundations, notes, milestones, with undo and an inbox for assistant drafts)
+- **Later:** public connector directories, community publishing and reviews (only if people use the core loop)
+
+See [docs/roadmap.md](docs/roadmap.md) for the full architectural stages.
+
+## Current limits
+
+Early-stage demo suitable for testing. Browser-local boards, live public GitHub/GitLab discovery, commit-pinned GitHub license inspection, portable exports, and small in-browser remix pilots work without sign-in. AI inference providers, arbitrary-code sandboxes, billing, and one-click private-repo OAuth are not implemented, and the MCP connector (`/api/mcp`) is paused pending OAuth review.
+
+## Product & architecture docs
 
 - [OpenSorts brand brief](docs/opensorts-brand-brief.md)
-
 - [Product requirements](docs/product.md)
 - [Architecture and implementation sequence](docs/architecture.md)
 - [Build roadmap](docs/roadmap.md)
 - [Outcome-based categories and filtering](docs/discovery-taxonomy.md)
+- [Cloudflare Pages deployment guide](docs/deploy-pages.md)
 
-## Tracking and development
+## Policies & notices
 
-Use [GitHub Issues](https://github.com/Thoughtformer/open-sorts/issues) for the implementation backlog. Read [AGENTS.md](AGENTS.md) before making changes. The first web workspace lives in [apps/web](apps/web/README.md), with local setup and verification commands there.
+Published by **Thoughtformer Studio Commons** under an All Rights Reserved (Source-Available) license for inspection and portfolio evaluation.
 
-## Current status
-
-Early-stage, suitable for user testing. The workspace includes live public GitHub and GitLab discovery, commit-pinned source and license inspection, browser-local boards with optional signed-in cloud sync, Creative Projects, Connect Existing Project (public repos, plus read-only private import with a signed-in account), community publishing with upvotes and reviews, public share links, and small in-browser remix pilots. AI inference providers, arbitrary-code sandboxes, billing, and one-click private-repo OAuth are not implemented, and the MCP connector is paused pending OAuth review. See the [app README](apps/web/README.md) for details and limits.
-
-See also: [LICENSE](LICENSE), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+See [LICENSE](LICENSE), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -1,8 +1,17 @@
 # Build roadmap
 
-Status: discovery and conversational interface implemented under apps/web, with live GitHub/GitLab search, browsing topics, GitHub license filters, GitHub source snapshots, and documentation preview extraction. Conversation guidance is template-based. AI composition planning and execution remain future stages.
+Status: early public demo live at [opensorts.pages.dev](https://opensorts.pages.dev).
 
-## 1. Discovery and creation workspace
+## Near-term milestones
+
+- **Now:** public demo, contextual tutorials, first-visit splash, security and accessibility pass
+- **Next:** read-only AI assistant connector (search, compare, project brief)
+- **Then:** assistant-assisted boards (add foundations, notes, milestones, with undo and an inbox for assistant drafts)
+- **Later:** public connector directories, community publishing and reviews (only if people use the core loop)
+
+## Architectural stages
+
+### 1. Discovery and creation workspace
 
 Choose a reversible application stack, create a runnable shell, and implement friendly project cards, search, project detail, multi-project selection, and an idea-first conversation. Use clearly labeled fixture data until live discovery is available. Save and restore workspace state. Include ordinary-language readiness states and source links.
 
