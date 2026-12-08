@@ -378,7 +378,7 @@ export const catalog: Project[] = starterProjects.map((p) =>
 
 /**
  * Full vetted curated catalog for Explore and offline browsing:
- * all verified entries processed from docs/grok-discovery-catalog.md plus
+ * all verified entries from the curated catalog audit plus
  * non-overlapping starter projects (preserving starter `catalog` and
  * `findProjects()` unchanged for existing workspace templates/tests).
  */

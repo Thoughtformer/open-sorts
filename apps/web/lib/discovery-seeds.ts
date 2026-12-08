@@ -59,7 +59,7 @@ export const editorialSourcesCatalog: Record<EditorialSourceId, EditorialSource>
     },
     "grok-verified-catalog": {
       id: "grok-verified-catalog",
-      label: "OpenSorts verified catalog (Grok leads audit)",
+      label: "OpenSorts verified catalog (curated audit)",
       url: "https://github.com/Thoughtformer/open-sorts",
       license: "Verified leads",
       scopeNote:

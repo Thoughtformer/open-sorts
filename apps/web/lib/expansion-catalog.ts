@@ -196,7 +196,7 @@ const rawExpansionProjects: readonly ExpansionInput[] = [
     license: "MIT",
   },
 
-  // --- Materialized Codex permittedSeeds (verified live 2026-11-29) ---
+  // --- Materialized permitted catalog seeds (verified live 2026-11-29) ---
   {
     repo: "KDE/krita",
     name: "Krita",
