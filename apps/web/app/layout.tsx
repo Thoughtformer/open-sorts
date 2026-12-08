@@ -2,9 +2,24 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://opensorts.pages.dev"),
   title: "OpenSorts — Discover and combine open-source foundations",
   description:
     "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+  openGraph: {
+    title: "OpenSorts — Discover and combine open-source foundations",
+    description:
+      "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+    type: "website",
+    siteName: "OpenSorts",
+    url: "/",
+  },
+  twitter: {
+    card: "summary",
+    title: "OpenSorts — Discover and combine open-source foundations",
+    description:
+      "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+  },
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
