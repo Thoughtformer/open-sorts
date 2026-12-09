@@ -409,7 +409,7 @@ test("dual and custom licenses preserve pinned evidence without falsely inferrin
   assert.ok(rustFormatted.additionalLicenseUrls.some((u) => u.endsWith("/LICENSE-MIT")));
   assert.ok(rustFormatted.additionalLicenseUrls.some((u) => u.endsWith("/COPYRIGHT")));
 
-  // Preserve Codex's stale-MIT and mismatch protections
+  // Preserve stale-MIT and license-mismatch protections
   const staleMit: Project = {
     ...videogrep,
     license: "MIT",
