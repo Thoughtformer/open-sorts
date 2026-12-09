@@ -2,8 +2,7 @@
  * Frozen versioned frontend/backend contract for OpenSorts intent-first discovery.
  *
  * Route: POST /api/discover/intent (authenticated Sites visitor gate)
- * Ownership: Contract frozen by Gemini (Phase R0); backend implemented by Codex;
- * frontend consumer implemented by Gemini in Phase R2.
+ * Shared request/response contract between the discovery API backend and frontend consumer.
  *
  * Non-negotiable invariants:
  * - Return 0..3 recommendations; never pad weak/noisy results to hit 3.

@@ -1,13 +1,13 @@
 # Build roadmap
 
-Status: early public demo live at [opensorts.pages.dev](https://opensorts.pages.dev).
+Status: live and in active development at [opensorts.pages.dev](https://opensorts.pages.dev).
 
 ## Near-term milestones
 
-- **Now:** public demo, contextual tutorials, first-visit splash, security and accessibility pass
+- **Now:** live site, contextual tutorials, security and accessibility pass
 - **Next:** read-only AI assistant connector (search, compare, project brief)
-- **Then:** assistant-assisted boards (add foundations, notes, milestones, with undo and an inbox for assistant drafts)
-- **Later:** public connector directories, community publishing and reviews (only if people use the core loop)
+- **Then:** assistant-assisted boards with undo and a draft inbox
+- **Later:** public connector directories; community publishing only if people use the core loop
 
 ## Architectural stages
 

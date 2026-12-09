@@ -3,7 +3,7 @@ import type { Project } from "./catalog.ts";
 import { editorialSourcesCatalog } from "./discovery-seeds.ts";
 
 /**
- * Verified curated entries processed from docs/grok-discovery-catalog.md.
+ * Verified curated entries from the OpenSorts catalog audit.
  * Live reachability, root license presence, and official cover URLs (HTTP 200/206 image/*)
  * were verified on 2026-11-27. Preserves category assignments and cross-listings.
  *

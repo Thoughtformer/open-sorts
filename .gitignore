@@ -27,8 +27,7 @@ __pycache__/
 Thumbs.db
 
 # Local reviews, internal trials, and scratch archives
-claude-reviews/
-gemini-reviews/
+*-reviews/
 trial-results/
 trial-tools/
 CC00N-HANDOFF.md
