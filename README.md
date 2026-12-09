@@ -1,8 +1,10 @@
 # OpenSorts
 
-**Status: early public demo** · Live demo: [opensorts.pages.dev](https://opensorts.pages.dev)
+**Live and in active development** · [Open the live site](https://opensorts.pages.dev) · **Source-available, all rights reserved** ([LICENSE](LICENSE))
 
 OpenSorts is a browser-first workspace for finding open-source projects, saving what inspires you, and turning ideas into boards and project briefs — with commit-pinned license details one click away.
+
+![OpenSorts Explore view showing curated open-source project shelves](docs/assets/explore-preview.png)
 
 ## Quick start
 
@@ -22,16 +24,16 @@ Verify locally with `npm test`, `npm run typecheck`, `npm run lint`, and `npm ru
 
 ## Roadmap
 
-- **Now:** public demo, contextual tutorials, first-visit splash, security and accessibility pass
+- **Now:** live site, contextual tutorials, security and accessibility pass
 - **Next:** read-only AI assistant connector (search, compare, project brief)
-- **Then:** assistant-assisted boards (add foundations, notes, milestones, with undo and an inbox for assistant drafts)
-- **Later:** public connector directories, community publishing and reviews (only if people use the core loop)
+- **Then:** assistant-assisted boards with undo and a draft inbox
+- **Later:** public connector directories; community publishing only if people use the core loop
 
 See [docs/roadmap.md](docs/roadmap.md) for the full architectural stages.
 
 ## Current limits
 
-Early-stage demo suitable for testing. Browser-local boards, live public GitHub/GitLab discovery, commit-pinned GitHub license inspection, portable exports, and small in-browser remix pilots work without sign-in. AI inference providers, arbitrary-code sandboxes, billing, and one-click private-repo OAuth are not implemented, and the MCP connector (`/api/mcp`) is paused pending OAuth review.
+Browser-local boards, live public GitHub/GitLab discovery, commit-pinned GitHub license inspection, portable exports, and small in-browser remix pilots work without sign-in. AI inference providers, arbitrary-code sandboxes, billing, and one-click private-repo OAuth are not implemented, and the MCP connector (`/api/mcp`) is paused pending OAuth review.
 
 ## Product & architecture docs
 
@@ -44,6 +46,6 @@ Early-stage demo suitable for testing. Browser-local boards, live public GitHub/
 
 ## Policies & notices
 
-Published by **Thoughtformer Studio Commons** under an All Rights Reserved (Source-Available) license for inspection and portfolio evaluation.
+Published by **Thoughtformer Studio Commons** under an All Rights Reserved (Source-Available) license for inspection and portfolio evaluation. Outside code pull requests are not accepted at this stage (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 See [LICENSE](LICENSE), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
