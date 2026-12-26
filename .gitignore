@@ -34,3 +34,6 @@ CC00N-HANDOFF.md
 /tests/
 *.7z
 thoughtformer-release-review-playbook*.zip
+
+# Local agent tool logs
+.jackalope/

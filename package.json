@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "@ai-hero/sandcastle": "^0.20.0",
+    "tsx": "^4.23.16"
+  },
+  "private": true,
+  "scripts": {
+    "sandcastle": "tsx .sandcastle/main.mts"
+  }
+}
