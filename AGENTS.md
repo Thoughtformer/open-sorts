@@ -25,3 +25,17 @@ Read README.md, docs/product.md, and docs/architecture.md before implementation.
 ## Current state
 
 The web interface is under apps/web using React, TypeScript, and the Sites Vinext starter. Read apps/web/README.md for setup and limits. Discovery connects to public GitHub and GitLab APIs; source pinning and documentation preview extraction currently support GitHub only. Conversation guidance remains template-based. Keep CC0 distinct from other licenses, never equate public visibility with reuse rights, and retain attribution for previews. No inference provider or execution runtime is connected. See docs/roadmap.md and GitHub Issues for next work.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues on Thoughtformer/open-sorts; external PRs are not a triage surface. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
