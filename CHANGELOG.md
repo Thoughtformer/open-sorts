@@ -2,6 +2,9 @@
 
 ## Unreleased: pre-testing hardening
 
+### Explore
+- Share pages: the OpenSorts mark opens that project on Explore. Discover and Export stay green and are italic; hyphens are white (including the social image).
+
 ### Operator
 - Owner catalog ingest: drop a Brave/Chrome bookmark export in `bookmarks/`, then `/catalog-ingest` (or `npm run ingest` from `apps/web`) inspects new GitHub/GitLab URLs, skips catalog copies, and applies passing cards to `ingested-catalog.ts`. No public page. See [docs/catalog-ingest.md](docs/catalog-ingest.md).
 - Owner catalog bolster: `/catalog-bolster` researches at least ten new repos per Explore category (X first), skips catalog copies, screens public security databases, then ingest. See [docs/catalog-bolster.md](docs/catalog-bolster.md).

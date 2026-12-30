@@ -3,6 +3,7 @@ import Link from "next/link";
 import { headers } from "next/headers";
 import { pitch, resolveShare, type Props } from "./share-data";
 import { SortMark } from "@/components/sort-mark";
+import { exploreProjectHref } from "@/lib/share-links";
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const share = await resolveShare(props);
@@ -32,12 +33,22 @@ export default async function SharePage(props: Props) {
   return (
     <main style={{ maxWidth: "42rem", margin: "0 auto", padding: "2rem 1rem", textAlign: "center" }}>
       <p>Repo shared from</p>
-      <Link href="/" aria-label="OpenSorts home" style={{ display: "inline-grid", justifyItems: "center", gap: ".5rem", color: "inherit" }}>
+      <Link
+        href={share ? exploreProjectHref(share.url) : "/"}
+        aria-label={share ? `View ${share.name} on OpenSorts` : "OpenSorts home"}
+        style={{ display: "inline-grid", justifyItems: "center", gap: ".5rem", color: "inherit" }}
+      >
         <span style={{ display: "block", width: "4.5rem" }}><SortMark /></span>
         <strong className="splash-wordmark">Open<em style={{ color: "var(--accent, #e58d58)" }}>Sorts</em></strong>
       </Link>
-      <p style={{ color: "#71ce9a", fontWeight: 700 }}>
-        Discover - <em style={{ color: "#e3a06f" }}>Brainstorm</em> - Export - <em style={{ color: "#e3a06f" }}>Repeat</em>
+      <p style={{ fontWeight: 700 }}>
+        <em style={{ color: "#71ce9a" }}>Discover</em>
+        <span style={{ color: "#fff" }}> - </span>
+        <em style={{ color: "#e3a06f" }}>Brainstorm</em>
+        <span style={{ color: "#fff" }}> - </span>
+        <em style={{ color: "#71ce9a" }}>Export</em>
+        <span style={{ color: "#fff" }}> - </span>
+        <em style={{ color: "#e3a06f" }}>Repeat</em>
       </p>
       {share ? (
         <article style={{ marginTop: "2rem" }}>

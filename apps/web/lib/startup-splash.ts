@@ -70,13 +70,15 @@ export function shouldCoverOnInitialLoad({
   replay,
   reducedMotion,
   onboardingDone,
+  openSharedProject = false,
 }: {
   replay: boolean;
   reducedMotion: boolean;
   onboardingDone: boolean;
+  openSharedProject?: boolean;
 }): boolean {
   if (replay) return true;
-  if (onboardingDone || reducedMotion) return false;
+  if (openSharedProject || onboardingDone || reducedMotion) return false;
   return true;
 }
 
@@ -92,13 +94,18 @@ export function resolveInitialIntroFlow({
   replay,
   reducedMotion,
   onboardingDone,
+  openSharedProject = false,
 }: {
   replay: boolean;
   reducedMotion: boolean;
   onboardingDone: boolean;
+  openSharedProject?: boolean;
 }): InitialIntroResolution {
   if (replay) {
     return { phase: "splash-to-guide", replay: true, concealMainGui: true };
+  }
+  if (openSharedProject) {
+    return { phase: "done", replay: false, concealMainGui: false };
   }
   if (onboardingDone) {
     return { phase: "done", replay: false, concealMainGui: false };

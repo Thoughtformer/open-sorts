@@ -68,8 +68,9 @@ export async function GET(request: Request) {
   const text = (label: string, style: Style = {}) => createElement("span", { style }, label);
   const tag = (label: string, accent = false) => text(label, {
     color: accent ? orange : green,
-    fontStyle: accent ? "italic" : "normal",
+    fontStyle: "italic",
   });
+  const dash = () => text("-", { color: "#ffffff" });
   return new ImageResponse(
     box({
       width: "100%", height: "100%", background: "#101217", color: "#f5f2ed",
@@ -80,8 +81,8 @@ export async function GET(request: Request) {
         text("Repo shared from", { fontSize: 24, color: "#b9b8c5" }),
         box({ width: 76, height: 76, marginTop: 16 }, createElement("img", { src: "data:image/svg+xml;base64," + btoa(logo), width: 76, height: 76 })),
         box({ fontSize: 75, marginTop: 8 }, text("Open"), text("Sorts", { color: orange, fontStyle: "italic" })),
-        box({ fontSize: 24, gap: 8 }, tag("Discover"), text("-"), tag("Brainstorm", true),
-          text("-"), tag("Export"), text("-"), tag("Repeat", true)),
+        box({ fontSize: 24, gap: 8 }, tag("Discover"), dash(), tag("Brainstorm", true),
+          dash(), tag("Export"), dash(), tag("Repeat", true)),
         text(share.name.slice(0, 75), { marginTop: 34, fontSize: 42, maxWidth: 680 }),
         share.description ? text(share.description.slice(0, 145), {
           fontSize: 23, marginTop: 10, maxWidth: 640, color: "#b9b8c5",

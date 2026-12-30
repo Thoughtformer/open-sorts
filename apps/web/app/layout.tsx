@@ -34,6 +34,7 @@ const introCoverInitScript = `
   if (location.pathname !== "/") return;
   var root = document.documentElement;
   var replay = new URLSearchParams(location.search).get("intro") === "replay";
+  var openProject = Boolean(new URLSearchParams(location.search).get("project"));
   var reduced = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   var seen = false;
   try {
@@ -41,7 +42,7 @@ const introCoverInitScript = `
   } catch (e) {
     seen = false;
   }
-  if (replay || (!seen && !reduced)) {
+  if (replay || (!openProject && !seen && !reduced)) {
     root.dataset.introCover = "active";
     window.__osIntroCoverTimer = setTimeout(function() {
       delete root.dataset.introCover;

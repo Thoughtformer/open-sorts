@@ -15,7 +15,7 @@ import {
   toggleRelatedCreativeProject,
   updateBoardDetails,
 } from "../lib/workspace.ts";
-import { curatedCatalog, findCuratedProjects } from "../lib/catalog.ts";
+import { curatedCatalog, findCatalogProjectBySource, findCuratedProjects } from "../lib/catalog.ts";
 import { verifiedProjectVisuals } from "../lib/verified-visuals.ts";
 import {
   buildCreativeProjectBrief,
@@ -37,6 +37,7 @@ import {
 } from "../lib/profile-settings.ts";
 import {
   buildRepoShareTargets,
+  exploreProjectHref,
   isPrivateOrLanOrigin,
   X_MAX_CHARS,
   X_SAFE_MAX_LITERAL_CHARS,
@@ -517,6 +518,14 @@ test("repo share link builder validates canonical HTTPS URLs and creates honest 
   assert.match(targets.xUrl, /^https:\/\/x\.com\/intent\/tweet\?/);
   assert.match(targets.mailtoUrl, /^mailto:\?subject=/);
   assert.equal(new URL(targets.shareUrl).searchParams.get("source"), targets.canonicalUrl);
+  assert.equal(
+    new URL(`https://opensorts.pages.dev${exploreProjectHref(targets.canonicalUrl)}`).searchParams.get("project"),
+    targets.canonicalUrl,
+  );
+  assert.equal(
+    findCatalogProjectBySource("https://github.com/wled/WLED")?.repo.toLowerCase(),
+    "wled/wled",
+  );
   assert.equal(new URL(targets.shareUrl).searchParams.get("cover"), "https://raw.githubusercontent.com/qgis/QGIS/main/screenshot.png");
   assert.ok(targets.discordCopyText.includes(targets.shareUrl));
   assert.ok(targets.instagramCopyText.includes(targets.shareUrl));

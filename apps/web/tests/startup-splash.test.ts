@@ -101,6 +101,25 @@ test("first visit plays splash then Getting Started, returning visits skip both,
     resolveInitialIntroFlow({ replay: true, reducedMotion: false, onboardingDone: true }),
     { phase: "splash-to-guide", replay: true, concealMainGui: true },
   );
+
+  assert.equal(
+    shouldCoverOnInitialLoad({
+      replay: false,
+      reducedMotion: false,
+      onboardingDone: false,
+      openSharedProject: true,
+    }),
+    false,
+  );
+  assert.deepEqual(
+    resolveInitialIntroFlow({
+      replay: false,
+      reducedMotion: false,
+      onboardingDone: false,
+      openSharedProject: true,
+    }),
+    { phase: "done", replay: false, concealMainGui: false },
+  );
 });
 
 test("onboarding splits cleanly into 3 Getting Started cards and 9 contextual tips covering all 12 steps", () => {

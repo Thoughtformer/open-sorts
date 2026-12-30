@@ -37,9 +37,11 @@ import {
 } from "lucide-react";
 import {
   curatedCatalog,
+  findCatalogProjectBySource,
   findCuratedProjects,
   type Project,
 } from "@/lib/catalog";
+import { safeShareRepoUrl } from "@/lib/share-links";
 import {
   MAX_CONNECTED_PROJECTS,
   MAX_CREATIVE_PROJECTS,
@@ -911,9 +913,16 @@ export default function Home() {
     const reducedMotion =
       typeof window !== "undefined" &&
       Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
-    const replay =
-      typeof window !== "undefined" &&
-      new URLSearchParams(window.location.search).get("intro") === "replay";
+    const search =
+      typeof window !== "undefined"
+        ? new URLSearchParams(window.location.search)
+        : new URLSearchParams();
+    const replay = search.get("intro") === "replay";
+    const projectParam = search.get("project");
+    const sharedSource = projectParam ? safeShareRepoUrl(projectParam) : null;
+    const sharedProject = sharedSource
+      ? findCatalogProjectBySource(sharedSource)
+      : undefined;
     let onboardingDone = false;
     try {
       onboardingDone = localStorage.getItem(introSeenStorageKey) === "1";
@@ -924,6 +933,7 @@ export default function Home() {
       replay,
       reducedMotion,
       onboardingDone,
+      openSharedProject: Boolean(sharedProject),
     });
     queueMicrotask(() => {
       if (!active) return;
@@ -933,6 +943,11 @@ export default function Home() {
       setSplashReplay(resolved.replay);
       setSplashFadingToGuide(false);
       setIntroPhase(resolved.phase);
+      if (sharedProject) {
+        setView("explore");
+        setDetail(sharedProject);
+        if (sharedProject.category) setCategory(sharedProject.category);
+      }
       if (resolved.phase === "done") {
         delete document.documentElement.dataset.introCover;
         delete document.documentElement.dataset.splashPending;

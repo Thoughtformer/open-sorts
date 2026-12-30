@@ -905,6 +905,12 @@ export function findProjects(query: string): Project[] {
   return scoreCatalogQuery(catalog, query);
 }
 
+export function findCatalogProjectBySource(source: string): Project | undefined {
+  const needle = source.trim().toLowerCase();
+  if (!needle) return undefined;
+  return curatedCatalog.find((project) => project.source.toLowerCase() === needle);
+}
+
 export function findCuratedProjects(query: string): Project[] {
   return scoreCatalogQuery(curatedCatalog, query);
 }

@@ -30,6 +30,13 @@ export type ShareTargets = {
 export const X_MAX_CHARS = 280;
 export const X_SAFE_MAX_LITERAL_CHARS = 260;
 
+/** Home Explore URL that opens this project's card. */
+export function exploreProjectHref(source: string): string {
+  const url = safeShareRepoUrl(source);
+  if (!url) return "/";
+  return `/?project=${encodeURIComponent(url)}`;
+}
+
 export function safeShareRepoUrl(raw: string): string | null {
   try {
     const parsed = new URL(raw.trim());
