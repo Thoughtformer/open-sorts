@@ -22,7 +22,7 @@ export async function GET(request: Request) {
     status: share ? 200 : 404,
     headers: {
       "Content-Type": "text/html; charset=utf-8",
-      "Cache-Control": "public, max-age=120",
+      "Cache-Control": "public, max-age=300",
     },
   });
 }

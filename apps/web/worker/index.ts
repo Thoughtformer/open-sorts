@@ -1,6 +1,7 @@
 import handler from "vinext/server/fetch-handler";
 import { runWithConnectorBinding } from "../lib/connector-context";
 import type { ConnectorBinding } from "../lib/connector-contract.mjs";
+import { prepareShareWorkerRequest, withShareCacheControl } from "../lib/share-social";
 
 /**
  * Baseline browser protections for every response. script-src keeps
@@ -64,9 +65,13 @@ const worker = {
         },
       };
     }
+    const prepared = prepareShareWorkerRequest(request);
     // Skip in dev so Vite HMR and the preview connector keep working.
-    const respond = runWithConnectorBinding(binding, () => handler.fetch(request, env, ctx));
-    return import.meta.env.DEV ? respond : Promise.resolve(respond).then(withSecurityHeaders);
+    const respond = runWithConnectorBinding(binding, () => handler.fetch(prepared.request, env, ctx));
+    if (import.meta.env.DEV) return respond;
+    return Promise.resolve(respond)
+      .then(withSecurityHeaders)
+      .then((response) => withShareCacheControl(response, prepared.cacheControl));
   },
 };
 

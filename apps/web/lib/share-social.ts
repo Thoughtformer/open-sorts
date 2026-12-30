@@ -20,13 +20,71 @@ export function isShareCardCrawler(userAgent: string | null | undefined): boolea
   return Boolean(userAgent && SHARE_CARD_CRAWLER.test(userAgent));
 }
 
-/** Exact `/share` only — never `/share/image` or `/share/card`. */
+export type ShareCrawlerRequestHints = {
+  dest?: string | null;
+  rsc?: string | null;
+};
+
+/**
+ * Exact `/share` only — never `/share/image` or `/share/card`.
+ * Known bots always get the crawler HTML. Browser navigations send
+ * Sec-Fetch-Dest: document and keep the React page. Unfurlers (X composer
+ * included) often omit that header, so missing dest is treated as a crawler.
+ */
 export function shouldServeShareCrawlerCard(
   pathname: string,
   userAgent: string | null | undefined,
+  hints: ShareCrawlerRequestHints = {},
 ): boolean {
   const path = pathname.replace(/\/+$/, "") || "/";
-  return path === "/share" && isShareCardCrawler(userAgent);
+  if (path !== "/share") return false;
+  if (hints.rsc === "1") return false;
+  if (isShareCardCrawler(userAgent)) return true;
+  if (hints.dest === "document" || hints.dest === "empty") return false;
+  return !hints.dest;
+}
+
+const SHARE_IMAGE_CACHE = "public, max-age=604800";
+const SHARE_CARD_CACHE = "public, max-age=300";
+
+/** Worker/edge: alias `.png` and send crawlers to `/share/card` before Vinext. */
+export function prepareShareWorkerRequest(request: Request): {
+  request: Request;
+  cacheControl: string | null;
+} {
+  const url = new URL(request.url);
+  const path = url.pathname.replace(/\/+$/, "") || "/";
+  if (path === "/share/image" || path === "/share/image.png") {
+    if (path === "/share/image.png") {
+      url.pathname = "/share/image";
+      request = new Request(url.toString(), request);
+    }
+    return { request, cacheControl: SHARE_IMAGE_CACHE };
+  }
+  if (
+    shouldServeShareCrawlerCard(path, request.headers.get("user-agent"), {
+      dest: request.headers.get("sec-fetch-dest"),
+      rsc: request.headers.get("rsc"),
+    })
+  ) {
+    url.pathname = SHARE_CRAWLER_CARD_PATH;
+    return {
+      request: new Request(url.toString(), request),
+      cacheControl: SHARE_CARD_CACHE,
+    };
+  }
+  return { request, cacheControl: null };
+}
+
+export function withShareCacheControl(response: Response, cacheControl: string | null): Response {
+  if (!cacheControl || response.status === 101) return response;
+  const headers = new Headers(response.headers);
+  headers.set("Cache-Control", cacheControl);
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
 }
 
 export function shareImageRateLimitMax(userAgent: string | null | undefined): number {
@@ -60,7 +118,7 @@ export function shareCardImageUrl(origin: string, searchParams: URLSearchParams)
   if (typeof source === "string" && source) params.set("source", source);
   if (typeof cover === "string" && cover) params.set("cover", cover);
   if (!params.has("source")) return undefined;
-  return `${origin}/share/image?${params}`;
+  return `${origin}/share/image.png?${params}`;
 }
 
 export function escapeShareHtml(value: string): string {
@@ -91,6 +149,7 @@ export function buildShareCrawlerHtml(input: ShareCrawlerHtmlInput): string {
         `<meta property="og:image:width" content="1200" />`,
         `<meta property="og:image:height" content="630" />`,
         `<meta property="og:image:alt" content="${title}" />`,
+        `<meta property="og:image:type" content="image/png" />`,
         `<meta name="twitter:image" content="${imageUrl}" />`,
       ].join("\n")
     : "";

@@ -73,7 +73,7 @@ export async function GET(request: Request) {
     fontStyle: "italic",
   });
   const dash = () => text("-", { color: "#ffffff" });
-  return new ImageResponse(
+  const rendered = new ImageResponse(
     box({
       width: "100%", height: "100%", background: "#101217", color: "#f5f2ed",
       alignItems: "center", justifyContent: "center", padding: 46, gap: 42,
@@ -104,4 +104,13 @@ export async function GET(request: Request) {
       ],
     },
   );
+  const bytes = await rendered.arrayBuffer();
+  return new Response(bytes, {
+    status: 200,
+    headers: {
+      "Content-Type": "image/png",
+      "Content-Length": String(bytes.byteLength),
+      "Cache-Control": "public, max-age=604800",
+    },
+  });
 }

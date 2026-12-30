@@ -9,6 +9,8 @@ import {
   SHARE_IMAGE_VISITOR_LIMIT,
   buildShareCrawlerHtml,
   isShareCardCrawler,
+  prepareShareWorkerRequest,
+  shareCardImageUrl,
   shareImageRateLimitMax,
   shareSocialTagsAreInDocumentHead,
   shouldServeShareCrawlerCard,
@@ -21,7 +23,7 @@ const crawlerHtml = buildShareCrawlerHtml({
   description: "Discover - Brainstorm - Export - Repeat",
   pageUrl: "https://opensorts.pages.dev/share?source=https://github.com/danny-avila/LibreChat",
   imageUrl:
-    "https://opensorts.pages.dev/share/image?source=https://github.com/danny-avila/LibreChat",
+    "https://opensorts.pages.dev/share/image.png?source=https://github.com/danny-avila/LibreChat",
 });
 
 test("share crawler HTML places Open Graph and Twitter tags in the first head, not after it", () => {
@@ -68,7 +70,45 @@ test("only social unfurl crawlers are rewritten from /share, never /share/image"
   assert.equal(shouldServeShareCrawlerCard("/share/", "Twitterbot/1.0"), true);
   assert.equal(shouldServeShareCrawlerCard("/share/image", "Twitterbot/1.0"), false);
   assert.equal(shouldServeShareCrawlerCard("/share/card", "Twitterbot/1.0"), false);
-  assert.equal(shouldServeShareCrawlerCard("/share", "Mozilla/5.0"), false);
+  assert.equal(
+    shouldServeShareCrawlerCard("/share", "Mozilla/5.0", { dest: "document" }),
+    false,
+  );
+  assert.equal(shouldServeShareCrawlerCard("/share", "Mozilla/5.0"), true);
+  assert.equal(
+    shouldServeShareCrawlerCard("/share", "Mozilla/5.0", { dest: "empty" }),
+    false,
+  );
+});
+
+test("share worker request aliases image.png and caches crawler HTML and PNGs as public", () => {
+  const image = prepareShareWorkerRequest(
+    new Request("https://opensorts.pages.dev/share/image.png?source=https://github.com/a/b"),
+  );
+  assert.equal(new URL(image.request.url).pathname, "/share/image");
+  assert.match(image.cacheControl ?? "", /public/);
+  assert.match(image.cacheControl ?? "", /max-age=604800/);
+
+  const crawler = prepareShareWorkerRequest(
+    new Request("https://opensorts.pages.dev/share?source=https://github.com/a/b", {
+      headers: { "user-agent": "Twitterbot/1.0" },
+    }),
+  );
+  assert.equal(new URL(crawler.request.url).pathname, "/share/card");
+  assert.match(crawler.cacheControl ?? "", /public/);
+
+  const browser = prepareShareWorkerRequest(
+    new Request("https://opensorts.pages.dev/share?source=https://github.com/a/b", {
+      headers: { "user-agent": "Mozilla/5.0", "sec-fetch-dest": "document" },
+    }),
+  );
+  assert.equal(new URL(browser.request.url).pathname, "/share");
+  assert.equal(browser.cacheControl, null);
+
+  assert.match(
+    shareCardImageUrl("https://opensorts.pages.dev", new URLSearchParams({ source: "https://github.com/a/b" })) ?? "",
+    /\/share\/image\.png\?/,
+  );
 });
 
 test("share-image rate limit is higher for social crawlers than browsers", () => {
