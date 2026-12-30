@@ -3,6 +3,7 @@ import type { EditorialSource } from "./discovery-seeds.ts";
 import { grokCuratedCatalog } from "./grok-curated-catalog.ts";
 import { expandedWorkflowProjects } from "./workflow-catalog.ts";
 import { expansionCatalogProjects } from "./expansion-catalog.ts";
+import { ingestedCatalogProjects } from "./ingested-catalog.ts";
 import { applyVerifiedVisual } from "./verified-visuals.ts";
 
 export type ProjectHealthStatus =
@@ -578,6 +579,7 @@ for (const item of [
   ...expandedWorkflowProjects,
   ...expansionCatalogProjects,
   ...grokCuratedCatalog,
+  ...ingestedCatalogProjects,
 ]) {
   const key = item.repo.trim().toLowerCase();
   if (seenCuratedRepos.has(key)) continue;

@@ -4,7 +4,7 @@ This is a proposed architecture. Provider selection, pricing, and integration pe
 
 ## Separate discovery, planning, and execution
 
-**Catalog pipeline.** Use source-host APIs and permitted ingestion methods to collect metadata. Retain source URLs and pinned revisions. Index capability descriptions, languages, dependencies, license evidence, asset rights, available screenshots, and execution requirements. Refresh metadata independently of versioned runnable snapshots.
+**Catalog pipeline.** Use source-host APIs and permitted ingestion methods to collect metadata. Retain source URLs and pinned revisions. Index capability descriptions, languages, dependencies, license evidence, asset rights, available screenshots, and execution requirements. Refresh metadata independently of versioned runnable snapshots. Owner ingest of new Explore cards is a local CLI (`apps/web` `npm run ingest`), not a product page; see [catalog ingest](catalog-ingest.md). Category gap-fills use the same inbox after `/catalog-bolster` research; see [catalog bolster](catalog-bolster.md).
 
 **Search and recommendation.** Translate ordinary-language requests into candidate searches. Combine keyword and semantic retrieval. Retrieve a manageable set of candidates; do not download or send every matching repository to a model. Rank for relevance, capability evidence, compatibility, and preparation requirements. Explain the basis for recommendations.
 

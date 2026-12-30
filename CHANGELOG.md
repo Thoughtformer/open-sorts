@@ -2,6 +2,10 @@
 
 ## Unreleased: pre-testing hardening
 
+### Operator
+- Owner catalog ingest: drop a Brave/Chrome bookmark export in `bookmarks/`, then `/catalog-ingest` (or `npm run ingest` from `apps/web`) inspects new GitHub/GitLab URLs, skips catalog copies, and applies passing cards to `ingested-catalog.ts`. No public page. See [docs/catalog-ingest.md](docs/catalog-ingest.md).
+- Owner catalog bolster: `/catalog-bolster` researches at least ten new repos per Explore category (X first), skips catalog copies, screens public security databases, then ingest. See [docs/catalog-bolster.md](docs/catalog-bolster.md).
+
 ### Security
 - Upgraded Next.js (16.5.0), React (19.3.1), react-server-dom-webpack (19.3.1), vinext (1.4.7), @vitejs/plugin-rsc, zod (4.x), and fflate (0.7.5) to clear critical and high advisories in production dependencies.
 - Added Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and Permissions-Policy to all responses.

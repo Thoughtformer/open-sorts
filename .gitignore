@@ -37,3 +37,7 @@ thoughtformer-release-review-playbook*.zip
 
 # Local agent tool logs
 .jackalope/
+
+# Owner bookmark inbox dumps (keep README)
+/bookmarks/*
+!/bookmarks/README.md
