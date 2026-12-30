@@ -1,6 +1,6 @@
 # OpenSorts
 
-**Live and in active development** · [Open the live site](https://opensorts.pages.dev) · **Source-available, all rights reserved** ([LICENSE](LICENSE))
+**Live and in active development** · [Open Explore](https://opensorts.pages.dev) · **Source-available, all rights reserved** ([LICENSE](LICENSE))
 
 OpenSorts is a browser-first workspace for finding open-source projects, saving what inspires you, and turning ideas into boards and project briefs — with commit-pinned license details one click away.
 
@@ -18,8 +18,10 @@ Verify locally with `npm test`, `npm run typecheck`, `npm run lint`, and `npm ru
 
 ## Three entrances, one workspace
 
-1. **Start with an idea.** Describe what you want in ordinary language. OpenSorts searches public GitHub and GitLab repositories, checks license evidence, and proposes foundations.
-2. **Start by exploring.** Browse curated shelves with real screenshots and plain-language descriptions.
+The live site opens on **Explore**. From there:
+
+1. **Start by exploring.** Browse curated shelves with real screenshots and plain-language descriptions.
+2. **Start with an idea.** Describe what you want in ordinary language. OpenSorts searches public GitHub and GitLab repositories, checks license evidence, and proposes foundations.
 3. **Start by combining.** Collect multiple projects onto a Source board, add notes/goals/milestones, and export portable Markdown, JSON, or ZIP briefs.
 
 ## Where OpenSorts is going

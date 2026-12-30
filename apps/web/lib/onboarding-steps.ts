@@ -40,7 +40,7 @@ export const onboardingSteps: readonly OnboardingStep[] = [
     summary:
       "Explore groups ready-to-try tools into friendly shelves by creative goal, showing real screenshots first so you can see what each tool looks like.",
     detail:
-      "Click Explore in the left menu, then click the thumbs-up button to boost favorites just for you, or click Add to board to include a tool in your idea.",
+      "The site opens on Explore. Click the thumbs-up button to boost favorites just for you, or click Add to board to include a tool in your idea.",
     staticCaption:
       "Explore shelves show screenshots, thumbs-up local boosts, and Add to board buttons.",
   },

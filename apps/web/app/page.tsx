@@ -199,6 +199,7 @@ import type { CommunityProjectCard } from "@/lib/community-projects-server";
 import { SavedLibraryView } from "@/components/saved-library-view";
 import { LocalImage } from "@/components/local-image";
 import {
+  defaultLandingView,
   introSeenStorageKey,
   onboardingStorageKey,
   resolveInitialIntroFlow,
@@ -253,7 +254,7 @@ export default function Home() {
   const [state, setState] = useState<WorkspaceState>(initialState);
   const [ready, setReady] = useState(false);
   const [warning, setWarning] = useState("");
-  const [view, setView] = useState<View>("workspace");
+  const [view, setView] = useState<View>(defaultLandingView);
   const [introPhase, setIntroPhase] = useState<"checking" | InitialIntroPhase>(
     "checking",
   );
@@ -2114,8 +2115,8 @@ export default function Home() {
         <button
           type="button"
           className="brand"
-          onClick={() => setView("workspace")}
-          aria-label="OpenSorts source board"
+          onClick={() => setView("explore")}
+          aria-label="OpenSorts home"
         >
           <SortMark className="brand-symbol" />
           <span>OpenSorts</span>
@@ -2123,6 +2124,15 @@ export default function Home() {
 
         <div className="sidebar-section">Navigate</div>
         <nav aria-label="Main views">
+          <button
+            type="button"
+            className={`nav-item ${view === "explore" ? "active" : ""}`}
+            aria-current={view === "explore" ? "page" : undefined}
+            onClick={() => setView("explore")}
+          >
+            <Compass size={19} aria-hidden="true" />
+            <span>Explore</span>
+          </button>
           <button
             type="button"
             className={`nav-item ${view === "workspace" ? "active" : ""}`}
@@ -2157,15 +2167,6 @@ export default function Home() {
             <Bookmark size={19} aria-hidden="true" />
             <span>Saved library</span>
             <span className="count" title="Bookmarked projects">{state.saved.length}</span>
-          </button>
-          <button
-            type="button"
-            className={`nav-item ${view === "explore" ? "active" : ""}`}
-            aria-current={view === "explore" ? "page" : undefined}
-            onClick={() => setView("explore")}
-          >
-            <Compass size={19} aria-hidden="true" />
-            <span>Explore</span>
           </button>
         </nav>
 
@@ -2250,7 +2251,7 @@ export default function Home() {
           <button
             type="button"
             className="topbar-mobile-brand"
-            onClick={() => setView("workspace")}
+            onClick={() => setView("explore")}
             aria-label="OpenSorts home"
           >
             <SortMark className="brand-symbol" />
@@ -3808,6 +3809,15 @@ export default function Home() {
       <nav className="mobile-nav" aria-label="Mobile navigation">
         <button
           type="button"
+          className={`mobile-nav-item ${view === "explore" ? "active" : ""}`}
+          aria-current={view === "explore" ? "page" : undefined}
+          onClick={() => setView("explore")}
+        >
+          <Compass size={20} aria-hidden="true" />
+          <span>Explore</span>
+        </button>
+        <button
+          type="button"
           className={`mobile-nav-item ${view === "workspace" ? "active" : ""}`}
           aria-current={view === "workspace" ? "page" : undefined}
           onClick={openWorkspace}
@@ -3843,15 +3853,6 @@ export default function Home() {
           {state.saved.length > 0 && (
             <span className="mobile-nav-badge">{state.saved.length}</span>
           )}
-        </button>
-        <button
-          type="button"
-          className={`mobile-nav-item ${view === "explore" ? "active" : ""}`}
-          aria-current={view === "explore" ? "page" : undefined}
-          onClick={() => setView("explore")}
-        >
-          <Compass size={20} aria-hidden="true" />
-          <span>Explore</span>
         </button>
       </nav>
 

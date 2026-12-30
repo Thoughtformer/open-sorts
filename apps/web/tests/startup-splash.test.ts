@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import {
+  defaultLandingView,
   introSeenStorageKey,
   onboardingStorageKey,
   resolveInitialIntroFlow,
@@ -53,6 +54,10 @@ function createBrokenStorage(): StorageLike {
     },
   };
 }
+
+test("the live site lands on Explore rather than the source board", () => {
+  assert.equal(defaultLandingView, "explore");
+});
 
 test("first visit plays splash then Getting Started, returning visits skip both, and ?intro=replay still works", () => {
   assert.equal(introSeenStorageKey, "opensorts-intro-seen");
@@ -147,6 +152,10 @@ test("onboarding splits cleanly into 3 Getting Started cards and 9 contextual ti
     assert.ok(step.detail.trim().length > 15);
     assert.ok(step.staticCaption.trim().length > 15);
   }
+  const explore = gettingStartedSteps.find((step) => step.id === "explore-shelves");
+  assert.ok(explore);
+  assert.match(explore.detail, /opens on Explore/i);
+  assert.doesNotMatch(explore.detail, /Click Explore in the left menu/);
 });
 
 test("contextual tips fire once each, queue without stacking, reset cleanly, and show nothing when storage fails", () => {

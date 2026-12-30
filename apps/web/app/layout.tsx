@@ -3,22 +3,22 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://opensorts.pages.dev"),
-  title: "OpenSorts — Discover and combine open-source foundations",
+  title: "OpenSorts — Explore open-source foundations",
   description:
-    "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+    "Browse public open-source software by what you want to make, inspect commit-pinned license evidence, and collect foundations on a board.",
   openGraph: {
-    title: "OpenSorts — Discover and combine open-source foundations",
+    title: "OpenSorts — Explore open-source foundations",
     description:
-      "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+      "Browse public open-source software by what you want to make, inspect commit-pinned license evidence, and collect foundations on a board.",
     type: "website",
     siteName: "OpenSorts",
     url: "/",
   },
   twitter: {
     card: "summary",
-    title: "OpenSorts — Discover and combine open-source foundations",
+    title: "OpenSorts — Explore open-source foundations",
     description:
-      "Describe an idea, discover public open-source software, inspect commit-pinned license evidence, and combine foundations in one workspace.",
+      "Browse public open-source software by what you want to make, inspect commit-pinned license evidence, and collect foundations on a board.",
   },
   icons: {
     icon: [

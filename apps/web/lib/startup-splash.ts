@@ -1,6 +1,8 @@
 export const splashSessionKey = "open-sorts.splash.v1";
 export const introSeenStorageKey = "opensorts-intro-seen";
 export const onboardingStorageKey = "open-sorts.onboarding.v3";
+/** First screen after splash/guide: the live site opens on Explore. */
+export const defaultLandingView = "explore" as const;
 
 export const splashTiming = {
   /** Thin outer white outline fade-in window (ms). */
