@@ -16,6 +16,7 @@ import {
   sharePermalinkPaths,
   shareSocialTagsAreInDocumentHead,
   shouldServeShareCrawlerCard,
+  withShareCacheControl,
 } from "../lib/share-social.ts";
 
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -73,6 +74,10 @@ test("only social unfurl crawlers are rewritten from /share, never /share/image"
   assert.equal(shouldServeShareCrawlerCard("/share/card", "Twitterbot/1.0"), false);
   assert.equal(shouldServeShareCrawlerCard("/share/github/a/b", "Twitterbot/1.0"), true);
   assert.equal(shouldServeShareCrawlerCard("/share/github/a/b.png", "Twitterbot/1.0"), false);
+  assert.equal(
+    shouldServeShareCrawlerCard("/share/github/a/b", "Mozilla/5.0", { dest: "document" }),
+    true,
+  );
   assert.equal(
     shouldServeShareCrawlerCard("/share", "Mozilla/5.0", { dest: "document" }),
     false,
@@ -144,6 +149,25 @@ test("share worker request aliases image.png and caches crawler HTML and PNGs as
     source: "https://github.com/Orama-Interactive/Pixelorama",
     image: true,
   });
+});
+
+test("share PNG responses drop Vinext Vary and CSP so X can mirror the image", async () => {
+  const raw = new Response(new Uint8Array([137, 80, 78]), {
+    headers: {
+      "Content-Type": "image/png",
+      Vary: "RSC, Next-Router-State-Tree",
+      "Cache-Control": "private, no-store",
+      "Content-Security-Policy": "default-src 'self'",
+      "X-Frame-Options": "DENY",
+    },
+  });
+  const out = await withShareCacheControl(raw, "public, max-age=604800");
+  assert.equal(out.headers.get("Cache-Control"), "public, max-age=604800");
+  assert.equal(out.headers.get("Content-Type"), "image/png");
+  assert.equal(out.headers.get("Content-Length"), "3");
+  assert.equal(out.headers.get("Vary"), null);
+  assert.equal(out.headers.get("Content-Security-Policy"), null);
+  assert.equal(out.headers.get("X-Frame-Options"), null);
 });
 
 test("share-image rate limit is higher for social crawlers than browsers", () => {

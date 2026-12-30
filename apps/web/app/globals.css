@@ -8822,6 +8822,16 @@ html {
   left: 0;
 }
 
+.share-menu-preview {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-radius: calc(var(--radius-sm) - 1px);
+  background: var(--surface-2);
+  margin-bottom: 4px;
+}
+
 .share-menu-item {
   width: 100%;
   min-height: 40px;

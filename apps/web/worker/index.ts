@@ -69,9 +69,12 @@ const worker = {
     // Skip in dev so Vite HMR and the preview connector keep working.
     const respond = runWithConnectorBinding(binding, () => handler.fetch(prepared.request, env, ctx));
     if (import.meta.env.DEV) return respond;
-    return Promise.resolve(respond)
-      .then(withSecurityHeaders)
-      .then((response) => withShareCacheControl(response, prepared.cacheControl));
+    return Promise.resolve(respond).then((response) => {
+      if (prepared.cacheControl) {
+        return withShareCacheControl(response, prepared.cacheControl);
+      }
+      return withSecurityHeaders(response);
+    });
   },
 };
 

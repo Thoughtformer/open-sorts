@@ -567,8 +567,8 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
     // X draft URL + text counted literally stays safely under 280 (no -13 / upgrade prompt)
     const parsedIntent = new URL(dolphin.xUrl);
     const intentText = parsedIntent.searchParams.get("text") ?? "";
-    const intentUrl = parsedIntent.searchParams.get("url") ?? "";
-    const literalCombined = intentText ? `${intentText} ${intentUrl}` : intentUrl;
+    const intentUrl = intentText.split("\n")[0];
+    const literalCombined = intentText;
     assert.equal(dolphin.xLiteralCharCount, literalCombined.length);
     assert.ok(
       literalCombined.length <= X_SAFE_MAX_LITERAL_CHARS && literalCombined.length < X_MAX_CHARS,
@@ -582,6 +582,7 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
       "https://github.com/dolphin-emu/dolphin",
       "LAN X share should send the canonical original repo URL",
     );
+    assert.equal(parsedIntent.searchParams.get("url"), null);
 
     // Separate optional branded PNG download URL preserved locally with verified cover
     assert.equal(new URL(dolphin.shareImageUrl).origin, appOrigin);
@@ -613,9 +614,10 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
   assert.equal(new URL(hostedDolphin.shareUrl).origin, "https://opensorts.example");
   assert.equal(new URL(hostedDolphin.shareUrl).pathname, "/share/github/dolphin-emu/dolphin");
   assert.equal(
-    new URL(hostedDolphin.xUrl).searchParams.get("url"),
+    (new URL(hostedDolphin.xUrl).searchParams.get("text") ?? "").split("\n")[0],
     hostedDolphin.xShareUrl,
   );
+  assert.equal(new URL(hostedDolphin.xUrl).searchParams.get("url"), null);
   assert.equal(new URL(hostedDolphin.xShareUrl).origin, "https://opensorts.example");
   assert.equal(new URL(hostedDolphin.xShareUrl).pathname, "/share/github/dolphin-emu/dolphin");
   assert.ok(hostedDolphin.xLiteralCharCount <= X_SAFE_MAX_LITERAL_CHARS);
@@ -636,8 +638,8 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
     assert.ok(longSample);
     const longIntent = new URL(longSample.xUrl);
     const longText = longIntent.searchParams.get("text") ?? "";
-    const longUrl = longIntent.searchParams.get("url") ?? "";
-    const longLiteral = longText ? `${longText} ${longUrl}` : longUrl;
+    const longUrl = longText.split("\n")[0];
+    const longLiteral = longText;
     assert.equal(longSample.xLiteralCharCount, longLiteral.length);
     assert.ok(
       longLiteral.length <= X_SAFE_MAX_LITERAL_CHARS && longLiteral.length < X_MAX_CHARS,

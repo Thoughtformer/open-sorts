@@ -172,6 +172,17 @@ export function ShareRepoPopover({
           data-testid="share-repo-menu"
           onClick={(e) => e.stopPropagation()}
         >
+          {!targets.isLanOrigin && (
+            // Share card is a same-origin PNG route, not a Next image asset.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              className="share-menu-preview"
+              src={targets.shareImageUrl}
+              alt=""
+              width={240}
+              height={126}
+            />
+          )}
           <a
             role="menuitem"
             href={targets.xUrl}

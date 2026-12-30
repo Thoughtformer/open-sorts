@@ -5,7 +5,7 @@
 ### Explore
 - The live site opens on Explore (shelves and screenshots). Source board is still in the menu.
 - Share pages: the OpenSorts mark opens that project on Explore. Discover and Export stay green and are italic; hyphens are white (including the social image).
-- Share links for X and other social apps now put Open Graph and Twitter tags in the real document head, so preview cards can load. The React share page still streams metadata in the body (a Vinext limit); crawlers are sent a separate HTML card instead. Share images are cached as public PNGs so X can mirror them. Hosted share links use `/share/github/owner/repo` (and the matching `.png`) instead of a query string, which X’s composer can unfurl.
+- Share links for X and other social apps now put Open Graph and Twitter tags in the real document head, so preview cards can load. The React share page still streams metadata in the body (a Vinext limit); crawlers are sent a separate HTML card instead. Share images are cached as public PNGs so X can mirror them. Hosted share links use `/share/github/owner/repo` (and the matching `.png`) instead of a query string. Share PNG/HTML responses drop Vinext `Vary` and CSP headers that blocked X’s image proxy, and Share on X puts the link on the first line of the draft.
 
 ### Operator
 - Owner catalog ingest: drop a Brave/Chrome bookmark export in `bookmarks/`, then `/catalog-ingest` (or `npm run ingest` from `apps/web`) inspects new GitHub/GitLab URLs, skips catalog copies, and applies passing cards to `ingested-catalog.ts`. No public page. See [docs/catalog-ingest.md](docs/catalog-ingest.md).

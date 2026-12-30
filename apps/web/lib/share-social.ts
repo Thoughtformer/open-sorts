@@ -79,9 +79,8 @@ function isSharePagePath(pathname: string): boolean {
 
 /**
  * Share pages only — never `/share/image`, `/share/card`, or `.png` permalinks.
- * Known bots always get the crawler HTML. Browser navigations send
- * Sec-Fetch-Dest: document and keep the React page. Unfurlers (X composer
- * included) often omit that header, so missing dest is treated as a crawler.
+ * Path permalinks always return the crawler HTML (X often fetches like a
+ * browser). Query `/share` keeps the React page for real navigations.
  */
 export function shouldServeShareCrawlerCard(
   pathname: string,
@@ -90,6 +89,7 @@ export function shouldServeShareCrawlerCard(
 ): boolean {
   if (!isSharePagePath(pathname)) return false;
   if (hints.rsc === "1") return false;
+  if (parseSharePermalink(pathname)) return true;
   if (isShareCardCrawler(userAgent)) return true;
   if (hints.dest === "document" || hints.dest === "empty") return false;
   return !hints.dest;
@@ -160,11 +160,26 @@ export function prepareShareWorkerRequest(request: Request): {
   return { request, cacheControl: null };
 }
 
-export function withShareCacheControl(response: Response, cacheControl: string | null): Response {
+/**
+ * Vinext adds a long Vary list and the worker adds CSP/frame headers. X’s
+ * image proxy often refuses to mirror those responses. Rebuild a tiny header
+ * set and buffer the body so Content-Length is real.
+ */
+export async function withShareCacheControl(
+  response: Response,
+  cacheControl: string | null,
+): Promise<Response> {
   if (!cacheControl || response.status === 101) return response;
-  const headers = new Headers(response.headers);
+  const type = response.headers.get("content-type") ?? "";
+  const body = await response.arrayBuffer();
+  const headers = new Headers();
+  headers.set("Content-Type", type || "application/octet-stream");
+  headers.set("Content-Length", String(body.byteLength));
   headers.set("Cache-Control", cacheControl);
-  return new Response(response.body, {
+  if (type.startsWith("image/")) {
+    headers.set("X-Content-Type-Options", "nosniff");
+  }
+  return new Response(body, {
     status: response.status,
     statusText: response.statusText,
     headers,
@@ -242,7 +257,9 @@ export function buildShareCrawlerHtml(input: ShareCrawlerHtmlInput): string {
         `<meta property="og:image:height" content="630" />`,
         `<meta property="og:image:alt" content="${title}" />`,
         `<meta property="og:image:type" content="image/png" />`,
+        `<meta property="og:image:secure_url" content="${imageUrl}" />`,
         `<meta name="twitter:image" content="${imageUrl}" />`,
+        `<meta name="twitter:image:alt" content="${title}" />`,
       ].join("\n")
     : "";
 

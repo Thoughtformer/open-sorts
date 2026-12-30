@@ -269,16 +269,18 @@ export function buildRepoShareTargets(input: ShareRepoInput): ShareTargets | nul
     xShareUrl = canonicalUrl;
   }
 
-  const { text: xDraftText, literalCharCount: xLiteralCharCount } = buildCompactXDraft({
+  const { text: xDraftText } = buildCompactXDraft({
     cleanName,
     shortDesc,
     isLanOrigin,
     xShareUrl,
   });
-
+  // Put the URL first on its own line. X’s composer often ignores a `url=`
+  // param and fails to unfurl a link buried after a paragraph.
+  const xTweetText = xDraftText ? `${xShareUrl}\n\n${xDraftText}` : xShareUrl;
+  const xLiteralCharCount = xTweetText.length;
   const xQuery = new URLSearchParams();
-  if (xDraftText) xQuery.set("text", xDraftText);
-  xQuery.set("url", xShareUrl);
+  xQuery.set("text", xTweetText);
   const xUrl = `https://x.com/intent/tweet?${xQuery.toString()}`;
 
   const pitch = "Repo shared from OpenSorts\nDiscover - Brainstorm - Export - Repeat";
