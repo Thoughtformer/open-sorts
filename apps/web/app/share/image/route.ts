@@ -4,8 +4,9 @@ import { createElement, type ReactElement } from "react";
 import logo from "../../../public/favicon.svg?raw";
 import regular from "../fonts/Newsreader72pt-Medium.ttf?inline";
 import italic from "../fonts/Newsreader72pt-MediumItalic.ttf?inline";
-import { resolveShare } from "../share-data";
+import { resolveShareFromQuery } from "../share-data";
 import { checkSlidingRateLimit, clientRateKey } from "@/lib/http-guards";
+import { shareImageRateLimitMax } from "@/lib/share-social";
 
 type Style = React.CSSProperties;
 
@@ -47,7 +48,10 @@ function fontData(data: string): ArrayBuffer {
 }
 
 export async function GET(request: Request) {
-  const rate = checkSlidingRateLimit(clientRateKey("share-image", request), 30);
+  const rate = checkSlidingRateLimit(
+    clientRateKey("share-image", request),
+    shareImageRateLimitMax(request.headers.get("user-agent")),
+  );
   if (!rate.allowed) {
     return new Response("Too many requests.", {
       status: 429,
@@ -55,11 +59,9 @@ export async function GET(request: Request) {
     });
   }
   const query = new URL(request.url).searchParams;
-  const share = await resolveShare({
-    searchParams: Promise.resolve({
-      source: query.get("source") ?? undefined,
-      cover: query.get("cover") ?? undefined,
-    }),
+  const share = await resolveShareFromQuery({
+    source: query.get("source") ?? undefined,
+    cover: query.get("cover") ?? undefined,
   });
   if (!share) return new Response("Project not found.", { status: 404 });
   const cover = await getCover(share.cover);

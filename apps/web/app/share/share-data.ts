@@ -1,10 +1,15 @@
 import { catalog, curatedCatalog } from "@/lib/catalog";
 import { safeShareRepoUrl, verifiedShareCover } from "@/lib/share-links";
-export type Props = { searchParams: Promise<{ source?: string | string[]; cover?: string | string[] }> };
+
+export type ShareQuery = {
+  source?: string | string[];
+  cover?: string | string[];
+};
+export type Props = { searchParams: Promise<ShareQuery> };
 export const pitch = "Discover - Brainstorm - Export - Repeat";
 
-export async function resolveShare({ searchParams }: Props) {
-  const { source, cover } = await searchParams;
+export async function resolveShareFromQuery(query: ShareQuery) {
+  const { source, cover } = query;
   if (typeof source !== "string" || source.length > 2048) return null;
   const url = safeShareRepoUrl(source);
   if (!url) return null;
@@ -27,4 +32,6 @@ export async function resolveShare({ searchParams }: Props) {
   };
 }
 
-
+export async function resolveShare({ searchParams }: Props) {
+  return resolveShareFromQuery(await searchParams);
+}

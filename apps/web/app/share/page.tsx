@@ -5,6 +5,9 @@ import { pitch, resolveShare, type Props } from "./share-data";
 import { SortMark } from "@/components/sort-mark";
 import { exploreProjectHref } from "@/lib/share-links";
 
+// Vinext streams these tags into a hidden body node. Social crawlers that only
+// read the first <head> are rewritten to /share/card (middleware.ts). Do not
+// drop that HTML route in favor of generateMetadata alone.
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const share = await resolveShare(props);
   const title = share ? `${share.name} · OpenSorts` : "OpenSorts";

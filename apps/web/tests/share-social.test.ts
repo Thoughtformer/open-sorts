@@ -1,0 +1,90 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import test from "node:test";
+import {
+  SHARE_CRAWLER_CARD_PATH,
+  SHARE_IMAGE_CRAWLER_LIMIT,
+  SHARE_IMAGE_VISITOR_LIMIT,
+  buildShareCrawlerHtml,
+  isShareCardCrawler,
+  shareImageRateLimitMax,
+  shareSocialTagsAreInDocumentHead,
+  shouldServeShareCrawlerCard,
+} from "../lib/share-social.ts";
+
+const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+const crawlerHtml = buildShareCrawlerHtml({
+  title: "LibreChat · OpenSorts",
+  description: "Discover - Brainstorm - Export - Repeat",
+  pageUrl: "https://opensorts.pages.dev/share?source=https://github.com/danny-avila/LibreChat",
+  imageUrl:
+    "https://opensorts.pages.dev/share/image?source=https://github.com/danny-avila/LibreChat",
+});
+
+test("share crawler HTML places Open Graph and Twitter tags in the first head, not after it", () => {
+  assert.equal(shareSocialTagsAreInDocumentHead(crawlerHtml, true), true);
+  const headEnd = crawlerHtml.search(/<\/head>/i);
+  const head = crawlerHtml.slice(0, headEnd);
+  assert.match(head, /property="og:image"/);
+  assert.match(head, /name="twitter:image"/);
+  assert.match(head, /name="twitter:card" content="summary_large_image"/);
+  assert.doesNotMatch(crawlerHtml.slice(headEnd), /property="og:/);
+  assert.doesNotMatch(crawlerHtml.slice(headEnd), /name="twitter:/);
+});
+
+test("Vinext-style streamed metadata in the body is not treated as a valid crawler head", () => {
+  const streamed = `<!DOCTYPE html><html><head></head><body>
+<div hidden id="__vinext_streaming_metadata_body">
+<meta property="og:title" content="LibreChat · OpenSorts" />
+<meta property="og:description" content="pitch" />
+<meta property="og:image" content="https://opensorts.pages.dev/share/image" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LibreChat · OpenSorts" />
+<meta name="twitter:image" content="https://opensorts.pages.dev/share/image" />
+</div></body></html>`;
+  assert.equal(shareSocialTagsAreInDocumentHead(streamed, true), false);
+});
+
+test("share crawler HTML escapes untrusted title and description", () => {
+  const html = buildShareCrawlerHtml({
+    title: `</title><script>alert(1)</script>`,
+    description: `" onmouseover="alert(1)`,
+    pageUrl: "https://opensorts.pages.dev/share?source=https://github.com/a/b",
+  });
+  assert.equal(html.includes("<script>"), false);
+  assert.match(html, /&lt;\/title&gt;/);
+});
+
+test("only social unfurl crawlers are rewritten from /share, never /share/image", () => {
+  assert.equal(isShareCardCrawler("Twitterbot/1.0"), true);
+  assert.equal(isShareCardCrawler("facebookexternalhit/1.1"), true);
+  assert.equal(isShareCardCrawler("Slackbot-LinkExpanding 1.0"), true);
+  assert.equal(isShareCardCrawler("Mozilla/5.0"), false);
+  assert.equal(isShareCardCrawler("Googlebot/2.1"), false);
+  assert.equal(shouldServeShareCrawlerCard("/share", "Twitterbot/1.0"), true);
+  assert.equal(shouldServeShareCrawlerCard("/share/", "Twitterbot/1.0"), true);
+  assert.equal(shouldServeShareCrawlerCard("/share/image", "Twitterbot/1.0"), false);
+  assert.equal(shouldServeShareCrawlerCard("/share/card", "Twitterbot/1.0"), false);
+  assert.equal(shouldServeShareCrawlerCard("/share", "Mozilla/5.0"), false);
+});
+
+test("share-image rate limit is higher for social crawlers than browsers", () => {
+  assert.equal(shareImageRateLimitMax("Twitterbot/1.0"), SHARE_IMAGE_CRAWLER_LIMIT);
+  assert.equal(shareImageRateLimitMax("Mozilla/5.0"), SHARE_IMAGE_VISITOR_LIMIT);
+  assert.ok(SHARE_IMAGE_CRAWLER_LIMIT > SHARE_IMAGE_VISITOR_LIMIT);
+});
+
+test("middleware rewrites only exact /share and the card route keeps tags in head", () => {
+  const middlewareSource = readFileSync(path.join(webRoot, "middleware.ts"), "utf8");
+  assert.match(middlewareSource, /matcher:\s*"\/share"/);
+  assert.match(middlewareSource, /SHARE_CRAWLER_CARD_PATH/);
+  assert.doesNotMatch(middlewareSource, /from ["']@\/lib\/catalog/);
+  assert.equal(SHARE_CRAWLER_CARD_PATH, "/share/card");
+
+  const sharePage = readFileSync(path.join(webRoot, "app/share/page.tsx"), "utf8");
+  assert.match(sharePage, /\/share\/card/);
+  assert.match(sharePage, /generateMetadata/);
+});
