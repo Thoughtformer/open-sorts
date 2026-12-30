@@ -31,7 +31,6 @@ export function middleware(request: NextRequest) {
   }
   const url = request.nextUrl.clone();
   url.pathname = SHARE_CRAWLER_CARD_PATH;
-  const permalink = parseSharePermalink(pathname);
   if (permalink) url.searchParams.set("source", permalink.source);
   return NextResponse.rewrite(url);
 }
