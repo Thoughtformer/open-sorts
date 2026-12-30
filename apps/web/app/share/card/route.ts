@@ -13,7 +13,7 @@ export async function GET(request: Request) {
     cover: url.searchParams.get("cover") ?? undefined,
   });
   const origin = shareRequestOrigin(request);
-  const pageUrl = shareCardPageUrl(origin, url.search);
+  const pageUrl = shareCardPageUrl(origin, url.search, share?.url);
   const title = share ? `${share.name} · OpenSorts` : "OpenSorts";
   const description = share?.description || pitch;
   const imageUrl = share ? shareCardImageUrl(origin, url.searchParams) : undefined;

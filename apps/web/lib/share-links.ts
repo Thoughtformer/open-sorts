@@ -1,3 +1,5 @@
+import { sharePermalinkPaths } from "./share-social.ts";
+
 export type ShareRepoInput = {
   name: string;
   repo: string;
@@ -229,17 +231,20 @@ export function buildRepoShareTargets(input: ShareRepoInput): ShareTargets | nul
   const isLanOrigin = isPrivateOrLanOrigin(input.appOrigin);
   const cover = verifiedShareCover(canonicalUrl, input.coverUrl);
 
+  const permalink = sharePermalinkPaths(canonicalUrl);
   const fullParams = new URLSearchParams({ source: canonicalUrl });
   if (cover) fullParams.set("cover", cover);
-  const fullPath = "/share?" + fullParams;
+  const fullPath = permalink?.pagePath ?? "/share?" + fullParams;
   const hostedShareUrl = input.appOrigin
     ? new URL(fullPath, input.appOrigin).href
     : fullPath;
-  const shareImageUrl = hostedShareUrl.replace("/share?", "/share/image?");
+  const imagePath =
+    permalink && !isLanOrigin ? permalink.imagePath : "/share/image?" + fullParams;
+  const shareImageUrl = input.appOrigin ? new URL(imagePath, input.appOrigin).href : imagePath;
   const shareImageFilename = toShareImageFilename(cleanName);
 
   const compactParams = new URLSearchParams({ source: canonicalUrl });
-  const compactPath = "/share?" + compactParams;
+  const compactPath = permalink?.pagePath ?? "/share?" + compactParams;
   const compactHostedShareUrl = input.appOrigin
     ? new URL(compactPath, input.appOrigin).href
     : compactPath;

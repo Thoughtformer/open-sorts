@@ -9,9 +9,11 @@ import {
   SHARE_IMAGE_VISITOR_LIMIT,
   buildShareCrawlerHtml,
   isShareCardCrawler,
+  parseSharePermalink,
   prepareShareWorkerRequest,
   shareCardImageUrl,
   shareImageRateLimitMax,
+  sharePermalinkPaths,
   shareSocialTagsAreInDocumentHead,
   shouldServeShareCrawlerCard,
 } from "../lib/share-social.ts";
@@ -21,9 +23,8 @@ const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const crawlerHtml = buildShareCrawlerHtml({
   title: "LibreChat · OpenSorts",
   description: "Discover - Brainstorm - Export - Repeat",
-  pageUrl: "https://opensorts.pages.dev/share?source=https://github.com/danny-avila/LibreChat",
-  imageUrl:
-    "https://opensorts.pages.dev/share/image.png?source=https://github.com/danny-avila/LibreChat",
+  pageUrl: "https://opensorts.pages.dev/share/github/danny-avila/LibreChat",
+  imageUrl: "https://opensorts.pages.dev/share/github/danny-avila/LibreChat.png",
 });
 
 test("share crawler HTML places Open Graph and Twitter tags in the first head, not after it", () => {
@@ -70,6 +71,8 @@ test("only social unfurl crawlers are rewritten from /share, never /share/image"
   assert.equal(shouldServeShareCrawlerCard("/share/", "Twitterbot/1.0"), true);
   assert.equal(shouldServeShareCrawlerCard("/share/image", "Twitterbot/1.0"), false);
   assert.equal(shouldServeShareCrawlerCard("/share/card", "Twitterbot/1.0"), false);
+  assert.equal(shouldServeShareCrawlerCard("/share/github/a/b", "Twitterbot/1.0"), true);
+  assert.equal(shouldServeShareCrawlerCard("/share/github/a/b.png", "Twitterbot/1.0"), false);
   assert.equal(
     shouldServeShareCrawlerCard("/share", "Mozilla/5.0", { dest: "document" }),
     false,
@@ -105,10 +108,42 @@ test("share worker request aliases image.png and caches crawler HTML and PNGs as
   assert.equal(new URL(browser.request.url).pathname, "/share");
   assert.equal(browser.cacheControl, null);
 
-  assert.match(
-    shareCardImageUrl("https://opensorts.pages.dev", new URLSearchParams({ source: "https://github.com/a/b" })) ?? "",
-    /\/share\/image\.png\?/,
+  const permalink = prepareShareWorkerRequest(
+    new Request("https://opensorts.pages.dev/share/github/Orama-Interactive/Pixelorama", {
+      headers: { "user-agent": "Twitterbot/1.0" },
+    }),
   );
+  assert.equal(new URL(permalink.request.url).pathname, "/share/card");
+  assert.equal(
+    new URL(permalink.request.url).searchParams.get("source"),
+    "https://github.com/Orama-Interactive/Pixelorama",
+  );
+
+  const permalinkImage = prepareShareWorkerRequest(
+    new Request("https://opensorts.pages.dev/share/github/Orama-Interactive/Pixelorama.png"),
+  );
+  assert.equal(new URL(permalinkImage.request.url).pathname, "/share/image");
+  assert.equal(
+    new URL(permalinkImage.request.url).searchParams.get("source"),
+    "https://github.com/Orama-Interactive/Pixelorama",
+  );
+  assert.match(permalinkImage.cacheControl ?? "", /max-age=604800/);
+
+  assert.equal(
+    shareCardImageUrl(
+      "https://opensorts.pages.dev",
+      new URLSearchParams({ source: "https://github.com/a/b" }),
+    ),
+    "https://opensorts.pages.dev/share/github/a/b.png",
+  );
+  assert.deepEqual(sharePermalinkPaths("https://github.com/Orama-Interactive/Pixelorama"), {
+    pagePath: "/share/github/Orama-Interactive/Pixelorama",
+    imagePath: "/share/github/Orama-Interactive/Pixelorama.png",
+  });
+  assert.deepEqual(parseSharePermalink("/share/github/Orama-Interactive/Pixelorama.png"), {
+    source: "https://github.com/Orama-Interactive/Pixelorama",
+    image: true,
+  });
 });
 
 test("share-image rate limit is higher for social crawlers than browsers", () => {
@@ -119,7 +154,8 @@ test("share-image rate limit is higher for social crawlers than browsers", () =>
 
 test("middleware rewrites only exact /share and the card route keeps tags in head", () => {
   const middlewareSource = readFileSync(path.join(webRoot, "middleware.ts"), "utf8");
-  assert.match(middlewareSource, /matcher:\s*"\/share"/);
+  assert.match(middlewareSource, /\/share\/github\/:path\*/);
+  assert.match(middlewareSource, /\/share\/gitlab\/:path\*/);
   assert.match(middlewareSource, /SHARE_CRAWLER_CARD_PATH/);
   assert.doesNotMatch(middlewareSource, /from ["']@\/lib\/catalog/);
   assert.equal(SHARE_CRAWLER_CARD_PATH, "/share/card");

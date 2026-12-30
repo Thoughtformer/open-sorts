@@ -25,8 +25,60 @@ export type ShareCrawlerRequestHints = {
   rsc?: string | null;
 };
 
+const SHARE_SEGMENT = /^[\w.-]+$/;
+
+function normalizeSharePath(pathname: string): string {
+  return pathname.replace(/\/+$/, "") || "/";
+}
+
+/** GitHub/GitLab permalinks: `/share/github/owner/repo` and `/share/github/owner/repo.png`. */
+export function sharePermalinkPaths(source: string): { pagePath: string; imagePath: string } | null {
+  let parsed: URL;
+  try {
+    parsed = new URL(source);
+  } catch {
+    return null;
+  }
+  const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+  const provider = host === "github.com" ? "github" : host === "gitlab.com" ? "gitlab" : null;
+  if (!provider) return null;
+  let parts = parsed.pathname.replace(/\/+$/, "").split("/").filter(Boolean);
+  if (provider === "gitlab") {
+    const cut = parts.indexOf("-");
+    if (cut !== -1) parts = parts.slice(0, cut);
+  } else {
+    if (parts.length < 2) return null;
+    parts = [parts[0], parts[1].replace(/\.git$/i, "")];
+  }
+  if (parts.length < 2) return null;
+  if (!parts.every((part) => SHARE_SEGMENT.test(part) && part !== "." && part !== "..")) return null;
+  const pagePath = `/share/${provider}/${parts.join("/")}`;
+  return { pagePath, imagePath: `${pagePath}.png` };
+}
+
+export function parseSharePermalink(pathname: string): { source: string; image: boolean } | null {
+  const path = normalizeSharePath(pathname);
+  const image = path.endsWith(".png");
+  const base = image ? path.slice(0, -4) : path;
+  const match = /^\/share\/(github|gitlab)\/(.+)$/.exec(base);
+  if (!match) return null;
+  const rest = match[2].split("/").filter(Boolean);
+  if (rest.length < 2) return null;
+  if (match[1] === "github" && rest.length !== 2) return null;
+  if (!rest.every((part) => SHARE_SEGMENT.test(part) && part !== "." && part !== "..")) return null;
+  const host = match[1] === "github" ? "github.com" : "gitlab.com";
+  return { source: `https://${host}/${rest.join("/")}`, image };
+}
+
+function isSharePagePath(pathname: string): boolean {
+  const path = normalizeSharePath(pathname);
+  if (path === "/share") return true;
+  const permalink = parseSharePermalink(path);
+  return Boolean(permalink && !permalink.image);
+}
+
 /**
- * Exact `/share` only — never `/share/image` or `/share/card`.
+ * Share pages only — never `/share/image`, `/share/card`, or `.png` permalinks.
  * Known bots always get the crawler HTML. Browser navigations send
  * Sec-Fetch-Dest: document and keep the React page. Unfurlers (X composer
  * included) often omit that header, so missing dest is treated as a crawler.
@@ -36,8 +88,7 @@ export function shouldServeShareCrawlerCard(
   userAgent: string | null | undefined,
   hints: ShareCrawlerRequestHints = {},
 ): boolean {
-  const path = pathname.replace(/\/+$/, "") || "/";
-  if (path !== "/share") return false;
+  if (!isSharePagePath(pathname)) return false;
   if (hints.rsc === "1") return false;
   if (isShareCardCrawler(userAgent)) return true;
   if (hints.dest === "document" || hints.dest === "empty") return false;
@@ -47,13 +98,34 @@ export function shouldServeShareCrawlerCard(
 const SHARE_IMAGE_CACHE = "public, max-age=604800";
 const SHARE_CARD_CACHE = "public, max-age=300";
 
+function rewriteShareRequest(
+  request: Request,
+  url: URL,
+  pathname: string,
+  source?: string,
+): Request {
+  url.pathname = pathname;
+  if (source) {
+    url.search = "";
+    url.searchParams.set("source", source);
+  }
+  return new Request(url.toString(), request);
+}
+
 /** Worker/edge: alias `.png` and send crawlers to `/share/card` before Vinext. */
 export function prepareShareWorkerRequest(request: Request): {
   request: Request;
   cacheControl: string | null;
 } {
   const url = new URL(request.url);
-  const path = url.pathname.replace(/\/+$/, "") || "/";
+  const path = normalizeSharePath(url.pathname);
+  const permalink = parseSharePermalink(path);
+  if (permalink?.image) {
+    return {
+      request: rewriteShareRequest(request, url, "/share/image", permalink.source),
+      cacheControl: SHARE_IMAGE_CACHE,
+    };
+  }
   if (path === "/share/image" || path === "/share/image.png") {
     if (path === "/share/image.png") {
       url.pathname = "/share/image";
@@ -61,12 +133,24 @@ export function prepareShareWorkerRequest(request: Request): {
     }
     return { request, cacheControl: SHARE_IMAGE_CACHE };
   }
-  if (
-    shouldServeShareCrawlerCard(path, request.headers.get("user-agent"), {
-      dest: request.headers.get("sec-fetch-dest"),
-      rsc: request.headers.get("rsc"),
-    })
-  ) {
+  const hints = {
+    dest: request.headers.get("sec-fetch-dest"),
+    rsc: request.headers.get("rsc"),
+  };
+  const ua = request.headers.get("user-agent");
+  if (permalink && shouldServeShareCrawlerCard(path, ua, hints)) {
+    return {
+      request: rewriteShareRequest(request, url, SHARE_CRAWLER_CARD_PATH, permalink.source),
+      cacheControl: SHARE_CARD_CACHE,
+    };
+  }
+  if (permalink) {
+    return {
+      request: rewriteShareRequest(request, url, "/share", permalink.source),
+      cacheControl: null,
+    };
+  }
+  if (shouldServeShareCrawlerCard(path, ua, hints)) {
     url.pathname = SHARE_CRAWLER_CARD_PATH;
     return {
       request: new Request(url.toString(), request),
@@ -107,13 +191,21 @@ export function shareRequestOrigin(request: Request): string {
   return PUBLIC_SHARE_ORIGIN;
 }
 
-export function shareCardPageUrl(origin: string, search: string): string {
+export function shareCardPageUrl(origin: string, search: string, source?: string | null): string {
+  if (source) {
+    const permalink = sharePermalinkPaths(source);
+    if (permalink) return `${origin}${permalink.pagePath}`;
+  }
   return `${origin}/share${search}`;
 }
 
 export function shareCardImageUrl(origin: string, searchParams: URLSearchParams): string | undefined {
-  const params = new URLSearchParams();
   const source = searchParams.get("source");
+  if (typeof source === "string" && source) {
+    const permalink = sharePermalinkPaths(source);
+    if (permalink) return `${origin}${permalink.imagePath}`;
+  }
+  const params = new URLSearchParams();
   const cover = searchParams.get("cover");
   if (typeof source === "string" && source) params.set("source", source);
   if (typeof cover === "string" && cover) params.set("cover", cover);

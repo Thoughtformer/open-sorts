@@ -517,7 +517,8 @@ test("repo share link builder validates canonical HTTPS URLs and creates honest 
   assert.equal(targets.canonicalUrl, "https://github.com/qgis/QGIS");
   assert.match(targets.xUrl, /^https:\/\/x\.com\/intent\/tweet\?/);
   assert.match(targets.mailtoUrl, /^mailto:\?subject=/);
-  assert.equal(new URL(targets.shareUrl).searchParams.get("source"), targets.canonicalUrl);
+  assert.equal(new URL(targets.shareUrl).pathname, "/share/github/qgis/QGIS");
+  assert.equal(new URL(targets.shareUrl).search, "");
   assert.equal(
     new URL(`https://opensorts.pages.dev${exploreProjectHref(targets.canonicalUrl)}`).searchParams.get("project"),
     targets.canonicalUrl,
@@ -526,7 +527,7 @@ test("repo share link builder validates canonical HTTPS URLs and creates honest 
     findCatalogProjectBySource("https://github.com/wled/WLED")?.repo.toLowerCase(),
     "wled/wled",
   );
-  assert.equal(new URL(targets.shareUrl).searchParams.get("cover"), "https://raw.githubusercontent.com/qgis/QGIS/main/screenshot.png");
+  assert.equal(new URL(targets.shareImageUrl).pathname, "/share/github/qgis/QGIS.png");
   assert.ok(targets.discordCopyText.includes(targets.shareUrl));
   assert.ok(targets.instagramCopyText.includes(targets.shareUrl));
 
@@ -610,13 +611,13 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
   assert.ok(hostedDolphin);
   assert.equal(hostedDolphin.isLanOrigin, false);
   assert.equal(new URL(hostedDolphin.shareUrl).origin, "https://opensorts.example");
-  assert.equal(new URL(hostedDolphin.shareUrl).pathname, "/share");
+  assert.equal(new URL(hostedDolphin.shareUrl).pathname, "/share/github/dolphin-emu/dolphin");
   assert.equal(
     new URL(hostedDolphin.xUrl).searchParams.get("url"),
     hostedDolphin.xShareUrl,
   );
   assert.equal(new URL(hostedDolphin.xShareUrl).origin, "https://opensorts.example");
-  assert.equal(new URL(hostedDolphin.xShareUrl).pathname, "/share");
+  assert.equal(new URL(hostedDolphin.xShareUrl).pathname, "/share/github/dolphin-emu/dolphin");
   assert.ok(hostedDolphin.xLiteralCharCount <= X_SAFE_MAX_LITERAL_CHARS);
 
   // Stress test: long project name + long GitLab subgroup URL + long verified cover (both LAN & hosted)
@@ -642,19 +643,23 @@ test("LAN/local sharing uses the canonical public repo URL while hosted HTTPS or
       longLiteral.length <= X_SAFE_MAX_LITERAL_CHARS && longLiteral.length < X_MAX_CHARS,
       `Long sample exceeded safe X literal limit on ${appOrigin}: ${longLiteral.length} chars`,
     );
-    const expectedCompactHosted = `${appOrigin}/share?source=${encodeURIComponent(longSample.canonicalUrl)}`;
+    const expectedHosted = `${appOrigin}/share/gitlab/very-long-organization-namespace/sub-group-platform/open-source-geospatial-telemetry-workbench-suite`;
     if (isPrivateOrLanOrigin(appOrigin)) {
       assert.equal(longUrl, longSample.canonicalUrl, "LAN long sample sends exact canonical repo URL");
+      assert.equal(
+        new URL(longSample.shareImageUrl).searchParams.get("cover"),
+        "https://gitlab.com/very-long-organization-namespace/sub-group-platform/open-source-geospatial-telemetry-workbench-suite/-/raw/main/docs/screenshots/overview-dashboard-highres.png",
+      );
     } else {
       assert.ok(
-        longUrl === expectedCompactHosted || longUrl === longSample.canonicalUrl,
+        longUrl === expectedHosted || longUrl === longSample.canonicalUrl,
         `Hosted long sample link must never be truncated; got ${longUrl}`,
       );
+      assert.equal(
+        new URL(longSample.shareImageUrl).pathname,
+        "/share/gitlab/very-long-organization-namespace/sub-group-platform/open-source-geospatial-telemetry-workbench-suite.png",
+      );
     }
-    assert.equal(
-      new URL(longSample.shareImageUrl).searchParams.get("cover"),
-      "https://gitlab.com/very-long-organization-namespace/sub-group-platform/open-source-geospatial-telemetry-workbench-suite/-/raw/main/docs/screenshots/overview-dashboard-highres.png",
-    );
   }
   assert.equal(isPrivateOrLanOrigin("https://opensorts.example"), false);
 });

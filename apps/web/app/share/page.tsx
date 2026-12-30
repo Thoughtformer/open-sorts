@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { pitch, resolveShare, type Props } from "./share-data";
 import { SortMark } from "@/components/sort-mark";
 import { exploreProjectHref } from "@/lib/share-links";
+import { sharePermalinkPaths } from "@/lib/share-social";
 
 // Vinext streams these tags into a hidden body node. Social crawlers that only
 // read the first <head> are rewritten to /share/card (middleware.ts). Do not
@@ -19,8 +20,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const params = new URLSearchParams();
   if (typeof query.source === "string") params.set("source", query.source);
   if (typeof query.cover === "string") params.set("cover", query.cover);
-  const image = share && host && /^[\w.\-]+(?::\d{1,5})?$/.test(host)
-    ? `${protocol}://${host}/share/image?${params}`
+  const origin = host && /^[\w.\-]+(?::\d{1,5})?$/.test(host) ? `${protocol}://${host}` : undefined;
+  const permalink = share?.url ? sharePermalinkPaths(share.url) : null;
+  const image = share && origin
+    ? permalink
+      ? `${origin}${permalink.imagePath}`
+      : `${origin}/share/image?${params}`
     : undefined;
   const images = image ? [{ url: image, width: 1200, height: 630, alt: `${share?.name} shared from OpenSorts` }] : undefined;
   return {
