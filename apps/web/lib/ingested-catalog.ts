@@ -40,6 +40,61 @@ export const ingestedHeldLeads: {
     "name": "awesome-local-first",
     "source": "https://github.com/schickling/awesome-local-first",
     "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "inter",
+    "source": "https://github.com/rsms/inter",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "assets",
+    "source": "https://github.com/pmndrs/assets",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "glTF-Sample-Assets",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+    "reason": "No root license file pinned."
+  },
+  {
+    "name": "KayKit-Character-Pack-Adventures-1.0",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "superpowers-asset-packs",
+    "source": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "tracery",
+    "source": "https://github.com/galaxykate/tracery",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "wenyan",
+    "source": "https://github.com/wenyan-lang/wenyan",
+    "reason": "Stale (>2 years since last push)."
+  },
+  {
+    "name": "stalwart",
+    "source": "https://github.com/stalwartlabs/stalwart",
+    "reason": "No root license file pinned."
+  },
+  {
+    "name": "GrafX2",
+    "source": "https://gitlab.com/GrafX2/grafX2",
+    "reason": "GitLab declined the read-only token for this project."
+  },
+  {
+    "name": "Veloren",
+    "source": "https://gitlab.com/veloren/veloren",
+    "reason": "GitLab declined the read-only token for this project."
+  },
+  {
+    "name": "LilyPond",
+    "source": "https://gitlab.com/lilypond/lilypond",
+    "reason": "GitLab declined the read-only token for this project."
   }
 ];
 
@@ -4028,5 +4083,12742 @@ export const ingestedCatalogProjects: Project[] = [
       "creditLabel": "Screenshot · microsoft/PowerToys",
       "kind": "screenshot"
     }
+  },
+  {
+    "id": "github:dynobo/normcap",
+    "name": "normcap",
+    "title": "Desktop screenshot OCR: draw a box around on-screen text and copy it to the clipboard,",
+    "description": "Desktop screenshot OCR: draw a box around on-screen text and copy it to the clipboard, offline, on Linux, macOS, and Windows.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "dynobo/normcap",
+    "source": "https://github.com/dynobo/normcap",
+    "origin": "github",
+    "keywords": [
+      "multiplatform",
+      "ocr",
+      "python",
+      "screenshot",
+      "tesserocr",
+      "tool"
+    ],
+    "possibilities": [
+      "Desktop screenshot OCR: draw a box around on-screen text and copy it to the clipboard, offline, on Linux, macOS, and Windows."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "acaccb7604d548a56d80a91209647026ec1a9165",
+      "checkedAt": "2026-12-30T22:40:34.838Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "NormCap:  OCR-powered screen-capture tool to capture information instead of images\nCopyright (C) 2021  dynobo\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at y",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nChoose **_one_** of the options for a prebuilt release. If you encounter an issue please\ntake a look at the [FAQs](https://dynobo.github.io/normcap/#faqs) or\n[report](https://github.com/dynobo/normcap/issues) it.\n\n#### Windows\n\n- [NormCap-0.6.0-x86_64-Windows.msi](https://github.com/dynobo/normcap/releases/download/v0.6.0/NormCap-0.6.0-x86_64-Windows.msi)\n  (Installer)\n- [NormCap-0.6.0-x86_64-Windows.zip](https://github.com/dynobo/normcap/releases/download/v0.6.0/NormCap-0.6.0-x86_64-Windows.zip)\n  (Portable)\n\n#### Linux\n\nIt's recommended to install NormCap from [Flathub](https://flathub.org):\n\n```sh\nflatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo\nflatpak install flathub com.github.dynobo.normcap\n```\n\n<a href=\"https://flathub.org/apps/details/com.github.dynobo.normcap\"><img src=\"https://flathub.org/assets/badges/flathub-badge-en.png\" width=\"160\"/></a>\n\nAlternative options:\n\n- [NormCap-0.6.0-x86_64.AppImage](https://github.com/dynobo/normcap/releases/download/v0.6.0/NormCap-0.6.0-x86_64.AppImage) - ⚠️ ***deprecated***\n  (Requires [fuse](https://dynobo.github.io/normcap/faqs/#linux-appimage-error-appimages-require-fuse-to-run))\n- [`normcap` @ AUR](https://aur.archlinux.org/packages/normcap) (Arch/Manjaro)\n\n#### macOS\n\n**Note:** You must allow the unsigned application on first start: \"System Preferences\" →\n\"Security & Privacy\" → \"General\" → \"Open anyway\". You also need to allow NormCap to take\nscreenshots. ([#135](https://github.com/dynobo/normcap/issues/135))\n\n- [NormCap-0.6.0-x86_64-macOS.dmg](https://github.com/dynobo/normcap/releases/download/v0.6.0/NormCap-0.6.0-x86_64-macOS.dmg)\n  (Installer for x86/64)\n- [NormCap-0.6.0-arm64-macOS.dmg](https://github.com/dynobo/normcap/releases/download/v0.6.0/NormCap-0.6.0-ar",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-10-31T14:49:31Z",
+    "homepage": "https://dynobo.github.io/normcap/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/11071876/189767585-8bc45c18-8392-411d-84dc-cef1cb5dbc47.gif",
+      "creditUrl": "https://github.com/dynobo/normcap/blob/acaccb7604d548a56d80a91209647026ec1a9165/README.md",
+      "creditLabel": "Project media · dynobo/normcap",
+      "kind": "media",
+      "animated": true
+    }
+  },
+  {
+    "id": "github:manisandro/gimagereader",
+    "name": "gImageReader",
+    "title": "Gtk/Qt front end for Tesseract: import scans or PDFs, mark regions, OCR to text or",
+    "description": "Gtk/Qt front end for Tesseract: import scans or PDFs, mark regions, OCR to text or hOCR, spellcheck, and write searchable PDFs.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "manisandro/gImageReader",
+    "source": "https://github.com/manisandro/gImageReader",
+    "origin": "github",
+    "keywords": [
+      "c-plus-plus",
+      "gtk",
+      "hocr",
+      "hocr-documents",
+      "ocr",
+      "pdf-document",
+      "qt",
+      "scanner",
+      "tesseract-ocr"
+    ],
+    "possibilities": [
+      "Gtk/Qt front end for Tesseract: import scans or PDFs, mark regions, OCR to text or hOCR, spellcheck, and write searchable PDFs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e17291dd7aaae71300146cca6b5fd1885a04e3fb",
+      "checkedAt": "2026-12-30T22:40:35.986Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n- ![Source](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/source.png) **Source**: Download from the [releases page](https://github.com/manisandro/gImageReader/releases)\n- ![Windows](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/windows.png) **Windows**: Download from the [releases page](https://github.com/manisandro/gImageReader/releases)\n- ![Fedora](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/fedora.png) **Fedora**: Available from the [official repositories](https://src.fedoraproject.org/rpms/gimagereader)\n- ![Debian](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/debian.png) **Debian**: Available from the [official repositories](https://packages.debian.org/unstable/main/gimagereader)\n- ![Ubuntu](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/ubuntu.png) **Ubuntu**: Available from [ppa:sandromani/gimagereader](https://launchpad.net/~sandromani/+archive/ubuntu/gimagereader)\n- ![OpenSUSE](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/opensuse.png) **OpenSUSE**: Available from [OpenSUSE Build Service](https://build.opensuse.org/project/show/home:sandromani)\n- ![ArchLinux](https://raw.githubusercontent.com/manisandro/gImageReader/gh-pages/icons/arch.png) **ArchLinux**: Available from the extra repositories: [gimagereader-gtk](https://archlinux.org/packages/extra/x86_64/gimagereader-gtk) and [gimagereader-qt](https://archlinux.org/packages/extra/x86_64/gimagereader-qt)\n- <a href='https://flathub.org/apps/io.github.manisandro.gImageReader'>\n    <img width='128' alt='Download on Flathub' src='https://flathub.org/api/badge?locale=en'/>\n  </a>\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T07:20:56Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:thejoefin/text-grab",
+    "name": "Text-Grab",
+    "title": "Windows OCR app that captures text from screenshots, images, and PDFs on-device, with",
+    "description": "Windows OCR app that captures text from screenshots, images, and PDFs on-device, with cleanup, fullscreen grab, and optional background hotkeys.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "TheJoeFin/Text-Grab",
+    "source": "https://github.com/TheJoeFin/Text-Grab",
+    "origin": "github",
+    "keywords": [
+      "dotnet",
+      "local-ai",
+      "msix",
+      "ocr",
+      "window-10",
+      "windows",
+      "windows-11",
+      "wpf"
+    ],
+    "possibilities": [
+      "Windows OCR app that captures text from screenshots, images, and PDFs on-device, with cleanup, fullscreen grab, and optional background hotkeys."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2d1025e1a600bccf91f798c41be0abbc531fa186",
+      "checkedAt": "2026-12-30T22:40:36.815Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 Joseph Finney\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, dis",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Requirements\n\n- **Windows 10 or later** — required for all features using the Windows OCR API.\n- **Windows 11 on a Copilot+ PC (Microsoft Store install)** — required for Windows AI features, which use the on-device Neural Processing Unit for higher-accuracy recognition.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-26T03:08:32Z",
+    "homepage": "https://textgrab.net/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/TheJoeFin/Text-Grab/2d1025e1a600bccf91f798c41be0abbc531fa186/images/All-Modes-Themed.png",
+      "creditUrl": "https://github.com/TheJoeFin/Text-Grab/blob/2d1025e1a600bccf91f798c41be0abbc531fa186/README.md",
+      "creditLabel": "Project media · TheJoeFin/Text-Grab",
+      "kind": "media"
+    },
+    "platformHints": [
+      "Windows"
+    ]
+  },
+  {
+    "id": "github:chidiwilliams/buzz",
+    "name": "buzz",
+    "title": "Desktop Whisper app that transcribes and translates audio and video offline on your",
+    "description": "Desktop Whisper app that transcribes and translates audio and video offline on your computer, with timestamps for captions.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "chidiwilliams/buzz",
+    "source": "https://github.com/chidiwilliams/buzz",
+    "origin": "github",
+    "keywords": [
+      "whisper"
+    ],
+    "possibilities": [
+      "Desktop Whisper app that transcribes and translates audio and video offline on your computer, with timestamps for captions."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "6d4c868e5cb1a14330fa43d23551138fed6efb6e",
+      "checkedAt": "2026-12-30T22:40:37.608Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2022 Chidi Williams\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n### macOS\n\nDownload the `.dmg` from the [SourceForge](https://sourceforge.net/projects/buzz-captions/files/).\n\n> **Intel Macs:** Buzz now requires Apple silicon. The last version to support\n> Intel Macs is **1.4.5**.\n\n### Windows\n\nGet the installation files from the [SourceForge](https://sourceforge.net/projects/buzz-captions/files/).\n\nApp is not signed, you will get a warning when you install it. Select `More info` -> `Run anyway`.\n\n### Linux\n\nBuzz is available as a [Flatpak](https://flathub.org/apps/io.github.chidiwilliams.Buzz), [Snap](https://snapcraft.io/buzz) or [Appimage](https://sourceforge.net/projects/buzz-captions/files/). \n\nTo install flatpak, run:\n```shell\nflatpak install flathub io.github.chidiwilliams.Buzz\n```\n\n[![Download on Flathub](https://flathub.org/api/badge?svg&locale=en)](https://flathub.org/en/apps/io.github.chidiwilliams.Buzz)\n\nTo install snap, run:\n```shell\nsudo apt-get install libportaudio2 libcanberra-gtk-module libcanberra-gtk3-module\nsudo snap install buzz\n```\n\n[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/buzz)\n\n### PyPI\n\nInstall [ffmpeg](https://www.ffmpeg.org/download.html)\n\nEnsure you use Python 3.12 environment.\n\nInstall Buzz\n\n```shell\npip install buzz-captions\npython -m buzz\n```\n\n**GPU support for PyPI**\n\nTo have GPU support for Nvidia GPUs on Windows, for PyPI installed version ensure, CUDA support for [torch](https://pytorch.org/get-started/locally/) \n\n```\npip3 install -U torch==2.8.0+cu129 torchaudio==2.8.0+cu129 --index-url https://download.pytorch.org/whl/cu129\npip3 install nvidia-cublas-cu12==12.9.1.4 nvidia-cuda-cupti-cu12==12.9.79 nvidia-cuda-runtime-cu12==12.9.79 --extra-index-url https://pypi.nvidia.com\n```\n\n### Latest development vers",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:24:31Z",
+    "homepage": "https://chidiwilliams.github.io/buzz",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/chidiwilliams/buzz/6d4c868e5cb1a14330fa43d23551138fed6efb6e/share/screenshots/buzz-1-import.png",
+      "creditUrl": "https://github.com/chidiwilliams/buzz/blob/6d4c868e5cb1a14330fa43d23551138fed6efb6e/README.md",
+      "creditLabel": "Screenshot · chidiwilliams/buzz",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:c4illin/convertx",
+    "name": "ConvertX",
+    "title": "Self-hosted web converter for 1000+ formats (images, video, audio, documents, ebooks)",
+    "description": "Self-hosted web converter for 1000+ formats (images, video, audio, documents, ebooks) using FFmpeg, ImageMagick, LibreOffice, Pandoc, and Calibre.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "C4illin/ConvertX",
+    "source": "https://github.com/C4illin/ConvertX",
+    "origin": "github",
+    "keywords": [
+      "bun",
+      "conversion",
+      "convert",
+      "converter",
+      "document-conversion",
+      "elysia",
+      "file-conversion",
+      "file-converter",
+      "hacktoberfest",
+      "pdf-converter",
+      "self-hosted",
+      "tailwindcss",
+      "typescript"
+    ],
+    "possibilities": [
+      "Self-hosted web converter for 1000+ formats (images, video, audio, documents, ebooks) using FFmpeg, ImageMagick, LibreOffice, Pandoc, and Calibre."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "40a13c3cb3d6b9de3772a14bbe61707c336c987e",
+      "checkedAt": "2026-12-30T22:40:38.360Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\r\n                       Version 3, 19 November 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n                            Preambl",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![ConvertX](images/logo.png)\n\n# ConvertX\n\n[![Docker](https://github.com/C4illin/ConvertX/actions/workflows/docker-publish.yml/badge.svg?branch=main)](https://github.com/C4illin/ConvertX/actions/workflows/docker-publish.yml)\n[![ghcr.io Pulls](https://img.shields.io/badge/dynamic/json?logo=github&url=https%3A%2F%2Fipitio.github.io%2Fbackage%2FC4illin%2FConvertX%2Fconvertx.json&query=%24.downloads&label=ghcr.io%20pulls&cacheSeconds=14400)](https://github.com/C4illin/ConvertX/pkgs/container/ConvertX)\n[![Docker Pulls](https://img.shields.io/docker/pulls/c4illin/convertx?style=flat&logo=docker&label=dockerhub%20pulls&link=https%3A%2F%2Fhub.docker.com%2Frepository%2Fdocker%2Fc4illin%2Fconvertx%2Fgeneral)](https://hub.docker.com/r/c4illin/convertx)\n[![GitHub Release](https://img.shields.io/github/v/release/C4illin/ConvertX)](https://github.com/C4illin/ConvertX/pkgs/container/convertx)\n![GitHub commits since latest release](https://img.shields.io/github/commits-since/C4illin/ConvertX/latest)\n![GitHub repo size](https://img.shields.io/github/repo-size/C4illin/ConvertX)\n![Docker container size](https://ghcr-badge.egpl.dev/c4illin/convertx/size?color=%230375b6&tag=latest&label=image+size&trim=)\n\n<a href=\"https://trendshift.io/repositories/13818\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/13818\" alt=\"C4illin%2FConvertX | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n<!-- ![Dev image size](https://ghcr-badge.egpl.dev/c4illin/convertx/size?color=%230375b6&tag=main&label=dev+image&trim=) -->\n\nA self-hosted online file converter. Supports over a thousand different formats. Written with TypeScript, Bun and Elysia.\n\n## Features\n\n- Convert files to different formats\n- Process multiple files at once\n- Password protection\n- Multipl",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T10:55:39Z",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/C4illin/ConvertX/40a13c3cb3d6b9de3772a14bbe61707c336c987e/images/preview.png",
+      "creditUrl": "https://github.com/C4illin/ConvertX/blob/40a13c3cb3d6b9de3772a14bbe61707c336c987e/README.md",
+      "creditLabel": "Screenshot · C4illin/ConvertX",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:espeak-ng/espeak-ng",
+    "name": "espeak-ng",
+    "title": "Compact multilingual text-to-speech engine used by screen readers: CLI, library, and",
+    "description": "Compact multilingual text-to-speech engine used by screen readers: CLI, library, and Windows SAPI5 voice for more than 100 languages.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "espeak-ng/espeak-ng",
+    "source": "https://github.com/espeak-ng/espeak-ng",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "espeak",
+      "espeak-ng",
+      "speech-synthesis",
+      "text-to-speech"
+    ],
+    "possibilities": [
+      "Compact multilingual text-to-speech engine used by screen readers: CLI, library, and Windows SAPI5 voice for more than 100 languages."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "dd0b123d39750baf8935893ee0b63220ddaa4abb",
+      "checkedAt": "2026-12-30T22:40:39.273Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "additionalLicensePaths": [
+        "COPYING.APACHE",
+        "COPYING.BSD2",
+        "COPYING.UCD"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# eSpeak NG Text-to-Speech\n\n- [Features](#features)\n- [Supported languages](docs/languages.md)\n- [Documentation](#documentation)\n- [eSpeak Compatibility](#espeak-compatibility)\n- [History](#history)\n- [License Information](#license-information)\n----------\n\nThe eSpeak NG is a compact open source software text-to-speech synthesizer for \nLinux, Windows, Android and other operating systems. It supports \n[more than 100 languages and accents](docs/languages.md). It is based on the eSpeak engine\ncreated by Jonathan Duddington.\n\neSpeak NG uses a \"formant synthesis\" method. This allows many languages to be\nprovided in a small size. The speech is clear, and can be used at high speeds,\nbut is not as natural or smooth as larger synthesizers which are based on human\nspeech recordings. It also supports Klatt formant synthesis, and the ability\nto use MBROLA as backend speech synthesizer.\n\neSpeak NG is available as:\n\n*  A [command line](src/espeak-ng.1.ronn) program (Linux and Windows) to speak text from a file or\n   from stdin.\n*  A [shared library](docs/integration.md) version for use by other programs. (On Windows this is\n   a DLL).\n*  A SAPI5 version for Windows, so it can be used with screen-readers and\n   other programs that support the Windows SAPI5 interface.\n*  eSpeak NG has been ported to other platforms, including Solaris and Mac\n   OSX.\n\n## Features\n\n*  Includes different Voices, whose characteristics can be altered.\n*  Can produce speech output as a WAV file.\n*  SSML (Speech Synthesis Markup Language) is supported (not complete),\n   and also HTML.\n*  Compact size.  The program and its data, including many languages,\n   totals about few Mbytes.\n*  Can be used as a front-end (Grapheme-To-Phoneme) for back-ends\n   (Phoneme-To-Sound) like [MBROLA diphone voices](docs/mbrola.md",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T12:50:37Z",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:hluk/copyq",
+    "name": "CopyQ",
+    "title": "Clipboard manager for Windows, macOS, and Linux with searchable history, tabs, tags,",
+    "description": "Clipboard manager for Windows, macOS, and Linux with searchable history, tabs, tags, editing, images/HTML, and hotkeys so earlier copies are not lost.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "hluk/CopyQ",
+    "source": "https://github.com/hluk/CopyQ",
+    "origin": "github",
+    "keywords": [
+      "clipboard",
+      "clipboard-manager",
+      "copyq",
+      "cross-platform",
+      "scripting",
+      "tray"
+    ],
+    "possibilities": [
+      "Clipboard manager for Windows, macOS, and Linux with searchable history, tabs, tags, editing, images/HTML, and hotkeys so earlier copies are not lost."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "083222a2e48a98481d25c26ef842f5a9b6173e24",
+      "checkedAt": "2026-12-30T22:40:40.151Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install\n\n<a href=\"https://repology.org/metapackage/copyq\">\n    <img src=\"https://repology.org/badge/vertical-allrepos/copyq.svg\" alt=\"Packaging status\" align=\"right\">\n</a>\n\nTo install CopyQ, use the binary package or the installer provided for your operating system.\n\nFor unlisted operating systems, please follow the instructions in\n[Build from Source Code](https://copyq.readthedocs.io/en/latest/build-source-code.html).\n\n### Windows\n\n[![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/copyq.svg)](https://repology.org/metapackage/copyq)\n\nOn Windows you can use any of the following options to install CopyQ:\n\n* [Installer (setup.exe)](https://github.com/hluk/CopyQ/releases)\n* [Portable zip package](https://github.com/hluk/CopyQ/releases)\n* [Scoop package](https://scoop.sh/) from the [extras bucket](https://github.com/lukesampson/scoop-extras).\n* [Chocolatey package](https://chocolatey.org/packages/copyq)\n\nUsing Scoop:\n\n```\nscoop install copyq\n```\n\nUsing Chocolatey:\n\n```\nchoco install copyq\n```\n\n### macOS\n\nmacOS 13 and above are supported (this mainly depends on the [Qt version](https://doc.qt.io/qt-6/macos.html)).\nOn Apple Silicon with macOS 14.4 or later, choose the `macos-14.4-arm64.dmg`\nrelease asset for the newer Qt Accessibility fix.\n\n[![Homebrew package](https://repology.org/badge/version-for-repo/homebrew_casks/copyq.svg)](https://repology.org/metapackage/copyq)\n\nOn macOS you can use [Homebrew](https://brew.sh/) to install CopyQ:\n\n```bash\nbrew install --cask copyq\n```\n\nIf you encounter an issue where the app crashes with a dialog saying \"CopyQ is\ndamaged\" or \"CopyQ cannot be opened\", you may need to run the following\ncommands (for details, see #2652):\n\n```bash\nxattr -d com.apple.quarantine /Applications/CopyQ.app\ncodesign --force --deep -",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T11:57:31Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:alam00000/bentopdf",
+    "name": "bentopdf",
+    "title": "Privacy-first PDF toolkit that merges, splits, compresses, OCRs, signs, and converts",
+    "description": "Privacy-first PDF toolkit that merges, splits, compresses, OCRs, signs, and converts in the browser or a self-hosted Docker instance; files stay on the device.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "alam00000/bentopdf",
+    "source": "https://github.com/alam00000/bentopdf",
+    "origin": "github",
+    "keywords": [
+      "adobe-acrobat",
+      "docker",
+      "hacktoberfest",
+      "javascript",
+      "jpgtopdf",
+      "pdf",
+      "pdf-converter",
+      "pdf-editor",
+      "pdf-generation",
+      "pdf-ocr",
+      "pdf-tools",
+      "pdf-viewer",
+      "pdf-viewer-component",
+      "pdffiller",
+      "pdfjs",
+      "privacy",
+      "self-hosted",
+      "self-hosting",
+      "toolkit",
+      "typescript"
+    ],
+    "possibilities": [
+      "Privacy-first PDF toolkit that merges, splits, compresses, OCRs, signs, and converts in the browser or a self-hosted Docker instance; files stay on the device."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e31d002bd77b953e9cda04061751bb9b0eba6eb1",
+      "checkedAt": "2026-12-30T22:40:41.059Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Prerequisites\n\n- [Node.js](https://nodejs.org/) (v18 or higher recommended)\n- [npm](https://www.npmjs.com/) (or yarn/pnpm)\n- [Docker](https://www.docker.com/) & [Docker Compose](https://docs.docker.com/compose/install/) (for containerized setup)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T06:08:26Z",
+    "homepage": "https://bentopdf.com/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/alam00000/bentopdf/e31d002bd77b953e9cda04061751bb9b0eba6eb1/public/images/bentopdf-tools.png",
+      "creditUrl": "https://github.com/alam00000/bentopdf/blob/e31d002bd77b953e9cda04061751bb9b0eba6eb1/README.md",
+      "creditLabel": "Project media · alam00000/bentopdf",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:peazip/peazip",
+    "name": "PeaZip",
+    "title": "Cross-platform archive manager that opens, creates, and converts 200+ formats (ZIP,",
+    "description": "Cross-platform archive manager that opens, creates, and converts 200+ formats (ZIP, 7Z, RAR, TAR, ISO, and more), including a portable build.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "peazip/PeaZip",
+    "source": "https://github.com/peazip/PeaZip",
+    "origin": "github",
+    "keywords": [
+      "archiver",
+      "brotli",
+      "compression",
+      "encryption",
+      "extractor",
+      "paq",
+      "peazip",
+      "rar",
+      "zip",
+      "zstandard"
+    ],
+    "possibilities": [
+      "Cross-platform archive manager that opens, creates, and converts 200+ formats (ZIP, 7Z, RAR, TAR, ISO, and more), including a portable build."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "LGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f66634611dc81739ab3d066622f120c2c58ba110",
+      "checkedAt": "2026-12-30T22:40:41.948Z",
+      "license": "LGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Publi",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div class=\"centered\" align=\"center\">\n  \n# PeaZip Free Archiver\n\n  \n|    GitHub      |  GitHub Latest |   SourceForge  |     Flathub    |\n|:--------------:|:--------------:|:--------------:|:--------------:|\n| ![GitHub all releases](https://img.shields.io/github/downloads/peazip/PeaZip/total) | ![GitHub latest](https://img.shields.io/github/downloads/peazip/PeaZip/latest/total) | ![SourceForge](https://img.shields.io/sourceforge/dt/peazip) | ![Flathub](https://img.shields.io/flathub/downloads/io.github.peazip.PeaZip) |\n\n</div>\n\nPeaZip is a free archive manager utility for BSD, Linux, macOS, and Windows, which offers a cross-platform Open Source alternative to proprietary software (WinZip, WinRar, etc.), also available as portable package not requiring installation.\n\nWorks with 200+ archive types and variants (7z, ace, arc, brotli, bz2, cab, gz, iso, pea, rar, tar, wim, zip, zipx, zpaq, zstandard...), handles spanned archives (001, r01, z01...).\n\nCan convert existing archives, split/join files, edit comments, search in archives, add files to separate archives.\n\nSupports multiple archive encryption standards, provides file hashing tools, and can export GUI tasks as CLI scripts.\n\nPeaZip also provides a capable file manager: bookmarking, search, instant content filter, duplicate files detection, integrated text, hex, and image viewers.\n\n![PeaZip screenshot](https://peazip.github.io/linux-dark-mode.png)\n\n## Features\n- **Cross-platform** running as a **native application** on: \n  - **BSD** (x86-64)\n  - **Linux** (x86-64, and aarch64)\n  - **macOS/Darwin** (Intel x86-64, and aarch64 e.g. Mx Apple Silicon SoC family)\n  - **Windows/Win64** (x86, and x86-64) compatible with Wine/ReactOS\n- **Open-source**: Uses LGPLv3 license.\n- **Security-focused**: Strong encryption, two-factor a",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T17:03:02Z",
+    "homepage": "https://peazip.github.io",
+    "defaultBranch": "sources"
+  },
+  {
+    "id": "github:espanso/espanso",
+    "name": "espanso",
+    "title": "Privacy-first text expander for Windows, macOS, and Linux: type a short trigger and",
+    "description": "Privacy-first text expander for Windows, macOS, and Linux: type a short trigger and expand it into phrases, dates, clipboard, or scripts, locally.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "espanso/espanso",
+    "source": "https://github.com/espanso/espanso",
+    "origin": "github",
+    "keywords": [
+      "espanso",
+      "linux",
+      "macos",
+      "productivity",
+      "productivity-tools",
+      "rust",
+      "text-expander",
+      "windows"
+    ],
+    "possibilities": [
+      "Privacy-first text expander for Windows, macOS, and Linux: type a short trigger and expand it into phrases, dates, clipboard, or scripts, locally."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f906eec756253cedf1b74d832f05f354db895eea",
+      "checkedAt": "2026-12-30T22:40:42.818Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick Start Examples\n\nYou can create additional files to organize your matches any way you want.<br />\nMake sure to adhere to proper YAML spacing.\n```yaml\nmatches:\n  - trigger: \":hello\"\n    replace: \"Hi There!\"\n  - triggers: [\":test1\", \":test2\"]\n    replace: \"These both expand to the same thing\"\n```",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T12:24:33Z",
+    "homepage": "https://espanso.org",
+    "defaultBranch": "dev",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/espanso/espanso/f906eec756253cedf1b74d832f05f354db895eea/images/example.gif",
+      "creditUrl": "https://github.com/espanso/espanso/blob/f906eec756253cedf1b74d832f05f354db895eea/README.md",
+      "creditLabel": "Project media · espanso/espanso",
+      "kind": "media",
+      "animated": true
+    },
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:transmute-app/transmute",
+    "name": "transmute",
+    "title": "Self-hosted converter and compressor for images, video, audio, documents,",
+    "description": "Self-hosted converter and compressor for images, video, audio, documents, spreadsheets, subtitles, and fonts, with Docker, auth, and no file-size cap.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "transmute-app/transmute",
+    "source": "https://github.com/transmute-app/transmute",
+    "origin": "github",
+    "keywords": [
+      "audio-converter",
+      "convert",
+      "docker",
+      "fastapi",
+      "file-converter",
+      "image-converter",
+      "pdf-converter",
+      "python",
+      "react",
+      "self-hosted",
+      "vite"
+    ],
+    "possibilities": [
+      "Self-hosted converter and compressor for images, video, audio, documents, spreadsheets, subtitles, and fonts, with Docker, auth, and no file-size cap."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9bfa930e623437b8146ce03fdb6bb7ba4b08b585",
+      "checkedAt": "2026-12-30T22:40:43.706Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Chase Roohms\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, dist",
+      "readmePath": null,
+      "readmeExcerpt": null,
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:45:21Z",
+    "homepage": "https://transmute.sh",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:jgm/pandoc",
+    "name": "pandoc",
+    "title": "Universal document converter: Markdown, HTML, DOCX, EPUB, LaTeX, and dozens of other",
+    "description": "Universal document converter: Markdown, HTML, DOCX, EPUB, LaTeX, and dozens of other writing formats from one command.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "jgm/pandoc",
+    "source": "https://github.com/jgm/pandoc",
+    "origin": "github",
+    "keywords": [
+      "commonmark",
+      "converter",
+      "document",
+      "haskell",
+      "markdown",
+      "markup",
+      "pandoc",
+      "presentation",
+      "publishing"
+    ],
+    "possibilities": [
+      "Universal document converter: Markdown, HTML, DOCX, EPUB, LaTeX, and dozens of other writing formats from one command."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8c4589f5cb9399fa37b357ffeba9113d6933829e",
+      "checkedAt": "2026-12-30T22:40:44.742Z",
+      "license": null,
+      "licensePath": "COPYING.md",
+      "additionalLicensePaths": [
+        "COPYRIGHT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "### GNU GENERAL PUBLIC LICENSE\n\nVersion 2, June 1991\n\n    Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n    <https://fsf.org/>\n\n    Everyone is permitted to copy and distribute verbatim copies\n    of this license document, but changing it is not allowed.\n\n### Preamble\n\nThe licenses for most software are desig",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installing\n\nHere’s [how to install pandoc](INSTALL.md).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:59:12Z",
+    "homepage": "https://pandoc.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:automatic1111/stable-diffusion-webui",
+    "name": "stable-diffusion-webui",
+    "title": "The classic browser UI for running Stable Diffusion locally: text-to-image, img2img,",
+    "description": "The classic browser UI for running Stable Diffusion locally: text-to-image, img2img, inpainting, and extensions on your own GPU.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "ai-art",
+      "deep-learning",
+      "diffusion",
+      "gradio",
+      "image-generation",
+      "image2image",
+      "img2img",
+      "pytorch",
+      "stable-diffusion",
+      "text2image",
+      "torch",
+      "txt2img",
+      "unstable",
+      "upscaling",
+      "web"
+    ],
+    "possibilities": [
+      "The classic browser UI for running Stable Diffusion locally: text-to-image, img2img, inpainting, and extensions on your own GPU."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "82a973c04367123ae98bd9abdf80d9eda9b910e2",
+      "checkedAt": "2026-12-30T22:40:45.409Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\r\n                       Version 3, 19 November 2007\r\n\r\n                    Copyright (c) 2023 AUTOMATIC1111\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing i",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation and Running\nMake sure the required [dependencies](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Dependencies) are met and follow the instructions available for:\n- [NVidia](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-NVidia-GPUs) (recommended)\n- [AMD](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-AMD-GPUs) GPUs.\n- [Intel CPUs, Intel GPUs (both integrated and discrete)](https://github.com/openvinotoolkit/stable-diffusion-webui/wiki/Installation-on-Intel-Silicon) (external wiki page)\n- [Ascend NPUs](https://github.com/wangshuai09/stable-diffusion-webui/wiki/Install-and-run-on-Ascend-NPUs) (external wiki page)\n\nAlternatively, use online services (like Google Colab):\n\n- [List of Online Services](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Online-Services)\n\n### Installation on Windows 10/11 with NVidia-GPUs using release package\n1. Download `sd.webui.zip` from [v1.0.0-pre](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.0.0-pre) and extract its contents.\n2. Run `update.bat`.\n3. Run `run.bat`.\n> For more details see [Install-and-Run-on-NVidia-GPUs](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-NVidia-GPUs)\n\n### Automatic Installation on Windows\n1. Install [Python 3.10.6](https://www.python.org/downloads/release/python-3106/) (Newer version of Python does not support torch), checking \"Add Python to PATH\".\n2. Install [git](https://git-scm.com/download/win).\n3. Download the stable-diffusion-webui repository, for example by running `git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`.\n4. Run `webui-user.bat` from Windows Explorer as normal, non-administrator, user.\n\n### Automatic Installat",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-03-02T07:00:53Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/82a973c04367123ae98bd9abdf80d9eda9b910e2/screenshot.png",
+      "creditUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/README.md",
+      "creditLabel": "Screenshot · AUTOMATIC1111/stable-diffusion-webui",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:xanderfrangos/twinkle-tray",
+    "name": "twinkle-tray",
+    "title": "Windows tray brightness control for built-in and external monitors, with hotkeys,",
+    "description": "Windows tray brightness control for built-in and external monitors, with hotkeys, schedules, and DDC/CI contrast.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "xanderfrangos/twinkle-tray",
+    "source": "https://github.com/xanderfrangos/twinkle-tray",
+    "origin": "github",
+    "keywords": [
+      "backlight",
+      "backlight-brightness",
+      "brightness",
+      "brightness-control",
+      "brightness-level",
+      "brightness-levels",
+      "brightness-slider",
+      "ddc-ic",
+      "electron-app",
+      "monitors",
+      "multiple-monitors",
+      "nodejs",
+      "react",
+      "reactjs",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "possibilities": [
+      "Windows tray brightness control for built-in and external monitors, with hotkeys, schedules, and DDC/CI contrast."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "e164fae320062b40ea3b7a3917a678d8e024fe32",
+      "checkedAt": "2026-12-30T22:40:46.244Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2019 Xander Frangos\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install via Package Manager\n\n### Windows Package Manager\n\n```powershell\nwinget install xanderfrangos.twinkletray\n```\n\n### Chocolatey (unofficial)\n\n[Chocolatey](https://chocolatey.org/) users can download and install Twinkle Tray from Chocolatey's Community Repository by installing the `twinkle-tray` package:\n\n```powershell\nchoco install twinkle-tray\n```\n\nTo upgrade to the latest approved package version, run the following command:\n\n```powershell\nchoco upgrade twinkle-tray\n```\n\n**This package is not maintained at this repository**. Please do not create issues relating to the package here. Instead, go to the [package page](https://community.chocolatey.org/packages/twinkle-tray) and follow the [Package Triage Process](https://docs.chocolatey.org/en-us/community-repository/users/package-triage-process).\n\n### Scoop (unofficial)\n\n[Scoop](https://scoop.sh/) users can download and install Twinkle Tray from Scoop's Extras bucket by installing the `twinkle-tray` package:\n\n```sh\nscoop bucket add extras\nscoop install extras/twinkle-tray\n```\n\nTo upgrade to the latest approved package version, run the following command:\n\n```sh\nscoop update twinkle-tray\n```\n\n**This package is not maintained at this repository**. Please do not create issues relating to the package here. Instead, go to [ScoopInstallers/Extras](https://github.com/ScoopInstaller/Extras) and search for an existing [issue](https://github.com/ScoopInstaller/Extras/issues?q=is%3Aissue+twinkle-tray) or [discussion](https://github.com/ScoopInstaller/Extras/discussions?discussions_q=twinkle-tray) and create a new [issue](https://github.com/ScoopInstaller/Extras/issues/new/choose) or [discussion](https://github.com/ScoopInstaller/Extras/discussions/new/choose) if one does not already exist.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:03:49Z",
+    "homepage": "https://twinkletray.com",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/xanderfrangos/twinkle-tray/e164fae320062b40ea3b7a3917a678d8e024fe32/assets/img/tt-screenshot-w11.jpg",
+      "creditUrl": "https://github.com/xanderfrangos/twinkle-tray/blob/e164fae320062b40ea3b7a3917a678d8e024fe32/README.md",
+      "creditLabel": "Screenshot · xanderfrangos/twinkle-tray",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows"
+    ]
+  },
+  {
+    "id": "github:ventoy/ventoy",
+    "name": "Ventoy",
+    "title": "Bootable USB tool: copy ISO/WIM/IMG files onto one stick and pick from a menu instead",
+    "description": "Bootable USB tool: copy ISO/WIM/IMG files onto one stick and pick from a menu instead of reformatting for each installer.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "ventoy/Ventoy",
+    "source": "https://github.com/ventoy/Ventoy",
+    "origin": "github",
+    "keywords": [
+      "arm64",
+      "auto-install",
+      "bootable-usb",
+      "bsd",
+      "chromeos",
+      "iso-files",
+      "legacy",
+      "linux",
+      "multiboot",
+      "persistence",
+      "secure-boot",
+      "uefi",
+      "unattended",
+      "unix",
+      "usb",
+      "windows",
+      "x86",
+      "x86-64"
+    ],
+    "possibilities": [
+      "Bootable USB tool: copy ISO/WIM/IMG files onto one stick and pick from a menu instead of reformatting for each installer."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a54d7d296a4045dc019fee477dcf33eaa97ac7ef",
+      "checkedAt": "2026-12-30T22:40:47.076Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Installation Instructions\nSee [https://www.ventoy.net/en/doc_start.html](https://www.ventoy.net/en/doc_start.html) for detailed instructions. \n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-07T10:07:55Z",
+    "homepage": "https://www.ventoy.net",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Windows",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:flameshot-org/flameshot",
+    "name": "flameshot",
+    "title": "Screenshot app with in-capture arrows, text, highlights, blur, and pin-to-screen, for",
+    "description": "Screenshot app with in-capture arrows, text, highlights, blur, and pin-to-screen, for Linux, Windows, and macOS.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "flameshot-org/flameshot",
+    "source": "https://github.com/flameshot-org/flameshot",
+    "origin": "github",
+    "keywords": [
+      "capture",
+      "cross-platform",
+      "free-software",
+      "gnu-linux",
+      "gui",
+      "hacktoberfest",
+      "image-editing",
+      "qt",
+      "screenshot"
+    ],
+    "possibilities": [
+      "Screenshot app with in-capture arrows, text, highlights, blur, and pin-to-screen, for Linux, Windows, and macOS."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "26f9fc3035328193629b3cd68f3dd899e3d10e0a",
+      "checkedAt": "2026-12-30T22:40:48.009Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nFlameshot can be installed on Linux, Microsoft Windows, and macOS.\n\n### Prebuilt packages\n\nSome prebuilt packages are provided on [the release page of the GitHub project repository](https://github.com/flameshot-org/flameshot/releases).\n\n### Packages from Repository\n\nThere are packages available in the repository of some Linux distributions:\n\n- [Arch](https://archlinux.org/packages/extra/x86_64/flameshot/): `pacman -S flameshot`\n  + Snapshot also available via AUR: [flameshot-git](https://aur.archlinux.org/packages/flameshot-git).\n- [Debian 10+](https://tracker.debian.org/pkg/flameshot): `apt install flameshot`\n  + Package for Debian 9 (\"Stretch\") also [available via stretch-backports](https://backports.debian.org/).\n- [Ubuntu](https://launchpad.net/ubuntu/+source/flameshot): `apt install flameshot`\n  + A [PPA supporting Ubuntu 22.04 and newer](https://launchpad.net/~quentiumyt/+archive/ubuntu/flameshot) is provided by\n[Quentin Lienhardt](https://github.com/QuentiumYT) that offers an up-to-date version of `flameshot`.\n- [openSUSE](https://software.opensuse.org/package/flameshot): `zypper install flameshot`\n- [Void Linux](https://github.com/void-linux/void-packages/tree/master/srcpkgs/flameshot): `xbps-install flameshot`\n- [Solus](https://dev.getsol.us/source/flameshot/): `eopkg it flameshot`\n- [Fedora](https://src.fedoraproject.org/rpms/flameshot): `dnf install flameshot`\n- [NixOS](https://search.nixos.org/packages?query=flameshot): `nix-env -iA nixos.flameshot`\n- [ALT](https://packages.altlinux.org/en/sisyphus/srpms/flameshot/): `su - -c \"apt-get install flameshot\"`\n- [Snap/Flatpak/AppImage](https://github.com/flameshot-org/packages)\n- [Docker](https://github.com/ManuelLR/docker-flameshot)\n- [Windows](https://github.com/majkinetor/au-packages/tree/maste",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T11:56:56Z",
+    "homepage": "https://flameshot.org",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/flameshot-org/flameshot/26f9fc3035328193629b3cd68f3dd899e3d10e0a/data/img/preview/animatedUsage.gif",
+      "creditUrl": "https://github.com/flameshot-org/flameshot/blob/26f9fc3035328193629b3cd68f3dd899e3d10e0a/README.md",
+      "creditLabel": "Animated demo · flameshot-org/flameshot",
+      "kind": "screenshot",
+      "animated": true
+    },
+    "platformHints": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:schlagmichdoch/pairdrop",
+    "name": "PairDrop",
+    "title": "Browser AirDrop-style file sharing: send files or text peer-to-peer on the LAN or via",
+    "description": "Browser AirDrop-style file sharing: send files or text peer-to-peer on the LAN or via a temporary public room, with no account.",
+    "category": "Accessibility & Utilities",
+    "categoryIds": [
+      "accessibility"
+    ],
+    "art": "notes",
+    "repo": "schlagmichdoch/PairDrop",
+    "source": "https://github.com/schlagmichdoch/PairDrop",
+    "origin": "github",
+    "keywords": [
+      "file-sharing",
+      "indexeddb",
+      "nodejs",
+      "pwa",
+      "webrtc",
+      "websockets"
+    ],
+    "possibilities": [
+      "Browser AirDrop-style file sharing: send files or text peer-to-peer on the LAN or via a temporary public room, with no account."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bd8ccc29718d07d9c80a218e52cab30a1b135160",
+      "checkedAt": "2026-12-30T22:40:48.880Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n  <a href=\"https://github.com/schlagmichdoch/PairDrop\">\n    <img src=\"public/images/android-chrome-512x512.png\" alt=\"Logo\"  width=\"150\" height=\"150\">\n  </a>\n \n  # _Send it_, with [PairDrop](https://pairdrop.net)\n\n  <p>\n    Local file sharing <a href=\"https://pairdrop.net\"><strong>in your web browser</strong></a>. \n    <br>\n    Inspired by Apple's AirDrop.\n    <br> \n    Fork of Snapdrop.\n    <br>\n    <br>\n    <a href=\"https://github.com/schlagmichdoch/PairDrop/issues\">Report a bug</a>\n    <br />\n    <a href=\"https://github.com/schlagmichdoch/PairDrop/issues\">Request feature</a>\n  </p>\n</div>\n<br>\n\n## Features\nFile sharing on your local network that works on all platforms.\n\n- A multi-platform AirDrop-like solution that works.\n  - Send images, documents or text via peer-to-peer connection to devices on the same local network.\n- Internet transfers\n  - Join temporary public rooms to transfer files easily over the Internet.\n- Web-app \n  - Works on all devices with a modern web-browser.\n \nSend a file from your phone to your laptop?\n<br>Share photos in original quality with friends using Android and iOS?\n<br>Share private files peer-to-peer between Linux systems?\n\n<img src=\"docs/pairdrop_screenshot_mobile.gif\" alt=\"Screenshot GIF showing PairDrop in use\" style=\"width: 300px\">\n\n## Differences to the [Snapdrop](https://github.com/RobinLinus/snapdrop) it is based on\n<details><summary>View all differences</summary>\n\n### Paired Devices and Public Rooms — Internet Transfer\n* Transfer files over the Internet between paired devices or by entering temporary public rooms.\n* Connect to devices in complex network environments (public Wi-Fi, company network, iCloud Private Relay, VPN, etc.).\n* Connect to devices on your mobile hotspot.\n* Devices outside of your local ne",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T18:59:21Z",
+    "homepage": "https://pairdrop.net",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/schlagmichdoch/PairDrop/bd8ccc29718d07d9c80a218e52cab30a1b135160/docs/pairdrop_screenshot_mobile.gif",
+      "creditUrl": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md",
+      "creditLabel": "Animated demo · schlagmichdoch/PairDrop",
+      "kind": "screenshot",
+      "animated": true
+    }
+  },
+  {
+    "id": "github:mcmonkeyprojects/swarmui",
+    "name": "SwarmUI",
+    "title": "A local web UI for image (and video) generation that sits on ComfyUI with a simpler",
+    "description": "A local web UI for image (and video) generation that sits on ComfyUI with a simpler Generate page, model browser, and power tools instead of node graphs.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "mcmonkeyprojects/SwarmUI",
+    "source": "https://github.com/mcmonkeyprojects/SwarmUI",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "comfyui",
+      "csharp",
+      "image-generation",
+      "javascript",
+      "machine-learning",
+      "ml",
+      "python",
+      "stable-diffusion"
+    ],
+    "possibilities": [
+      "A local web UI for image (and video) generation that sits on ComfyUI with a simpler Generate page, model browser, and power tools instead of node graphs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "browser",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "d17b2dc7f79d96c45c2b50cd17029abf79f7de46",
+      "checkedAt": "2026-12-30T22:40:49.813Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2024-2025 Alex \"mcmonkey\" Goodwin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mo",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Installing on Windows\n\nNote: if you're on Windows 10, you may need to manually install [git](https://git-scm.com/download/win) and [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (Windows 11 this is automated).\n\n- Download [The Install-Windows.bat file](https://github.com/mcmonkeyprojects/SwarmUI/releases/download/0.9.8-Beta/install-windows.bat), store it somewhere you want to install at (not `Program Files`), and run it.\n    - It should open a command prompt and install itself.\n    - If it closes without going further, try running it again, it sometimes needs to run twice. (TODO: Fix that)\n    - It will place an icon on your desktop that you can use to re-launch the server at any time.\n    - When the installer completes, it will automatically launch the SwarmUI server, and then after a moment show you the install UI.\n    - Follow the install instructions on the page.\n    - After you submit, be patient, some of the install processing take a few minutes (downloading models and etc).\n    - See the [Basic Usage Guide](/docs/Basic%20Usage.md) to go from there.\n\n(TODO): Even easier self-contained pre-installer, a `.msi` or `.exe` that provides a general install screen and lets you pick folder and all.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T07:39:02Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/d17b2dc7f79d96c45c2b50cd17029abf79f7de46/.github/images/swarmui.jpg",
+      "creditUrl": "https://github.com/mcmonkeyprojects/SwarmUI/blob/d17b2dc7f79d96c45c2b50cd17029abf79f7de46/README.md",
+      "creditLabel": "Screenshot · mcmonkeyprojects/SwarmUI",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:swivid/f5-tts",
+    "name": "F5-TTS",
+    "title": "A local flow-matching text-to-speech and voice-cloning toolkit with a Gradio demo so",
+    "description": "A local flow-matching text-to-speech and voice-cloning toolkit with a Gradio demo so you can speak a line in a cloned voice from a short sample.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "SWivid/F5-TTS",
+    "source": "https://github.com/SWivid/F5-TTS",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A local flow-matching text-to-speech and voice-cloning toolkit with a Gradio demo so you can speak a line in a cloned voice from a short sample."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "27769623ee6fe008b08cb112aaacc8051d731701",
+      "checkedAt": "2026-12-30T22:40:50.561Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2024 Yushen CHEN\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distr",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n### Create a separate environment if needed\n\n```bash\n# Create a conda env with python_version>=3.10  (you could also use virtualenv)\nconda create -n f5-tts python=3.11\nconda activate f5-tts\n\n# Install FFmpeg if you haven't yet\nconda install ffmpeg\n```\n\n### Install PyTorch with matched device\n\n<details>\n<summary>NVIDIA GPU</summary>\n\n> ```bash\n> # Install pytorch with your CUDA version, e.g.\n> pip install torch==2.8.0+cu128 torchaudio==2.8.0+cu128 --extra-index-url https://download.pytorch.org/whl/cu128\n> \n> # And also possible previous versions, e.g.\n> pip install torch==2.4.0+cu124 torchaudio==2.4.0+cu124 --extra-index-url https://download.pytorch.org/whl/cu124\n> # etc.\n> ```\n\n</details>\n\n<details>\n<summary>AMD GPU</summary>\n\n> ```bash\n> # Install pytorch with your ROCm version (Linux only), e.g.\n> pip install torch==2.9.1+rocm7.2 torchaudio==2.9.1+rocm7.2 --extra-index-url https://download.pytorch.org/whl/rocm7.2\n>\n> # For older GPUs (RDNA1/2/3 only):\n> # pip install torch==2.5.1+rocm6.2 torchaudio==2.5.1+rocm6.2 --extra-index-url https://download.pytorch.org/whl/rocm6.2\n> ```\n>\n> **Note:** RDNA 3.5 and RDNA 4 GPUs (Radeon 8050S/8060S, RX 9060/9070 series) require\n> ROCm 7.x — these architectures (gfx1151/gfx1201) are not included in ROCm 6.x\n> ([6.2 compatibility matrix](https://rocm.docs.amd.com/en/docs-6.2.4/compatibility/compatibility-matrix.html) vs\n> [7.2 compatibility matrix](https://rocm.docs.amd.com/en/docs-7.2.3/compatibility/compatibility-matrix.html)).\n> Using ROCm 6.x on these GPUs causes `HIP error: invalid device function` ([#1236](https://github.com/SWivid/F5-TTS/issues/1236)).\n\n</details>\n\n<details>\n<summary>Intel GPU</summary>\n\n> ```bash\n> # Install pytorch with your XPU version, e.g.\n> # Intel® Deep Learning Essentials or Intel® one",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T06:52:09Z",
+    "homepage": "https://arxiv.org/abs/2410.06885",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/12d7749c-071a-427c-81bf-b87b91def670",
+      "creditUrl": "https://github.com/SWivid/F5-TTS/blob/27769623ee6fe008b08cb112aaacc8051d731701/README.md",
+      "creditLabel": "Project media · SWivid/F5-TTS",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:acly/krita-ai-diffusion",
+    "name": "krita-ai-diffusion",
+    "title": "A Krita plugin for local diffusion: generate, inpaint, and outpaint on the canvas with",
+    "description": "A Krita plugin for local diffusion: generate, inpaint, and outpaint on the canvas with an optional prompt and little setup.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "Acly/krita-ai-diffusion",
+    "source": "https://github.com/Acly/krita-ai-diffusion",
+    "origin": "github",
+    "keywords": [
+      "generative-ai",
+      "krita-plugin",
+      "stable-diffusion"
+    ],
+    "possibilities": [
+      "A Krita plugin for local diffusion: generate, inpaint, and outpaint on the canvas with an optional prompt and little setup."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0e3439538c8759c4cd938e3d33adacb02617d5c4",
+      "checkedAt": "2026-12-30T22:40:51.299Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Installation\n\n1. If you haven't yet, go and install [Krita](https://krita.org/en/posts/2026/krita-5.3.5-released/#krita-605)! _Required version: 6.0.1 or newer_\n1. [Download the plugin](https://github.com/Acly/krita-ai-diffusion/releases/latest).\n2. Start Krita and install the plugin via Tools ▸ Scripts ▸ Import Python Plugin from File...\n    * Point it to the ZIP archive you downloaded in the previous step.\n    * Check [Krita's official documentation](https://docs.krita.org/en/user_manual/python_scripting/install_custom_python_plugin.html) for more options.\n3. Restart Krita and create a new document or open an existing image.\n4. To show the plugin docker: Settings ‣ Dockers ‣ AI Image Generation.\n5. In the plugin docker, click \"Configure\" to start local server installation or connect.\n\n> [!NOTE]\n> If you encounter problems please check the [FAQ / list of common issues](https://docs.interstice.cloud/common-issues) for solutions.\n>\n> Reach out via [discussions](https://github.com/Acly/krita-ai-diffusion/discussions), our [Discord](https://discord.gg/pWyzHfHHhU), or report [an issue here](https://github.com/Acly/krita-ai-diffusion/issues). Please note that official Krita channels are **not** the right place to seek help with\n> issues related to this extension!\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T11:49:45Z",
+    "homepage": "https://www.interstice.cloud",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Acly/krita-ai-diffusion/0e3439538c8759c4cd938e3d33adacb02617d5c4/media/screenshot-video-preview.webp",
+      "creditUrl": "https://github.com/Acly/krita-ai-diffusion/blob/0e3439538c8759c4cd938e3d33adacb02617d5c4/README.md",
+      "creditLabel": "Screenshot · Acly/krita-ai-diffusion",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:koljab/realtimevoicechat",
+    "name": "RealtimeVoiceChat",
+    "title": "A local spoken chat loop: Whisper STT, a local LLM (often Ollama), and Kokoro/Coqui",
+    "description": "A local spoken chat loop: Whisper STT, a local LLM (often Ollama), and Kokoro/Coqui TTS with interruptible turns around ~500 ms.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "KoljaB/RealtimeVoiceChat",
+    "source": "https://github.com/KoljaB/RealtimeVoiceChat",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A local spoken chat loop: Whisper STT, a local LLM (often Ollama), and Kokoro/Coqui TTS with interruptible turns around ~500 ms."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e320eef5508921408266a0af9a818f3902a0d86c",
+      "checkedAt": "2026-12-30T22:40:51.999Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started: Installation & Setup ⚙️\n\n**Clone the repository first:**\n\n```bash\ngit clone https://github.com/KoljaB/RealtimeVoiceChat.git\ncd RealtimeVoiceChat\n```\n\nNow, choose your adventure:\n\n<details>\n<summary><strong>🚀 Option A: Docker Installation (Recommended for Linux/GPU)</strong></summary>\n\nThis is the most straightforward method, bundling the application, dependencies, and even Ollama into manageable containers.\n\n1.  **Build the Docker images:**\n    *(This takes time! It downloads base images, installs Python/ML dependencies, and pre-downloads the default STT model.)*\n    ```bash\n    docker compose build\n    ```\n    *(If you want to customize models/settings in `code/*.py`, do it **before** this step!)*\n\n2.  **Start the services (App & Ollama):**\n    *(Runs containers in the background. GPU access is configured in `docker-compose.yml`.)*\n    ```bash\n    docker compose up -d\n    ```\n    Give them a minute to initialize.\n\n3.  **(Crucial!) Pull your desired Ollama Model:**\n    *(This is done *after* startup to keep the main app image smaller and allow model changes without rebuilding. Execute this command to pull the default model into the running Ollama container.)*\n    ```bash\n    # Pull the default model (adjust if you configured a different one in server.py)\n    docker compose exec ollama ollama pull hf.co/bartowski/huihui-ai_Mistral-Small-24B-Instruct-2501-abliterated-GGUF:Q4_K_M\n\n    # (Optional) Verify the model is available\n    docker compose exec ollama ollama list\n    ```\n\n4.  **Stopping the Services:**\n    ```bash\n    docker compose down\n    ```\n\n5.  **Restarting:**\n    ```bash\n    docker compose up -d\n    ```\n\n6.  **Viewing Logs / Debugging:**\n    *   Follow app logs: `docker compose logs -f app`\n    *   Follow Ollama logs: `docker compose logs ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-12T17:05:29Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:resemble-ai/chatterbox",
+    "name": "chatterbox",
+    "title": "Open local TTS with zero-shot voice cloning, emotion/paralinguistic tags, and",
+    "description": "Open local TTS with zero-shot voice cloning, emotion/paralinguistic tags, and multilingual models you can run without an API key.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "resemble-ai/chatterbox",
+    "source": "https://github.com/resemble-ai/chatterbox",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Open local TTS with zero-shot voice cloning, emotion/paralinguistic tags, and multilingual models you can run without an API key."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "checkedAt": "2026-12-30T22:40:52.799Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2025 Resemble AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distr",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n```shell\npip install chatterbox-tts\n```\n\nAlternatively, you can install from source:\n```shell\n# conda create -yn chatterbox python=3.11\n# conda activate chatterbox\n\ngit clone https://github.com/resemble-ai/chatterbox.git\ncd chatterbox\npip install -e .\n```\nWe developed and tested Chatterbox on Python 3.11 on Debian 11 OS; the versions of the dependencies are pinned in `pyproject.toml` to ensure consistency. You can modify the code or dependencies in this installation mode.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-26T01:54:30Z",
+    "homepage": "https://resemble-ai.github.io/chatterbox_demopage/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:vladmandic/sdnext",
+    "name": "sdnext",
+    "title": "An all-in-one local WebUI for generative image and video, captioning, and processing,",
+    "description": "An all-in-one local WebUI for generative image and video, captioning, and processing, kept as a maintained A1111-family alternative.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "vladmandic/sdnext",
+    "source": "https://github.com/vladmandic/sdnext",
+    "origin": "github",
+    "keywords": [
+      "ai-art",
+      "caption",
+      "diffusers",
+      "generative-art",
+      "python",
+      "pytorch",
+      "sdnext",
+      "stable-diffusion",
+      "transformers",
+      "webui"
+    ],
+    "possibilities": [
+      "An all-in-one local WebUI for generative image and video, captioning, and processing, kept as a maintained A1111-family alternative."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "6d3e1e73c78cabbcedbc68e7b9a945b0cf7c091f",
+      "checkedAt": "2026-12-30T22:40:53.486Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started\n\nFollow the [installation guide](https://vladmandic.github.io/sdnext-docs/Installation/) for prerequisites and platform-specific setup. Once installed, follow the [Getting Started guide](https://vladmandic.github.io/sdnext-docs/Getting-Started/) to generate your first image. For advanced options, see [advanced installation](https://vladmandic.github.io/sdnext-docs/Advanced-Install/) and [command-line arguments](https://vladmandic.github.io/sdnext-docs/CLI-Arguments/). There is also an [installation walkthrough](https://www.youtube.com/watch?v=nWTnTyFTuAs).\n\n> [!TIP]\n> For platform-specific instructions, see:  \n> [nVidia CUDA](https://vladmandic.github.io/sdnext-docs/nVidia/) | [AMD ROCm](https://vladmandic.github.io/sdnext-docs/AMD-ROCm/) | [Intel Arc XPU](https://vladmandic.github.io/sdnext-docs/Intel-ARC/) | [OpenVINO](https://vladmandic.github.io/sdnext-docs/OpenVINO/) | [ZLUDA](https://vladmandic.github.io/sdnext-docs/ZLUDA/) | [MacOS](https://vladmandic.github.io/sdnext-docs/MacOS-Python/) | [WSL](https://vladmandic.github.io/sdnext-docs/WSL/) | [Docker](https://vladmandic.github.io/sdnext-docs/Docker/)\n\n### Quick start\n\n> [!NOTE]\n> First launch may take time while dependencies are installed  \n> If you run into issues, see [troubleshooting](https://vladmandic.github.io/sdnext-docs/Troubleshooting/) and [debugging](https://vladmandic.github.io/sdnext-docs/Debug/).\n\n**Windows**\n\n```bat\ngit clone https://github.com/vladmandic/sdnext\ncd sdnext\nwebui.bat\n```\n\nIn PowerShell, run `.\\webui.ps1` instead of `webui.bat`. These instructions assume Git and Python are installed. If you prefer not to manage them yourself, use the [SD.Next Launcher](https://github.com/vladmandic/sdnext-launcher/releases).\n\n**Linux**\n\n```bash\ngit clone https://github.com/vladmand",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T09:43:39Z",
+    "homepage": "https://vladmandic.github.io/sdnext/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/97536dca-3d0d-4fcd-80ba-7cdd4dad47b1",
+      "creditUrl": "https://github.com/vladmandic/sdnext/blob/6d3e1e73c78cabbcedbc68e7b9a945b0cf7c091f/README.md",
+      "creditLabel": "Screenshot · vladmandic/sdnext",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:epicenterhq/epicenter",
+    "name": "epicenter",
+    "title": "A desktop dictation app: press a shortcut, speak, and get text locally (or via a",
+    "description": "A desktop dictation app: press a shortcut, speak, and get text locally (or via a provider you choose). Whispering ships from this monorepo.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "EpicenterHQ/epicenter",
+    "source": "https://github.com/EpicenterHQ/epicenter",
+    "origin": "github",
+    "keywords": [
+      "bun",
+      "mcp",
+      "personal-software",
+      "self-hosted",
+      "typescript"
+    ],
+    "possibilities": [
+      "A desktop dictation app: press a shortcut, speak, and get text locally (or via a provider you choose). Whispering ships from this monorepo."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "75e4c64ef0e5b743905e8b877a516f00702c4803",
+      "checkedAt": "2026-12-30T22:40:54.233Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n  <a href=\"https://epicenter.so\">\n    <img width=\"96\" src=\"logos/epicenter-icon-squircle.svg\" alt=\"Epicenter logo\">\n  </a>\n  <h1>Epicenter</h1>\n  <p><strong>Your apps and data live together in one Git repository.</strong></p>\n  <p>Developer preview · macOS/Linux · Bun</p>\n  <p>\n    <a href=\"https://github.com/EpicenterHQ/epicenter\">\n      <img alt=\"GitHub stars\" src=\"https://img.shields.io/github/stars/EpicenterHQ/epicenter?style=flat-square\" />\n    </a>\n    <a href=\"#license\">\n      <img alt=\"License: AGPL-3.0-or-later\" src=\"https://img.shields.io/badge/license-AGPL--3.0--or--later-blue?style=flat-square\" />\n    </a>\n    <a href=\"https://go.epicenter.so/discord\">\n      <img alt=\"Discord\" src=\"https://img.shields.io/badge/Discord-Join%20us-5865F2?style=flat-square&logo=discord&logoColor=white\" />\n    </a>\n  </p>\n  <p>\n    <a href=\"#one-app-every-way-to-call-it\">Example</a> |\n    <a href=\"#set-it-up\">Set it up</a> |\n    <a href=\"#how-it-works\">How it works</a> |\n    <a href=\"#status\">Status</a> |\n    <a href=\"docs/vision.md#who-can-read-your-files\">Trust</a> |\n    <a href=\"#repo-map\">Repo map</a> |\n    <a href=\"#development\">Development</a> |\n    <a href=\"#license\">License</a>\n  </p>\n</div>\n\nEpicenter is an open-source TypeScript framework for personal software. Put each app in its own folder and run them all with `epicenter serve`.\n\nStart with a task list. Define an action to add a task, then call it from your terminal or a coding agent. A web page can call the same action from your phone.\n\n> Looking for [Whispering](https://epicenter.so/whispering/)? The desktop dictation app for macOS, Windows, and Linux works without Epicenter.\n\n---\n\n## One app, every way to call it\n\nHere is a whole to-do app: three actions over a folder of Markdown files.\n\n```ts",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:46:49Z",
+    "homepage": "https://epicenter.so/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:sillytavern/sillytavern",
+    "name": "SillyTavern",
+    "title": "A local frontend for character, lore, and long-form roleplay or story writing against",
+    "description": "A local frontend for character, lore, and long-form roleplay or story writing against Ollama or other backends you run yourself.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "SillyTavern/SillyTavern",
+    "source": "https://github.com/SillyTavern/SillyTavern",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "chat",
+      "llm"
+    ],
+    "possibilities": [
+      "A local frontend for character, lore, and long-form roleplay or story writing against Ollama or other backends you run yourself."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ee4bd4fd7bcafc58e35bbad0df2af8b8498859e4",
+      "checkedAt": "2026-12-30T22:40:55.150Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# SillyTavern\n\nLLM Frontend for Power Users\n\n## Resources\n\n- GitHub: <https://github.com/SillyTavern/SillyTavern>\n- Docs: <https://docs.sillytavern.app/>\n- Discord: <https://discord.gg/sillytavern>\n- Reddit: <https://reddit.com/r/SillyTavernAI>\n\n## License\n\nAGPL-3.0\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T00:09:47Z",
+    "homepage": "https://sillytavern.app",
+    "defaultBranch": "release"
+  },
+  {
+    "id": "github:mintplex-labs/anything-llm",
+    "name": "anything-llm",
+    "title": "A local-first workspace to chat with your documents, run agents, and talk to local or",
+    "description": "A local-first workspace to chat with your documents, run agents, and talk to local or cloud models from one desktop/self-hosted app.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "Mintplex-Labs/anything-llm",
+    "source": "https://github.com/Mintplex-Labs/anything-llm",
+    "origin": "github",
+    "keywords": [
+      "agent-computer",
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "computer-use",
+      "hermes-agent",
+      "llm",
+      "local-ai",
+      "localai",
+      "multimodal",
+      "rag",
+      "self-hosted-ai",
+      "vector-database"
+    ],
+    "possibilities": [
+      "A local-first workspace to chat with your documents, run agents, and talk to local or cloud models from one desktop/self-hosted app."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "60643b0f6e4a83bee1fdfd272c3839357b67515c",
+      "checkedAt": "2026-12-30T22:40:56.043Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License\n\nCopyright (c) Mintplex Labs Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<a name=\"readme-top\"></a>\n\n<p align=\"center\">\n  <a href=\"https://anythingllm.com\"><img src=\"https://github.com/Mintplex-Labs/anything-llm/blob/master/images/wordmark.png?raw=true\" alt=\"AnythingLLM logo\"></a>\n</p>\n\n<div align='center'>\n<a href=\"https://trendshift.io/repositories/2415?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-2415\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/2415/yearly?language=JavaScript\" alt=\"Mintplex-Labs%2Fanything-llm | Trendshift\" width=\"250\" height=\"55\"/></a>\n</div>\n\n<p align=\"center\">\n    <b>AnythingLLM:</b> The all-in-one AI app you were looking for.<br />\n    Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustrating setup required.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Mintplex-Labs/anything-llm/discussions\" target=\"_blank\">\n      <img src=\"https://img.shields.io/github/discussions/Mintplex-Labs/anything-llm?style=flat&logo=github&label=discussions\" alt=\"GitHub Discussions\">\n  </a> |\n  <a href=\"https://www.reddit.com/r/anythingllm/\" target=\"_blank\">\n      <img src=\"https://img.shields.io/badge/reddit-r%2Fanythingllm-FF4500?style=flat&logo=reddit&logoColor=white\" alt=\"r/anythingllm\">\n  </a> |\n  <a href=\"https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE\" target=\"_blank\">\n      <img src=\"https://img.shields.io/static/v1?label=license&message=MIT&color=white\" alt=\"License\">\n  </a> |\n  <a href=\"https://docs.anythingllm.com\" target=\"_blank\">\n    Docs\n  </a> |\n   <a href=\"https://my.mintplexlabs.com/aio-checkout?product=anythingllm\" target=\"_blank\">\n    Hosted Instance\n  </a>\n</p>\n\n<p align=\"center\">\n👉 AnythingLLM for desktop (Mac, Windows, & Linux)! <a href=\"https://anythingllm.com/downl",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:29:50Z",
+    "homepage": "https://anythingllm.com",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/60643b0f6e4a83bee1fdfd272c3839357b67515c/images/youtube.png",
+      "creditUrl": "https://github.com/Mintplex-Labs/anything-llm/blob/60643b0f6e4a83bee1fdfd272c3839357b67515c/README.md",
+      "creditLabel": "Project media · Mintplex-Labs/anything-llm",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:janhq/jan",
+    "name": "jan",
+    "title": "A desktop ChatGPT-style app that downloads and runs LLMs fully offline (or with",
+    "description": "A desktop ChatGPT-style app that downloads and runs LLMs fully offline (or with optional cloud APIs), plus a local OpenAI-compatible server.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "janhq/jan",
+    "source": "https://github.com/janhq/jan",
+    "origin": "github",
+    "keywords": [
+      "chatgpt",
+      "gpt",
+      "llamacpp",
+      "llm",
+      "localai",
+      "open-source",
+      "self-hosted",
+      "tauri"
+    ],
+    "possibilities": [
+      "A desktop ChatGPT-style app that downloads and runs LLMs fully offline (or with optional cloud APIs), plus a local OpenAI-compatible server."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "49a84bdeaebdfc0f36c00f252eb638f516a48432",
+      "checkedAt": "2026-12-30T22:40:56.881Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Jan\n\nCopyright 2025 Menlo Research\n\nThis product includes software developed by Menlo Research (https://menlo.ai).\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nYou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n<p align=\"center\">\n  <table>\n    <tr>\n      <!-- Microsoft Store Badge -->\n      <td align=\"center\" valign=\"middle\">\n        <a href=\"https://apps.microsoft.com/detail/xpdcnfn5cpzlqb\">\n          <img height=\"60\"\n            width=\"200\"\n               alt=\"Get it from Microsoft Store\"\n               src=\"https://get.microsoft.com/images/en-us%20dark.svg\"/>\n        </a>\n      </td>\n      <!-- Spacer -->\n      <td width=\"20\"></td>\n      <!-- Flathub Official Badge -->\n      <td align=\"center\" valign=\"middle\">\n        <a href=\"https://flathub.org/apps/ai.jan.Jan\">\n          <img height=\"60\"\n            width=\"200\"\n               alt=\"Get it on Flathub\"\n               src=\"https://flathub.org/assets/badges/flathub-badge-en.svg\"/>\n        </a>\n      </td>\n    </tr>\n  </table>\n</p>\n\nThe easiest way to get started is by downloading one of the following versions for your respective operating system:\n\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Download</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows</b></td>\n    <td><a href='https://app.jan.ai/download/latest/win-x64'>jan.exe</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://app.jan.ai/download/latest/mac-universal'>jan.dmg</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (deb)</b></td>\n    <td><a href='https://app.jan.ai/download/latest/linux-amd64-deb'>jan.deb</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (AppImage)</b></td>\n    <td><a href='https://app.jan.ai/download/latest/linux-amd64-appimage'>jan.AppImage</a></td>\n  </tr>\n  <tr>\n    <td><b>Linux (Arm64)</b></td>\n    <td><a href='https://github.com/janhq/jan/issues/4543#issuecomment-4142429792'>How-to</a></td>\n  </tr>\n</table>\n\n\nDownload from [jan.ai](https://jan.ai/) or [GitHub Releases](https://github.com/janhq/jan/releases).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T08:36:23Z",
+    "homepage": "https://jan.ai/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/f3f87889-c133-433b-b250-236218150d3f",
+      "creditUrl": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md",
+      "creditLabel": "Project header · janhq/jan",
+      "kind": "header"
+    }
+  },
+  {
+    "id": "github:nomic-ai/gpt4all",
+    "name": "gpt4all",
+    "title": "A downloadable desktop app for chatting with local LLMs on everyday machines,",
+    "description": "A downloadable desktop app for chatting with local LLMs on everyday machines, including CPU-only laptops, with no API key required.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "nomic-ai/gpt4all",
+    "source": "https://github.com/nomic-ai/gpt4all",
+    "origin": "github",
+    "keywords": [
+      "ai-chat",
+      "llm-inference"
+    ],
+    "possibilities": [
+      "A downloadable desktop app for chatting with local LLMs on everyday machines, including CPU-only laptops, with no API key required."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "b666d16db5aeab8b91aaf7963adcee9c643734d7",
+      "checkedAt": "2026-12-30T22:40:57.924Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2023 Nomic, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublic",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install GPT4All Python\n\n`gpt4all` gives you access to LLMs with our Python client around [`llama.cpp`](https://github.com/ggerganov/llama.cpp) implementations. \n\nNomic contributes to open source software like [`llama.cpp`](https://github.com/ggerganov/llama.cpp) to make LLMs accessible and efficient **for all**.\n\n```bash\npip install gpt4all\n```\n\n```python\nfrom gpt4all import GPT4All\nmodel = GPT4All(\"Meta-Llama-3-8B-Instruct.Q4_0.gguf\") # downloads / loads a 4.66GB LLM\nwith model.chat_session():\n    print(model.generate(\"How can I run LLMs efficiently on my laptop?\", max_tokens=1024))\n```\n\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2025-05-27T20:05:19Z",
+    "homepage": "https://nomic.ai/gpt4all",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/gpt4all-bindings/python/docs/assets/windows.png",
+      "creditUrl": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/README.md",
+      "creditLabel": "Project media · nomic-ai/gpt4all",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:pinokiocomputer/pinokio",
+    "name": "pinokio",
+    "title": "A local launcher that one-click installs and runs open image, voice, video, and LLM",
+    "description": "A local launcher that one-click installs and runs open image, voice, video, and LLM apps in a browser-like shell without hand-rolled Python setups.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "pinokiocomputer/pinokio",
+    "source": "https://github.com/pinokiocomputer/pinokio",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A local launcher that one-click installs and runs open image, voice, video, and LLM apps in a browser-like shell without hand-rolled Python setups."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8a8c4f2b0d96f8e6236d9dc7f6a4afc395386009",
+      "checkedAt": "2026-12-30T22:40:58.816Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright 2023 Pinokio\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, an",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Pinokio\n\nLaunch Anything.\n\n# Script Policy\n\nPinokio is a 1-click launcher for any open-source project. Think of it as a terminal application with a user-friendly interface that can programmatically interact with scripts.\n\nThis means:\n\n1. **Scripts can run anything:** Just like terminal apps can run shell scripts, Pinokio scripts can run any command, download files, and execute them. Essentially, Pinokio is a user-friendly terminal with a UI.\n2. **How scripts can be run:** There are two ways to run scripts on Pinokio:\n    1. **Write your own:** Just like writing and executing shell scripts in the terminal, you can create your own scripts and run them locally.\n    2. **Install from the \"Discover\" page:** Vetted scripts are manually listed in the directory, tracked via Git, and frozen under the official GitHub organization. These are guaranteed to be secure and safe to install.\n3. **Verified Scripts:** To be featured on the \"Discover\" page, scripts must go through the following strict process:\n    1. **Publisher Verification:** You must be personally verified to submit scripts for consideration. Contact the Pinokio admin (https://x.com/cocktailpeanut) to request verification.\n    2. **Github Organization Invitation:** Once verified, you'll be invited to the official Pinokio Factory GitHub organization as a contributor. Only members of this organization can publish scripts eligible for the \"Discover\" page. Abusing publishing privileges may result in removal from the organization.\n    3. **Repository Transfer and Freeze** To apply for a feature, you must transfer your script repository to the Pinokio Factory GitHub organization. Follow this guide: https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository\n    4. **Feature Applicati",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-25T20:43:46Z",
+    "homepage": "https://pinokio.co",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:mudler/localai",
+    "name": "LocalAI",
+    "title": "A self-hosted OpenAI-compatible engine to run language, vision, voice, image, and",
+    "description": "A self-hosted OpenAI-compatible engine to run language, vision, voice, image, and video models on your own hardware, including without a GPU.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "mudler/LocalAI",
+    "source": "https://github.com/mudler/LocalAI",
+    "origin": "github",
+    "keywords": [
+      "agents",
+      "ai",
+      "api",
+      "audio-generation",
+      "decentralized",
+      "distributed",
+      "image-generation",
+      "libp2p",
+      "llama",
+      "llm",
+      "mcp",
+      "musicgen",
+      "object-detection",
+      "rerank",
+      "stable-diffusion",
+      "text-generation",
+      "tts"
+    ],
+    "possibilities": [
+      "A self-hosted OpenAI-compatible engine to run language, vision, voice, image, and video models on your own hardware, including without a GPU."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "67201da0295ea2b141ba27f64750e2cc33a84f78",
+      "checkedAt": "2026-12-30T22:40:59.684Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2023-2025 Ettore Di Giacinto (mudler@localai.io)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, cop",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\n\n<p align=\"center\">\n<a href=\"https://github.com/mudler/LocalAI/releases/latest/download/LocalAI.dmg\"><img src=\"https://img.shields.io/badge/Download%20for%20macOS-DMG%2C%20Apple%20silicon-111111?style=flat-square&logo=apple\" alt=\"Download for macOS (DMG, Apple silicon)\"></a>\n<a href=\"https://github.com/mudler/LocalAI/releases/latest/download/LocalAI-Launcher-x86_64.AppImage\"><img src=\"https://img.shields.io/badge/Download%20for%20Linux-AppImage%2C%20x86--64-1f6feb?style=flat-square&logo=linux&logoColor=white\" alt=\"Download for Linux (AppImage, x86-64)\"></a>\n<a href=\"https://github.com/mudler/LocalAI/releases/latest/download/LocalAI-Launcher-arm64.AppImage\"><img src=\"https://img.shields.io/badge/Download%20for%20Linux-AppImage%2C%20ARM64-1f6feb?style=flat-square&logo=linux&logoColor=white\" alt=\"Download for Linux (AppImage, ARM64)\"></a>\n<a href=\"https://github.com/mudler/LocalAI/releases/latest/download/LocalAI-Launcher-Setup-x64.exe\"><img src=\"https://img.shields.io/badge/Download%20for%20Windows-installer%2C%20x64%20(experimental)-0078d4?style=flat-square\" alt=\"Download for Windows (installer, x64, experimental)\"></a>\n</p>\n\nThe buttons download the desktop app from the latest release. For other ways to install, see [Install LocalAI](https://localai.io/docs/start/install/).\n\n**Script** (Linux, and macOS on Apple Silicon): it downloads the release binary for your machine and checks it against the release checksums.\n\n```bash\ncurl -sSL https://localai.io/install.sh | sh\nlocal-ai\n# open http://localhost:8080 and install a model from there\n```\n\nThe script installs the program and does not start it; `local-ai` starts the server. To run a model directly, name it, for example `local-ai run gemma-4-e2b-it-qat-q4_0`, a small Google Gemma 4 model for CPUs (4.3 GB to",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:39:00Z",
+    "homepage": "https://localai.io",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/72eab1dd-8b93-4fc0-9ade-84db49f24962",
+      "creditUrl": "https://github.com/mudler/LocalAI/blob/67201da0295ea2b141ba27f64750e2cc33a84f78/README.md",
+      "creditLabel": "Project media · mudler/LocalAI",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:pintaproject/pinta",
+    "name": "Pinta",
+    "title": "A simple cross-platform paint and photo editor (Paint.NET-style) for drawing,",
+    "description": "A simple cross-platform paint and photo editor (Paint.NET-style) for drawing, cropping, and everyday image edits on Linux, Windows, and macOS.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "PintaProject/Pinta",
+    "source": "https://github.com/PintaProject/Pinta",
+    "origin": "github",
+    "keywords": [
+      "csharp",
+      "dotnet",
+      "drawing",
+      "gtk",
+      "gtk4",
+      "image-editor",
+      "painting",
+      "pinta"
+    ],
+    "possibilities": [
+      "A simple cross-platform paint and photo editor (Paint.NET-style) for drawing, cropping, and everyday image edits on Linux, Windows, and macOS."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9fedfda29ef9847fa08177ff48e3630bf37f514f",
+      "checkedAt": "2026-12-30T22:41:00.488Z",
+      "license": null,
+      "licensePath": "license-mit.txt",
+      "additionalLicensePaths": [
+        "license-pdn.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "The MIT License\n\nCopyright (c) 2010 Jonathan Pobst <monkey@jpobst.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mo",
+      "readmePath": "readme.md",
+      "readmeExcerpt": "\n# Pinta - [Simple Gtk# Paint Program](http://pinta-project.com/)\n\n<a href='https://flathub.org/apps/com.github.PintaProject.Pinta'><img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/></a>\n[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/pinta)\n\n[![Translation status](https://hosted.weblate.org/widget/pinta/pinta/287x66-grey.png)](https://hosted.weblate.org/engage/pinta/)\n[![Build Status](https://github.com/PintaProject/Pinta/workflows/Build/badge.svg)](https://github.com/PintaProject/Pinta/actions)\n\nCopyright (C) 2010 Jonathan Pobst <monkey AT jpobst DOT com>\n\nPinta is a GTK clone of [Paint.Net 3.0](http://www.getpaint.net/), with support for Linux, Windows, and macOS.\n\nOriginal Pinta code is licensed under the MIT License:\nSee `license-mit.txt` for the MIT License\n\nCode from Paint.Net 3.36 is used under the MIT License and retains the\noriginal headers on source files.\n\nSee `license-pdn.txt` for Paint.Net's original license.\n\n\n## Icons are from:\n\n- [Paint.Net 3.0](http://www.getpaint.net/)\nUsed under [MIT License](http://www.opensource.org/licenses/mit-license.php)\n\n- [Silk icon set](https://github.com/markjames/famfamfam-silk-icons)\nUsed under [Creative Commons Attribution 3.0 License](http://creativecommons.org/licenses/by/3.0/)\n\n- [Fugue icon set](https://p.yusukekamiyamane.com)\nUsed under [Creative Commons Attribution 3.0 License](http://creativecommons.org/licenses/by/3.0/)\n\n- Pinta contributors, under the same license as the project itself\n(see `Pinta.Resources/icons/pinta-icons.md` for the list of such icons)\n\n## Building on Windows\n\nFirst, install the required GTK-related dependencies:\n- Install [MSYS2](https://www.msys2.org)\n- From the CLANG64 terminal, r",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-26T18:30:19Z",
+    "homepage": "http://www.pinta-project.com/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:chainner-org/chainner",
+    "name": "chaiNNer",
+    "title": "A node-based image-processing app for chaining upscaling, restoration, and batch",
+    "description": "A node-based image-processing app for chaining upscaling, restoration, and batch photo/art pipelines without writing scripts.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "chaiNNer-org/chaiNNer",
+    "source": "https://github.com/chaiNNer-org/chaiNNer",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A node-based image-processing app for chaining upscaling, restoration, and batch photo/art pipelines without writing scripts."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f223edb6abaef9ba0343e025270c92bca7a5ffdf",
+      "checkedAt": "2026-12-30T22:41:01.443Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nDownload the latest release from the [Github releases page](https://github.com/chaiNNer-org/chaiNNer/releases) and run the installer best suited for your system. Simple as that.\n\nYou don't even need to have Python installed, as chaiNNer will download an isolated integrated Python build on startup. From there, you can install all the other dependencies via the Dependency Manager.\n\nIf you do wish to use your system Python installation still, you can turn the system Python setting on. However, it is much more recommended to use integrated Python. If you do wish to use your system Python, Python 3.10 or later is required (3.11+ recommended).\n\nIf you'd like to test the latest changes and tweaks, try out our [nightly builds](https://github.com/chaiNNer-org/chaiNNer-nightly)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-13T00:06:22Z",
+    "homepage": "https://chaiNNer.app",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/chaiNNer-org/chaiNNer/f223edb6abaef9ba0343e025270c92bca7a5ffdf/docs/assets/screenshot.png",
+      "creditUrl": "https://github.com/chaiNNer-org/chaiNNer/blob/f223edb6abaef9ba0343e025270c92bca7a5ffdf/README.md",
+      "creditLabel": "Screenshot · chaiNNer-org/chaiNNer",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:rawtherapee/rawtherapee",
+    "name": "RawTherapee",
+    "title": "Develop camera RAW files on the desktop with local color and tone tools, then export",
+    "description": "Develop camera RAW files on the desktop with local color and tone tools, then export JPEG, TIFF, or PNG.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "RawTherapee/RawTherapee",
+    "source": "https://github.com/RawTherapee/RawTherapee",
+    "origin": "github",
+    "keywords": [
+      "photography",
+      "raw",
+      "rawtherapee"
+    ],
+    "possibilities": [
+      "Develop camera RAW files on the desktop with local color and tone tools, then export JPEG, TIFF, or PNG."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ed85e6628fdc7a7ef305cb8c32c7075f70111abf",
+      "checkedAt": "2026-12-30T22:41:02.449Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/RawTherapee/RawTherapee/dev/rtdata/images/rt-logo-text-white.svg\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/RawTherapee/RawTherapee/dev/rtdata/images/rt-logo-text-black.svg\">\n  <img alt=\"RawTherapee logo\" src=\"[https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png](https://raw.githubusercontent.com/RawTherapee/RawTherapee/dev/rtdata/images/rt-logo-text-black.svg)\">\n</picture>\n\n![RawTherapee screenshot](http://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg)\n\nRawTherapee is a powerful, cross-platform raw photo processing program, released as [libre software](https://en.wikipedia.org/wiki/Free_software) under the [GNU General Public License Version 3](https://opensource.org/licenses/gpl-3.0.html). It is written mostly in C++ using a [GTK+](https://www.gtk.org) front-end. It uses a patched version of [dcraw](https://www.dechifro.org/dcraw/) for reading raw files, with an in-house solution which adds the highest quality support for certain camera models unsupported by dcraw and enhances the accuracy of certain raw files already supported by dcraw. It is notable for the advanced control it gives the user over the demosaicing and development process.\n\n## Target Audience\n\nRawTherapee is designed for developing raw files from a broad range of digital cameras, as well as [HDR DNG](https://helpx.adobe.com/photoshop/digital-negative.html) files and non-raw image formats ([JPEG](https://en.wikipedia.org/wiki/JPEG), [TIFF](https://en.wikipedia.org/wiki/Tagged_Image_File_Format) and [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics)). The target audience range",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-29T19:36:59Z",
+    "homepage": "https://rawtherapee.com",
+    "defaultBranch": "dev"
+  },
+  {
+    "id": "github:mypaint/mypaint",
+    "name": "mypaint",
+    "title": "A tablet-first digital painting app with an infinite canvas, highly configurable",
+    "description": "A tablet-first digital painting app with an infinite canvas, highly configurable brushes, and a realistic pigment model for sketching and painting.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "mypaint/mypaint",
+    "source": "https://github.com/mypaint/mypaint",
+    "origin": "github",
+    "keywords": [
+      "art",
+      "brushes",
+      "creative",
+      "distraction-free",
+      "drawing",
+      "graphics-tablet",
+      "infinite-scroll",
+      "libmypaint",
+      "mypaint",
+      "painting",
+      "python"
+    ],
+    "possibilities": [
+      "A tablet-first digital painting app with an infinite canvas, highly configurable brushes, and a realistic pigment model for sketching and painting."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "95deec31a4e17a77a16dc6878ed3d9172c6eed2c",
+      "checkedAt": "2026-12-30T22:41:03.436Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "additionalLicensePaths": [
+        "Licenses.dep5",
+        "Licenses.md"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n    <img src=\"data/pixmaps/mypaint_logo.png?raw=true\" height=\"100px\"/>\n    <h1 align=\"center\">MyPaint</h1>\n    <h4 align=\"center\">\n      A fast and dead-simple painting app for artists\n    </h4>\n  <br>\n</p>\n\n[![Join us on Discord](https://discordapp.com/api/guilds/653178333558996992/widget.png)](https://discord.com/invite/vbB434p)  [![Financial Contributors on Open Collective](https://opencollective.com/mypaint/all/badge.svg?label=financial+contributors)](https://opencollective.com/mypaint) [![Translation status](https://hosted.weblate.org/widgets/mypaint/-/mypaint/svg-badge.svg)](https://hosted.weblate.org/engage/mypaint/?utm_source=widget) [![Build status on Travis](https://travis-ci.org/mypaint/mypaint.svg?branch=master)](https://travis-ci.org/mypaint/mypaint) [![AppVeyor](https://ci.appveyor.com/api/projects/status/3s54192cipo2d4js/branch/master?svg=true)](https://ci.appveyor.com/project/achadwick/mypaint/branch/master) [![Packaging status](https://repology.org/badge/tiny-repos/mypaint.svg)](https://repology.org/project/mypaint/versions)\n\n\n## Features\n* Infinite canvas\n* Extremely configurable brushes\n* Distraction-free fullscreen mode\n* Extensive graphic tablet support\n* Speed, simplicity, and expressiveness\n* Realistic paint-like pigment model\n* 15 bit Rec 709 linear RGB colorspace\n* Brush settings stored with each stroke on the canvas\n* Layers, various modes, and layer groups\n\n## Download\n[Latest stable release.](https://github.com/mypaint/mypaint/releases/latest)\n\nReleases and prereleases contain links to standalone packages\n(and installers for full releases) for Windows, and AppImage files for Linux.\n\n### Nightly releases\n_Using alpha releases comes with its own risks.\nSometimes bugs can sneak in that causes crashes, so don't be too surprised",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-20T22:17:33Z",
+    "homepage": "https://mypaint.app",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:opencsgs/csghub",
+    "name": "csghub",
+    "title": "A self-hosted Hugging Face-style hub for models, datasets, code, and Gradio/Streamlit",
+    "description": "A self-hosted Hugging Face-style hub for models, datasets, code, and Gradio/Streamlit Spaces you can run on-prem or offline.",
+    "category": "AI Tools for Creatives",
+    "categoryIds": [
+      "ai"
+    ],
+    "art": "design",
+    "repo": "OpenCSGs/csghub",
+    "source": "https://github.com/OpenCSGs/csghub",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "asset-management",
+      "dataset",
+      "deepseek",
+      "deploy",
+      "finetune",
+      "git",
+      "huggingface",
+      "inference",
+      "llm",
+      "management-system",
+      "model",
+      "platform",
+      "prompt",
+      "ray",
+      "space"
+    ],
+    "possibilities": [
+      "A self-hosted Hugging Face-style hub for models, datasets, code, and Gradio/Streamlit Spaces you can run on-prem or offline."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "server",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "f73e0734f8f4e4c65b4b2a69b3faabf56fa468ff",
+      "checkedAt": "2026-12-30T22:41:04.498Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Quick Start\n\n- For those looking to quickly explore, experiment with CSGHub's free SaaS version on the [OpenCSG website](https://opencsg.com). Refer to this [brief quick start guide](./docs/csghub_saas_en.md) to handle LLMs/datasets and deploy LLM applications with CSGHub SaaS interface.\n\n- **For users seeking further practice:** Please refer to the [CSGHub official documentation](https://opencsg.com/docs/csghub/101/introduction). The documentation currently provides installation methods using [Docker Compose](https://opencsg.com/docs/en/csghub/101/install/docker/overview) and [Helm Chart](https://opencsg.com/docs/en/csghub/101/install/kubernetes/overview).\n\n    _For more information and advanced tutorials, please refer to the [OpenCSG Documentation Center](https://opencsg.com/docs/intro)._\n\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-10T07:39:49Z",
+    "homepage": "https://opencsg.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/OpenCSGs/csghub/f73e0734f8f4e4c65b4b2a69b3faabf56fa468ff/docs/images/csghub_framework.png",
+      "creditUrl": "https://github.com/OpenCSGs/csghub/blob/f73e0734f8f4e4c65b4b2a69b3faabf56fa468ff/README.md",
+      "creditLabel": "Project media · OpenCSGs/csghub",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:guillaumechereau/goxel",
+    "name": "goxel",
+    "title": "A free voxel/block 3D editor for sculpting MagicaVoxel-style models, exporting meshes,",
+    "description": "A free voxel/block 3D editor for sculpting MagicaVoxel-style models, exporting meshes, and painting voxels.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "guillaumechereau/goxel",
+    "source": "https://github.com/guillaumechereau/goxel",
+    "origin": "github",
+    "keywords": [
+      "voxel-editors",
+      "voxels"
+    ],
+    "possibilities": [
+      "A free voxel/block 3D editor for sculpting MagicaVoxel-style models, exporting meshes, and painting voxels."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "33be5c8ed826105ab35746f893065e9ef00d3134",
+      "checkedAt": "2026-12-30T22:41:05.276Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "\nGoxel\n=====\n\nVersion 0.15.1\n\nBy Guillaume Chereau <guillaume@noctua-software.com>\n\n[![Build Status](https://github.com/guillaumechereau/goxel/actions/workflows/ci.yml/badge.svg)](https://github.com/guillaumechereau/goxel/actions/workflows/ci.yml)\n[![DebianBadge](https://badges.debian.net/badges/debian/unstable/goxel/version.svg)](https://packages.debian.org/unstable/goxel)\n\nOfficial webpage: https://goxel.xyz\n\nAbout\n-----\n\nYou can use goxel to create voxel graphics (3D images formed of cubes).  It\nworks on Linux, BSD, Windows and macOS.\n\n\nDownload\n--------\n\nThe last release files can be downloaded from [there](\nhttps://github.com/guillaumechereau/goxel/releases/latest).\n\nGoxel is also available for [iOS](\nhttps://itunes.apple.com/us/app/goxel-3d-voxel-editor/id1259097826) and\n[Android](\nhttps://play.google.com/store/apps/details?id=com.noctuasoftware.goxel).\n\n\n![goxel screenshot 0](https://goxel.xyz/gallery/thibault-fisherman-house.jpg)\nFisherman house, made with Goxel by\n[Thibault Simar](https://www.artstation.com/exm)\n\n\nLicence\n-------\n\nGoxel is released under the GNU GPL3 licence.  If you want to use the code\nwith a commercial project please contact me: I am willing to provide a\nversion of the code under a commercial license.\n\n\nFeatures\n--------\n\n- 24 bits RGB colors.\n- Unlimited scene size.\n- Unlimited undo buffer.\n- Layers.\n- Marching Cube rendering.\n- Procedural rendering.\n- Export to obj, pyl, png, magica voxel, qubicle.\n- Ray tracing.\n\n\nUsage\n-----\n\n- Left click: apply selected tool operation.\n- Middle click: rotate the view.\n- right click: pan the view.\n- Left/Right arrow: rotate the view.\n- Mouse wheel: zoom in and out.\n\n\nBuilding\n--------\n\nThe building system uses scons.  You can compile in debug with 'scons', and in\nrelease with 'scons mode=release'.  On Wi",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-07-26T03:18:33Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:huxingyi/dust3d",
+    "name": "dust3d",
+    "title": "A cross-platform low-poly 3D modeler for game assets and 3D printing, with auto UV,",
+    "description": "A cross-platform low-poly 3D modeler for game assets and 3D printing, with auto UV, rigging, and GLB/FBX export.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "huxingyi/dust3d",
+    "source": "https://github.com/huxingyi/dust3d",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "3d-modelling",
+      "3d-printing",
+      "dust3d",
+      "game-development",
+      "low-poly"
+    ],
+    "possibilities": [
+      "A cross-platform low-poly 3D modeler for game assets and 3D printing, with auto UV, rigging, and GLB/FBX export."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "12d5e9b7ff9d0f8544da9ac460483b4e27a00d37",
+      "checkedAt": "2026-12-30T22:41:06.177Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2018 Dust3D Project\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nThese instructions will get you a copy of Dust3D up and running on your local machine for development and testing purposes.\n\n### Prerequisites\n\n- Qt 6 (recommended) or Qt 5, with the following modules: qtbase, qtsvg, qtmultimedia\n- C++ compiler with C++17 support\n\n#### Windows\n\n1. Download and install the `Qt Online Installer`\n2. Run the installer and choose the Qt 6 archives you want to install (required: qtbase, qtsvg, qtmultimedia)\n3. Install Visual Studio 2022\n\n#### macOS\n\n1. Install Qt via Homebrew: `brew install qt`\n2. Install Xcode Command Line Tools: `xcode-select --install`\n\n#### Linux\n\n1. Install Qt 6 using your distribution's package manager:\n   - Ubuntu/Debian: `sudo apt install qt6-base-dev qt6-svg-dev qt6-multimedia-dev libgl-dev`\n   - Fedora: `sudo dnf install qt6-qtbase-devel qt6-qtsvg-devel qt6-qtmultimedia-devel`\n\n### Building\n\n1. Clone the repository\n```\ngit clone https://github.com/huxingyi/dust3d.git\n```\n\n2. Build using qmake\n\n#### Windows\n\n1. Open the Qt Creator IDE\n2. Select \"Open Project\" from the File menu\n3. Navigate to the project directory `dust3d/application` and open the `.pro` file\n4. Select the desired build configuration (e.g. Debug or Release) from the dropdown menu at the bottom left of the window\n5. Click the \"Run\" button to build and run the project\n\n#### macOS / Linux\n\n1. Change to the project directory `dust3d/application`\n2. Run `qmake` to generate a Makefile\n3. Build the project using `make`\n\n### Releasing\n\n1. Make sure all changes are merged to master branch including CHANGELOGS update\n2. Run `git tag <version>` (e.g. `git tag 1.1.0`)\n3. Run `git push origin <version>`\n4. Wait for Actions/release to finish and download all the Artifacts\n5. Go to `Tags/<version>` and create release from tag\n6. Title the releas",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T12:01:16Z",
+    "homepage": "https://dust3d.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:jannisx11/blockbench",
+    "name": "blockbench",
+    "title": "Low-poly 3D modeler with UV painting and a keyframe animator",
+    "description": "Low-poly 3D modeler with UV painting and a keyframe animator. Runs in the browser or as a desktop app; common for game characters, Minecraft-style models, and simple 3D shorts.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "JannisX11/blockbench",
+    "source": "https://github.com/JannisX11/blockbench",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "blockbench",
+      "electron",
+      "hytale",
+      "low-poly",
+      "minecraft",
+      "pixel-art"
+    ],
+    "possibilities": [
+      "Low-poly 3D modeler with UV painting and a keyframe animator. Runs in the browser or as a desktop app; common for game characters, Minecraft-style models, and simple 3D shorts."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+      "checkedAt": "2026-12-30T22:41:06.890Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.MD",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Setup Repository\n* Install [NodeJS](https://nodejs.org/en/).\n* Then install all dependencies via\n`npm install`\n\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T22:44:22Z",
+    "homepage": "https://www.blockbench.net",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:rodzill4/material-maker",
+    "name": "material-maker",
+    "title": "A Godot-based node editor for creating procedural PBR materials and painting them onto",
+    "description": "A Godot-based node editor for creating procedural PBR materials and painting them onto 3D models (stone, rust, metal, and similar surfaces).",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "RodZill4/material-maker",
+    "source": "https://github.com/RodZill4/material-maker",
+    "origin": "github",
+    "keywords": [
+      "glsl",
+      "godot-engine",
+      "godotengine",
+      "material-maker",
+      "painting",
+      "procedural-generation",
+      "texture-synthesis",
+      "textures"
+    ],
+    "possibilities": [
+      "A Godot-based node editor for creating procedural PBR materials and painting them onto 3D models (stone, rust, metal, and similar surfaces)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bc8ed144edba4229d50913ad485664b7bc40b6af",
+      "checkedAt": "2026-12-30T22:41:07.621Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# MIT License\n\nCopyright (c) 2018-present Rodolphe Suescun and contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, cop",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Material Maker\n\nThis is a tool based on [Godot Engine](https://godotengine.org/) that can\nbe used to create textures procedurally and paint 3D models.\n\nIts user interface is based on Godot's GraphEdit node: textures and brushes are\ndescribed as interconnected nodes.\n\n![Screenshot](material_maker/doc/images/screenshot.png)\n\n## Download\n\n- **[itch.io](https://rodzilla.itch.io/material-maker)**\n- **[Steam](https://store.steampowered.com/app/4110830/Material_Maker/)**\n\nOn Windows, you can also install Material Maker using [Scoop](https://scoop.sh):\n\n```text\nscoop bucket add extras\nscoop install material-maker\n```\n... or [Chocolatey](https://chocolatey.org/) (default or portable install):\n```text\nchoco install material-maker\n```\n```text\nchoco install material-maker.portable\n```\n\non macOS, you can also install Material Maker using [Homebrew](https://brew.sh/):\n\n```text\nbrew install material-maker\n```\n\nCan't wait for next release? Automated builds from master branch are available (use at your own risk):\n\n[![Build Material Maker](https://github.com/RodZill4/material-maker/actions/workflows/dev-desktop-builds.yml/badge.svg?branch=master)](https://github.com/RodZill4/material-maker/actions/workflows/dev-desktop-builds.yml?query=branch%3Amaster)\n\n## Documentation\n\n- **[User manual](https://rodzill4.github.io/material-maker/doc/)**\n\n## Translations\n\nTranslation files can be installed using the **Install** button in the **Preferences** dialog.\n\n- [Chinese translation](https://raw.githubusercontent.com/RodZill4/material-maker/f1be50b21a0f4991ac39e12a5362f5c5eb4c83a0/material_maker/locale/translations/zh.csv) (Created by **free_king**)\n\n## Community\n\n- **[Discord server](https://discord.gg/PF5V3mFwFM)**\n- **[Material Maker subreddit](https://www.reddit.com/r/MaterialMaker/)**\n\n## Li",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-24T11:38:51Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/RodZill4/material-maker/bc8ed144edba4229d50913ad485664b7bc40b6af/material_maker/doc/images/screenshot.png",
+      "creditUrl": "https://github.com/RodZill4/material-maker/blob/bc8ed144edba4229d50913ad485664b7bc40b6af/README.md",
+      "creditLabel": "Screenshot · RodZill4/material-maker",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:cnr-isti-vclab/meshlab",
+    "name": "meshlab",
+    "title": "An open mesh-processing studio for cleaning, repairing, inspecting, and preparing 3D",
+    "description": "An open mesh-processing studio for cleaning, repairing, inspecting, and preparing 3D scans and models (holes, noise, decimation).",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "cnr-isti-vclab/meshlab",
+    "source": "https://github.com/cnr-isti-vclab/meshlab",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "3d-models",
+      "3d-printing",
+      "3d-reconstruction",
+      "3d-scanning",
+      "mesh",
+      "mesh-editing",
+      "mesh-generation",
+      "mesh-processing",
+      "mesh-simplification",
+      "point-cloud",
+      "triangle-mesh"
+    ],
+    "possibilities": [
+      "An open mesh-processing studio for cleaning, repairing, inspecting, and preparing 3D scans and models (holes, noise, decimation)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "71e7b0b53cd98f520f84cb17b31bac6f1ef947cc",
+      "checkedAt": "2026-12-30T22:41:08.525Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# ![MeshLab Logo](src/meshlab/images/eye64.png) MeshLab\n\n\n[![BuildMeshLab](https://github.com/cnr-isti-vclab/meshlab/actions/workflows/BuildMeshLab.yml/badge.svg)](https://github.com/cnr-isti-vclab/meshlab/actions/workflows/BuildMeshLab.yml)\n\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5114037.svg)](https://doi.org/10.5281/zenodo.5114037)\n\nThis is the official repository for the source and the binaries of [MeshLab](https://www.MeshLab.net).\n\nMeshLab is an open source, portable, and extensible system for the processing and editing of unstructured large 3D triangular meshes. It is aimed to help the processing of the typical not-so-small unstructured models arising in 3D scanning, providing a set of tools for editing, cleaning, healing, inspecting, rendering and converting this kind of meshes.\n\nMeshLab is mostly based on the open source C++ mesh processing library [VCGlib](http://www.vcglib.net) developed at the [Visual Computing Lab](http://vcg.isti.cnr.it) of [ISTI - CNR](http://www.isti.cnr.it). VCG can be used as a stand-alone large-scale automated mesh processing pipeline, while MeshLab makes it easy to experiment with its algorithms interactively.\n\nMeshLab is available for Windows, macOS, and Linux.\n\n# Releases\n\nYou can find the last MeshLab release in the [Releases Tab](https://github.com/cnr-isti-vclab/meshlab/releases) for your favourite platform.\nYou can also test the last nightly version of MeshLab, by downloading the artifacts of the last [Github Actions](https://github.com/cnr-isti-vclab/meshlab/actions) workflow. You can find a guide on how to download it [here](https://github.com/cnr-isti-vclab/meshlab/wiki/How-to-install-the-last-nightly-version).\n\n# Build instructions\n\nWe provide a set of scripts that build and deploy MeshLab automatically. All the",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-02T18:56:42Z",
+    "homepage": "http://www.meshlab.net",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:graphiteeditor/graphite",
+    "name": "Graphite",
+    "title": "A browser-based vector (and planned raster) graphics editor with layers plus a",
+    "description": "A browser-based vector (and planned raster) graphics editor with layers plus a node-based procedural workflow for illustration, graphic design, and motion.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "GraphiteEditor/Graphite",
+    "source": "https://github.com/GraphiteEditor/Graphite",
+    "origin": "github",
+    "keywords": [
+      "2d-graphics",
+      "animation",
+      "art",
+      "creative-coding",
+      "design",
+      "graphic-design",
+      "graphics",
+      "graphics-editor",
+      "image-manipulation",
+      "image-processing",
+      "motion-design",
+      "motion-graphics",
+      "node-graph",
+      "photo-editor",
+      "procedural",
+      "procedural-drawing",
+      "procedural-generation",
+      "svg-editor",
+      "vector-graphics"
+    ],
+    "possibilities": [
+      "A browser-based vector (and planned raster) graphics editor with layers plus a node-based procedural workflow for illustration, graphic design, and motion."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "6b29847e90f78f8675b3142daf34cc1c9ef3c4ca",
+      "checkedAt": "2026-12-30T22:41:09.551Z",
+      "license": null,
+      "licensePath": "LICENSE-APACHE",
+      "additionalLicensePaths": [
+        "LICENSE-MIT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<a href=\"https://graphite.art/\">\n<picture>\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/9366c148-4405-484f-909a-9a3526eb9209\">\n<source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/791508ab-bcd5-4e31-a3b9-1187cfd7a2f6\">\n<img alt=\"Graphite logo\" src=\"https://github.com/user-attachments/assets/791508ab-bcd5-4e31-a3b9-1187cfd7a2f6\">\n</picture>\n</a>\n\n# An open foundation for a new generation of designers\n\n**Graphite is an open source vector graphics editor and procedural design engine. Draw with layers, explore with nodes, and revisit every creative decision.**\n\nHaving begun life as a vector editor, Graphite continues evolving into a generalized, all-in-one graphics toolbox that's built more like a game engine than a conventional creative app. The editor's tools wrap its node graph core, providing user-friendly workflows for vector, raster, and beyond. Photo editing, motion graphics, digital painting, desktop publishing, and VFX compositing are additional competencies on the planned [roadmap](https://graphite.art/features/#roadmap) making Graphite into a highly versatile content creation tool.\n\nLearn more from the [website](https://graphite.art/), subscribe to the [newsletter](https://graphite.art/#newsletter), consider [volunteering](https://graphite.art/volunteer/) or [donating](https://graphite.art/donate/), and remember to give this repository a ⭐!\n\n<br />\n<a href=\"https://discord.graphite.art/\">\n<picture>\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/ad185fac-3b48-446d-863c-2bcb0724abee\">\n<source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/aa23f503-f3bf-444a-9080-8eaa19fa2fa8\">\n<img ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T11:23:48Z",
+    "homepage": "https://graphite.art",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/90eca551-5868-4f8d-9016-33958bf96345",
+      "creditUrl": "https://github.com/GraphiteEditor/Graphite/blob/6b29847e90f78f8675b3142daf34cc1c9ef3c4ca/README.md",
+      "creditLabel": "Screenshot · GraphiteEditor/Graphite",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:mriale/pydpainter",
+    "name": "PyDPainter",
+    "title": "A Deluxe Paint–inspired pixel-art editor with classic Amiga tools, color cycling,",
+    "description": "A Deluxe Paint–inspired pixel-art editor with classic Amiga tools, color cycling, animation, layers (2.3.0), and IFF/GIF/PNG export.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "mriale/PyDPainter",
+    "source": "https://github.com/mriale/PyDPainter",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A Deluxe Paint–inspired pixel-art editor with classic Amiga tools, color cycling, animation, layers (2.3.0), and IFF/GIF/PNG export."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "7b2ed935ccea788a520cfb02aad6e5b34d3c671c",
+      "checkedAt": "2026-12-30T22:41:10.596Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# [PyDPainter](https://pydpainter.org/)\n\nA Deluxe Paint-inspired pixel art editor written in Python, now with layer support.\n\n![screenshot](pydpainter-screenshot.png)\n\n## About\n\nPyDPainter, pronounced \"Pied Painter\" (like Pied Piper), is a Deluxe Paint-inspired pixel art editor for modern computers written in Python using PyGame.\nThe original inspiration came from the [Commodore Amiga](https://en.wikipedia.org/wiki/Amiga)\nversion of [*Deluxe Paint*](https://en.wikipedia.org/wiki/Deluxe_Paint) released by Electronic Arts in 1985.\nBack then, *Deluxe Paint* helped define the user interface of a paint program with tool bars, menus, and the\nnovel use of left and right mouse buttons for painting and erasing. After pixel art gave way to photo-realism and\nhigh-resolution 24 bit color, *Deluxe Paint* was largely forgotten for artistic work -- left behind\nin the ever-progressing march of technology.\n\nRecently, with a resurgence of all things \"retro,\" low-resolution pixel art and limited color palettes\nhave become popular once again. Many tools to deal with this medium are either too complicated\nor too crude. This project is an attempt to bring back an old but reliable tool and\nenhance it with some features to help it better coexist in the modern world.\n\n### [Download Latest Release](https://pydpainter.org/download.php)\n\n## Top Features\n\n- Runs on Windows, Mac, and Linux\n- Open Source GPLv3\n- Easy-to-use user interface with tooltips\n- Deluxe Paint III compatible\n- File formats: IFF, ANIM, GIF, BMP, PNG, and more\n- Color Cycling\n- Animation\n- Color gradient fills\n- Complete set of paint tools\n- Painting modes: smear, blend, smooth, and more \n- Symmetry: mirror, tile, and cyclic\n- 256 levels of undo\n\n[Differences from Deluxe Paint](https://github.com/mriale/PyDPainter/wiki/DPaintDif",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T21:41:16Z",
+    "homepage": "https://pydpainter.org/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/mriale/PyDPainter/7b2ed935ccea788a520cfb02aad6e5b34d3c671c/pydpainter-screenshot.png",
+      "creditUrl": "https://github.com/mriale/PyDPainter/blob/7b2ed935ccea788a520cfb02aad6e5b34d3c671c/README.md",
+      "creditLabel": "Screenshot · mriale/PyDPainter",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:open-pencil/open-pencil",
+    "name": "open-pencil",
+    "title": "An MIT-licensed, AI-native Figma-style design editor that can open .fig files and",
+    "description": "An MIT-licensed, AI-native Figma-style design editor that can open .fig files and expose the canvas to agents via MCP for UI and graphic work.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "open-pencil/open-pencil",
+    "source": "https://github.com/open-pencil/open-pencil",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "collaboration",
+      "design-editor",
+      "figma-alternative",
+      "open-source",
+      "skia",
+      "tauri",
+      "vue",
+      "webgpu"
+    ],
+    "possibilities": [
+      "An MIT-licensed, AI-native Figma-style design editor that can open .fig files and expose the canvas to agents via MCP for UI and graphic work."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e509a051edc520e4f4fbe602993ccc694f45711c",
+      "checkedAt": "2026-12-30T22:41:11.517Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Danila Poyarkov and OpenPencil contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, cop",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n**macOS (Homebrew):**\n\n```sh\nbrew install --cask openpencil\n```\n\nOr download from the [releases page](https://github.com/open-pencil/open-pencil/releases/latest), or [use the web app](https://cloud.openpencil.dev) — no install needed.\n\nRequires macOS 13 or later with current Safari updates, Windows 10 or later, or Linux with WebKitGTK 2.40+; the web app needs Chrome 111, Edge 111, Firefox 128, or Safari 16.4 or later. See [system requirements](https://openpencil.dev/getting-started#system-requirements).\n\nOfficial builds send one anonymous ping a day and share usage stats only if you agree. The [privacy page](https://openpencil.dev/overview/privacy) lists every field, everything else the app sends, and how to turn it off.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:40:48Z",
+    "homepage": "https://openpencil.dev",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/open-pencil/open-pencil/e509a051edc520e4f4fbe602993ccc694f45711c/packages/docs/public/screenshot.png",
+      "creditUrl": "https://github.com/open-pencil/open-pencil/blob/e509a051edc520e4f4fbe602993ccc694f45711c/README.md",
+      "creditLabel": "Screenshot · open-pencil/open-pencil",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:fontra/fontra",
+    "name": "fontra",
+    "title": "A browser-based font editor (local or hosted) for drawing glyphs, interpolating",
+    "description": "A browser-based font editor (local or hosted) for drawing glyphs, interpolating variable fonts, and exporting TTF/OTF from UFO/designspace sources.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "fontra/fontra",
+    "source": "https://github.com/fontra/fontra",
+    "origin": "github",
+    "keywords": [
+      "browser",
+      "font-editing",
+      "font-editor",
+      "fonts"
+    ],
+    "possibilities": [
+      "A browser-based font editor (local or hosted) for drawing glyphs, interpolating variable fonts, and exporting TTF/OTF from UFO/designspace sources."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "53614b4cd8238f5ed82466daede09a5e2e21e09e",
+      "checkedAt": "2026-12-30T22:41:12.358Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installing Fontra\n\n### Download and install _Fontra Pak_\n\n[Fontra Pak](https://github.com/fontra/fontra-pak) is a Fontra distribution for macOS, Windows and Linux(x86_64). It is a self-contained Fontra server application, which allows you to view and edit fonts in the default browser. You can grab the latest release from [Release section](https://github.com/fontra/fontra-pak/releases) , or more conveniently, directly from [fontra.xyz](https://fontra.xyz).\n\nFontra Pak is also available as [Flatpak](https://github.com/fontra/fontra-flatpak) and other community-supported options like Snap package in amd64.\n\n### Install from the source code\n\n#### Requirements\n\n- Ensure you have **Python >= 3.11** installed, preferably from [python.org](https://www.python.org/downloads/)\n\n- Ensure you have **Node.js >= 24** installed, preferably from [nodejs.org](https://nodejs.org/en/download/)\n\n#### Setup\n\n- Check out the Fontra repository (the one you are reading this from), cd into the root of the repository\n\n- Create a Python venv in the root of the repo:\n\n  `python3.11 -m venv venv --prompt=fontra`\n\n  (Replace `python3.11` appropriately if you have a newer version installed.)\n\n- Activate venv:\n\n  `source venv/bin/activate`\n\n- Install general dependencies:\n\n  `pip install --upgrade pip`\n\n  `pip install -r requirements.txt`\n\n  `pip install -e .`\n\n#### Testing\n\nThe following steps are needed if you want to run the automated tests and if you want to contribute:\n\n- Install dependencies to run the automated tests:\n\n  `pip install -r requirements-dev.txt`\n\n- Install `pre-commit` to run formatters and linters:\n\n  `pre-commit install --install-hooks`\n\n- To verify if everything is working correctly, run both test suites:\n\n  `pytest`\n\n  `npm test`\n\n#### Running\n\n- Start the fontra server with ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T05:02:36Z",
+    "homepage": "https://fontra.xyz",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Web"
+    ]
+  },
+  {
+    "id": "github:phosphor-icons/homepage",
+    "name": "homepage",
+    "title": "A flexible open icon family (multiple weights such as thin, regular, bold, fill) for",
+    "description": "A flexible open icon family (multiple weights such as thin, regular, bold, fill) for UI and graphic design, with source and packages.",
+    "category": "Make Art & Design",
+    "categoryIds": [
+      "art"
+    ],
+    "art": "design",
+    "repo": "phosphor-icons/homepage",
+    "source": "https://github.com/phosphor-icons/homepage",
+    "origin": "github",
+    "keywords": [
+      "icon-font",
+      "icon-pack",
+      "icons",
+      "phosphor",
+      "svgs"
+    ],
+    "possibilities": [
+      "A flexible open icon family (multiple weights such as thin, regular, bold, fill) for UI and graphic design, with source and packages."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "7a57592e564f9ba7996ebac05be5b0546464fb9c",
+      "checkedAt": "2026-12-30T22:41:13.440Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 Phosphor Icons\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Phosphor Icons\n\n<!-- BEGIN_LOGO -->\n<img src=\"/.github/logo.png\" width=\"128\" align=\"right\" />\n<!-- END_LOGO -->\n\n<!-- BEGIN_OVERVIEW -->\nPhosphor is a flexible icon family for interfaces, diagrams, presentations — whatever, really.\n\n- 1,248 icons and counting\n- 6 weights: **Thin**, **Light**, **Regular**, **Bold**, **Fill**, and **Duotone**\n- Designed at 16 x 16px to read well small and scale up big\n- Raw stroke information retained to fine-tune the style\n\nMore ways to use at [phosphoricons.com](https://phosphoricons.com).\n<!-- END_OVERVIEW -->\n\n## For developers\n\nPhosphor is available for [web](https://github.com/phosphor-icons/web), [React](https://github.com/phosphor-icons/react), [Vue](https://github.com/phosphor-icons/vue), [Flutter](https://github.com/phosphor-icons/flutter), [Elm](https://github.com/phosphor-icons/phosphor-elm), and other frameworks and platforms.\n\n### Vanilla Web\n\n- **Simple to use** – We use a similar approach as many other icon sets out there, providing icons as a webfont that uses Unicode's Private Use Area character codes to map normally non-rendering characters to icons. But you don't need to know that. All you need to do is add the stylesheet for each weight you need to the document `<head>`, and drop in icons with an `<i/>` tag and the appropriate class:\n\n```html\n<!doctype html>\n<html>\n  <head>\n    <link\n      rel=\"stylesheet\"\n      type=\"text/css\"\n      href=\"https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css\"\n    />\n    <link\n      rel=\"stylesheet\"\n      type=\"text/css\"\n      href=\"https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css\"\n    />\n  </head>\n  <body>\n    <i class=\"ph ph-smiley\"></i>\n    <i class=\"ph-fill ph-heart\" style=\"color: hotpink\"></i>\n    <i class=\"ph ph-cube\"></i>\n  </bo",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-08-26T05:10:48Z",
+    "homepage": "https://phosphoricons.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:tonsky/firacode",
+    "name": "FiraCode",
+    "title": "A free monospaced typeface with programming ligatures (arrows, inequalities, and",
+    "description": "A free monospaced typeface with programming ligatures (arrows, inequalities, and similar code sequences) you can install in editors and terminals.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "tonsky/FiraCode",
+    "source": "https://github.com/tonsky/FiraCode",
+    "origin": "github",
+    "keywords": [
+      "font",
+      "ligatures",
+      "programming-ligatures"
+    ],
+    "possibilities": [
+      "A free monospaced typeface with programming ligatures (arrows, inequalities, and similar code sequences) you can install in editors and terminals."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "OFL-1.1",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "5374c782344b36eaf1dda39247f9140bc653aa98",
+      "checkedAt": "2026-12-30T22:41:15.086Z",
+      "license": "OFL-1.1",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2014, The Fira Code Project Authors (https://github.com/tonsky/FiraCode)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Fira Code: free monospaced font with programming ligatures\n\n![Fira Code](./extras/logo.svg)\n\nRead in [Español](./LEEME.md) | [简体中文](./README_CN.md) | [日本語](./README_JA.md) | [Português brasileiro](./LEIAME.md)\n\n### Problem\n\nProgrammers use a lot of symbols, often encoded with several characters. For the human brain, sequences like `->`, `<=`, or `:=` are single logical tokens, even if they take two or three characters on the screen. Your eye spends a non-zero amount of energy to scan, parse and join multiple characters into a single logical one. Ideally, all programming languages should be designed with full-fledged Unicode symbols for operators, but that’s not the case yet.\n\n### Solution\n\nFira Code is a free monospaced font containing ligatures for common programming multi-character combinations. This is just a font rendering feature: underlying code remains ASCII-compatible. This helps to read and understand code faster. For some frequent sequences like `..` or `//`, ligatures allow us to correct spacing.\n\n### Download & Install\n\n<a href=\"https://github.com/tonsky/FiraCode/releases/download/6.2/Fira_Code_v6.2.zip\"><img alt=\"Fira_Code_v6.2.zip - December 6, 2021 - 2.5 MB\" src=\"./extras/download.png\" width=\"520\"></a>\n\nThen:\n\n- [How to Install](https://github.com/tonsky/FiraCode/wiki)\n- [Troubleshooting](https://github.com/tonsky/FiraCode/wiki#troubleshooting)\n- [News & Updates](https://twitter.com/FiraCode)\n\n### What’s in the box?\n\nLeft: ligatures as rendered in Fira Code. Right: same character sequences without ligatures.\n\n<img src=\"./extras/ligatures.png\" width=\"754\">\n\nFira Code comes with a huge variety of arrows. Even better: you can make them as long as you like and combine start/middle/end fragments however you want!\n\n<img src=\"./extras/arrows.png\" width=\"754\">",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-30T21:03:00Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:tabler/tabler-icons",
+    "name": "tabler-icons",
+    "title": "More than 7,000 MIT-licensed SVG icons (outline and filled) for apps, dashboards, and",
+    "description": "More than 7,000 MIT-licensed SVG icons (outline and filled) for apps, dashboards, and web UI.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "tabler/tabler-icons",
+    "source": "https://github.com/tabler/tabler-icons",
+    "origin": "github",
+    "keywords": [
+      "bootstrap-icons",
+      "components",
+      "css",
+      "icon",
+      "icon-pack",
+      "icons",
+      "icons-pack",
+      "iconset",
+      "quality-svg-icons",
+      "react",
+      "svelte",
+      "svg",
+      "svg-icons",
+      "tabler-icons"
+    ],
+    "possibilities": [
+      "More than 7,000 MIT-licensed SVG icons (outline and filled) for apps, dashboards, and web UI."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "5e857c2525514e289636932beeb0efb4f3024259",
+      "checkedAt": "2026-12-30T22:41:15.902Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020-2026 Paweł Kuna\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, d",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nInstall the SVG package with your package manager of choice:\n\n```sh\nnpm install @tabler/icons\n```\n\n```sh\nyarn add @tabler/icons\n```\n\n```sh\npnpm add @tabler/icons\n```\n\nReplace `@tabler/icons` with any package from the table above to install a framework-specific version.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:28:48Z",
+    "homepage": "https://tabler.io/icons",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:tailwindlabs/heroicons",
+    "name": "heroicons",
+    "title": "The Tailwind team’s free MIT SVG icons in outline and solid styles for UI work",
+    "description": "The Tailwind team’s free MIT SVG icons in outline and solid styles for UI work.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "tailwindlabs/heroicons",
+    "source": "https://github.com/tailwindlabs/heroicons",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "The Tailwind team’s free MIT SVG icons in outline and solid styles for UI work."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
+      "checkedAt": "2026-12-30T22:41:16.698Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) Tailwind Labs, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://heroicons.com\" target=\"_blank\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/.github/logo-dark.svg\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/.github/logo-light.svg\">\n      <img alt=\"Heroicons\" width=\"315\" height=\"117\" style=\"max-width: 100%\" src=\"https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/.github/logo-light.svg\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS. <br>Available as basic SVG icons and via first-party <a href=\"#react\">React</a> and <a href=\"#vue\">Vue</a> libraries.\n<p>\n\n<p align=\"center\">\n  <a href=\"https://heroicons.com\"><strong>Browse at Heroicons.com &rarr;</strong></a>\n</p>\n\n<p align=\"center\">\n    <a href=\"https://github.com/tailwindlabs/heroicons/releases\"><img src=\"https://img.shields.io/npm/v/heroicons\" alt=\"Latest Release\"></a>\n    <a href=\"https://github.com/tailwindlabs/heroicons/blob/master/LICENSE\"><img src=\"https://img.shields.io/npm/l/heroicons.svg\" alt=\"License\"></a>\n</p>\n\n## Basic Usage\n\nThe quickest way to use these icons is to simply copy the source for the icon you need from [heroicons.com](https://heroicons.com) and inline it directly into your HTML:\n\n```html\n<svg\n  class=\"size-6 text-gray-500\"\n  fill=\"none\"\n  viewBox=\"0 0 24 24\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n>\n  <path\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n    d=\"M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z\"\n  />\n</svg>\n```\n\nBoth icon styles are preconfigured to be stylable by setting the `color` CSS property, either manually or using utility classes like `text-gray-500` ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-05-12T13:51:18Z",
+    "homepage": "https://heroicons.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:vercel/geist-font",
+    "name": "geist-font",
+    "title": "Vercel’s sans and mono UI typefaces for product interfaces and code, released as",
+    "description": "Vercel’s sans and mono UI typefaces for product interfaces and code, released as installable font files.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "vercel/geist-font",
+    "source": "https://github.com/vercel/geist-font",
+    "origin": "github",
+    "keywords": [
+      "font",
+      "variable-fonts"
+    ],
+    "possibilities": [
+      "Vercel’s sans and mono UI typefaces for product interfaces and code, released as installable font files."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "OFL-1.1",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d07fbc10040381664adb11ca590ba9402ee1914c",
+      "checkedAt": "2026-12-30T22:41:17.680Z",
+      "license": "OFL-1.1",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2023 Vercel, in collaboration with basement.studio\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE",
+      "readmePath": "readme.md",
+      "readmeExcerpt": "### Installation\n\nDownload the latest release from the [releases page](https://github.com/vercel/geist-font/releases/latest) and install the fonts on your system.\n\n**Via npm package:**\n\n```\nnpm i geist\n```\n\nGeist Pixel and Geist Serif have scoped entry points, so you only ship the font files you import. Import a single variant:\n\n```js\nimport { GeistPixelGrid } from \"geist/font/pixel/grid\";\nimport { GeistSerifSquare } from \"geist/font/serif/square\";\n```\n\nOr load one variable font and pick its shape through the `ELSH` axis:\n\n```js\nimport { GeistPixel } from \"geist/font/pixel/variable\";\nimport { GeistSerif } from \"geist/font/serif/variable\";\n```\n\n**Via Google Fonts:**\n\n[Geist](https://fonts.google.com/specimen/Geist), [Geist Mono](https://fonts.google.com/specimen/Geist+Mono), and [Geist Pixel](https://fonts.google.com/specimen/Geist+Pixel) are available on Google Fonts. On Google Fonts, Geist Pixel ships as one variable family that selects its shape through the `ELSH` axis. Geist Serif is not on Google Fonts yet; install it from the releases page or via npm.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-10T20:29:41Z",
+    "homepage": "https://vercel.com/font",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:microsoft/fluentui-system-icons",
+    "name": "fluentui-system-icons",
+    "title": "Microsoft’s familiar system-icon collection (regular and filled) for Android, iOS, and",
+    "description": "Microsoft’s familiar system-icon collection (regular and filled) for Android, iOS, and web, MIT-licensed.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "microsoft/fluentui-system-icons",
+    "source": "https://github.com/microsoft/fluentui-system-icons",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "design",
+      "fluent",
+      "flutter",
+      "icons",
+      "ios",
+      "react"
+    ],
+    "possibilities": [
+      "Microsoft’s familiar system-icon collection (regular and filled) for Android, iOS, and web, MIT-licensed."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "assets",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "acc9fdaa5aa29883ff9acf9b5c944c18d2eb7331",
+      "checkedAt": "2026-12-30T22:41:18.817Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 Microsoft Corporation\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publ",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n### Android\n\nThe library is published via Maven Central, please ensure that the `mavenCentral()` repository has been added to the root `build.gradle` file:\n\n```groovy\nrepositories {\n    ...\n    mavenCentral()\n}\n```\n\nInclude the following dependency in your project's `build.gradle`:\n\n```groovy\nimplementation 'com.microsoft.design:fluent-system-icons:1.1.348@aar'\n```\n\nFor library docs, see [android/README.md](android/README.md).\n\n### iOS and macOS\n\n#### CocoaPods\n\n```ruby\nuse_frameworks!\n\npod \"FluentIcons\", \"1.1.348\"\n```\n\n#### Carthage\n\n```bash\ngit \"git@github.com:microsoft/fluentui-system-icons.git\" \"1.1.348\"\n```\n\nFor library docs, see [ios/README.md](ios/README.md).\n\n### Flutter\n\nIn the `pubspec.yaml` of your flutter project, add the following dependency:\n\n```yaml\ndependencies:\n  ...\n  fluentui_system_icons: ^1.1.348\n```\n\nFor library docs, see [flutter/README.md](flutter/README.md).\n\n### SVG (Any Framework)\n\nUse the official `@fluentui/svg-icons` package for optimized SVG assets in HTML, non-React frameworks, or React applications that manage assets directly:\n\n```sh\nnpm install @fluentui/svg-icons\n```\n\nUse ordinary images, CSS masks, or inline SVG without a React wrapper. See [packages/svg-icons/README.md](packages/svg-icons/README.md) for styles (including Light), localized artwork, accessibility, and bundler setup, or explore the [live SVG examples](https://microsoft.github.io/fluentui-system-icons/?path=/docs/svg-icons-overview--docs).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-25T20:08:42Z",
+    "homepage": "https://aka.ms/fluentui-system-icons",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:githubnext/monaspace",
+    "name": "monaspace",
+    "title": "GitHub Next’s coding superfamily (Neon, Argon, Xenon, Radon, Krypton) with texture",
+    "description": "GitHub Next’s coding superfamily (Neon, Argon, Xenon, Radon, Krypton) with texture healing, meant for editors and terminals.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "githubnext/monaspace",
+    "source": "https://github.com/githubnext/monaspace",
+    "origin": "github",
+    "keywords": [
+      "font",
+      "fonts",
+      "monospace",
+      "monospaced",
+      "typography"
+    ],
+    "possibilities": [
+      "GitHub Next’s coding superfamily (Neon, Argon, Xenon, Radon, Krypton) with texture healing, meant for editors and terminals."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "OFL-1.1",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f31794b6e9e65698a062262e2f826f679dcb7070",
+      "checkedAt": "2026-12-30T22:41:19.674Z",
+      "license": "OFL-1.1",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2023, GitHub https://github.com/githubnext/monaspace\nwith Reserved Font Name \"Monaspace\", including subfamilies: \"Argon\", \"Neon\", \"Xenon\", \"Radon\", and \"Krypton\"\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Monaspace\n\nThe Monaspace type system is a monospaced type superfamily with some modern tricks up its sleeve. It consists of five variable axis typefaces. Each one has a distinct voice, but they are all metrics-compatible with one another, allowing you to mix and match them for a more expressive typographical palette.\n\nLetters on a grid is how we see our code. Why not make those letters better?\n\n✨ An exploration from [GitHub Next](https://githubnext.com). ✨ See the full story of Monaspace at [monaspace.githubnext.com](https://monaspace.githubnext.com).\n\n🔤 **[Download the latest release](https://github.com/githubnext/monaspace/releases/latest)** 🔤\n\n![image](https://github.com/githubnext/monaspace/assets/22723/301020e0-f138-44af-abb1-48efa610be08)\n\n\n## Overview\n\nMonaspace is five interchangable type families, each of which is packaged into three distinct formats. You can install all of them side-by-side; their family names are distinct by family and format. For example:\n\n- `Monaspace _____`: the static family.\n- `Monaspace _____ Var` or `VF`: the variable family\n- `Monaspace _____ NF`: static families patched with [NerdFonts](https://www.nerdfonts.com/)\n- `Monaspace _____ Frozen`: the \"frozen\" TTF family. These fonts enable all of the typographical features (\"stylistic sets\") in Monaspace by default. They are intended to be used in environments where you might not be able to configure stylistic sets or character variants, like XCode or IntelliJ IDEs. See more about how the frozen fonts work below.\n\nThe variable fonts have one file per family (Neon, Argon, etc.). Modern and convenient!\n\nThe static fonts have one file per cut, per family. The variable axes have named stops for each axis, like `light` or `bold` for weight, `italic` for italics, and `semiwide` or `wide` fo",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-03-27T23:10:14Z",
+    "homepage": "https://monaspace.githubnext.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/c925585b-db09-45e2-ac75-911e89419a47",
+      "creditUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/README.md",
+      "creditLabel": "Project media · githubnext/monaspace",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:toxsam/open-source-3d-assets",
+    "name": "open-source-3D-assets",
+    "title": "A registry of 900+ CC0 GLB models (props, rooms, streets) with a JSON catalog and a",
+    "description": "A registry of 900+ CC0 GLB models (props, rooms, streets) with a JSON catalog and a public browser at opensource3dassets.com.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "ToxSam/open-source-3D-assets",
+    "source": "https://github.com/ToxSam/open-source-3D-assets",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "3d-models",
+      "blender",
+      "cc0",
+      "environment-art",
+      "free-assets",
+      "game-assets",
+      "game-development",
+      "glb",
+      "gltf",
+      "threejs"
+    ],
+    "possibilities": [
+      "A registry of 900+ CC0 GLB models (props, rooms, streets) with a JSON catalog and a public browser at opensource3dassets.com."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "assets",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c0496c867dfa232ee5dc7ee631133d2753cf6285",
+      "checkedAt": "2026-12-30T22:41:20.568Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "CC0 1.0 Universal\n\nThis repository's registry data (JSON metadata under data/) is dedicated to the\npublic domain under the Creative Commons CC0 1.0 Universal Public Domain\nDedication. To the extent possible under law, the contributors have waived all\ncopyright and related or neighboring rights to this work.\n\n---\n\nCreat",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick Start\n\nJust want assets? Visit [opensource3dassets.com](https://opensource3dassets.com) to browse and download.\n\nBuilding something? Grab our JSON files:\n\n- https://raw.githubusercontent.com/ToxSam/open-source-3d-assets/main/data/projects.json\n- https://raw.githubusercontent.com/ToxSam/open-source-3d-assets/main/data/assets/pm-momuspark.json\n\nEach asset includes:\n\n- Direct download link to the model file\n- Preview images\n- Clear license (CC0, CC-BY, etc.)\n- Format (GLB, FBX, etc.) and metadata\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-02-23T10:59:14Z",
+    "homepage": "https://www.opensource3dassets.com/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:wyzowl/sfx-kit",
+    "name": "sfx-kit",
+    "title": "320 original 48 kHz / 24-bit WAV sound effects in 28 categories, plus catalogue JSON",
+    "description": "320 original 48 kHz / 24-bit WAV sound effects in 28 categories, plus catalogue JSON so video/game tools can pick, place, and mix them. CC0.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "wyzowl/sfx-kit",
+    "source": "https://github.com/wyzowl/sfx-kit",
+    "origin": "github",
+    "keywords": [
+      "ai-tools",
+      "audio",
+      "cc0",
+      "motion-graphics",
+      "public-domain",
+      "sfx",
+      "sound-effects",
+      "video-editing"
+    ],
+    "possibilities": [
+      "320 original 48 kHz / 24-bit WAV sound effects in 28 categories, plus catalogue JSON so video/game tools can pick, place, and mix them. CC0."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "CC0-1.0",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "checkedAt": "2026-12-30T22:41:23.677Z",
+      "license": "CC0-1.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Creative Commons Legal Code\n\nCC0 1.0 Universal\n\n    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE\n    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN\n    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS\n    INFORMATION ON AN \"AS-IS\" BASIS. CREATIVE COMMONS MAKES NO WAR",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\n\n**For AI tools and agents.** Read [GUIDE.md](GUIDE.md), which maps on-screen moments to sounds and explains placing\nand fitting them, and [catalogue.md](catalogue.md), with one line per sound. For code, load\n[sounds.json](sounds.json). Then:\n\n1. **Find** a sound by what happens on screen: its `use_for`, `avoid_for` and `tags` say where it fits, and its\n   `fits_seconds` what length of moment.\n2. **Place** it so its sync point meets the moment: start it at that moment minus its `sync.at`. That one rule works\n   for every sound.\n3. **Levels:** the sounds are matched in loudness as they are, and each says how far it comes down under speech\n   (`under_voiceover_db`).\n\n**For people.** Browse `sounds/` by category, or search [catalogue.md](catalogue.md) for a word.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-10-20T07:49:07Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:maximilianfeix/plinkfx",
+    "name": "plinkfx",
+    "title": "Hundreds of game SFX generated in code (plus a tiny Web Audio player and WAV/OGG export)",
+    "description": "Hundreds of game SFX generated in code (plus a tiny Web Audio player and WAV/OGG export). The sounds are dedicated CC0.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "maximilianfeix/plinkfx",
+    "source": "https://github.com/maximilianfeix/plinkfx",
+    "origin": "github",
+    "keywords": [
+      "agent-skills",
+      "cc0",
+      "claude-skills",
+      "game-audio",
+      "gamedev",
+      "procedural-audio",
+      "sfx",
+      "sound-effects",
+      "webaudio"
+    ],
+    "possibilities": [
+      "Hundreds of game SFX generated in code (plus a tiny Web Audio player and WAV/OGG export). The sounds are dedicated CC0."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "assets",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0ddad9d12aefa6a892c9089eeb1c3d7325c3fdf3",
+      "checkedAt": "2026-12-30T22:41:25.110Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE-SOUNDS"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Maximilian Feix\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, d",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/brand/banners/readme-dark.svg\">\n  <img alt=\"plinkfx: game sound effects as code\" src=\"https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/brand/banners/readme-light.svg\" width=\"100%\">\n</picture>\n\n**<!-- count -->303<!-- /count --> game sound effects, written as code.** Coins, jumps, hits, lasers, explosions,\nUI clicks and the rest of what a game needs, each one a few readable numbers that a 3.1 kB player turns into sound.\nCC0, no audio files, no account.\n\n<a href=\"https://maximilianfeix.github.io/plinkfx/\"><img src=\"https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/docs/media/gallery.gif\" alt=\"The plinkfx gallery: clicking tiles plays coin, jump, laser, explosion and more; each tile shows its waveform\" width=\"100%\"></a>\n\n**[▶ Hear all <!-- count -->303<!-- /count --> in your browser](https://maximilianfeix.github.io/plinkfx/)** (one click per sound, tweak any of them and share the link) · [play the 30-second demo game](https://maximilianfeix.github.io/plinkfx/game.html) · [watch the 30 s video with sound](https://github.com/maximilianfeix/plinkfx/blob/main/docs/media/hero-16x9.mp4)\n\n```bash\nnpm i plinkfx\n```\n\n```js\nimport { play } from \"plinkfx\";\n\nplay(\"coin\");\n```\n\nEach sound has four takes, and `play` picks a different one from the last, so the hundredth coin doesn't\nsound like a loop.\n\n<details>\n<summary>More ways to play: options, game setup, tree-shaking, your own sound</summary>\n\n**By name** (every sound included, 26.0 kB gzipped):\n\n```js\nimport { play, volume, muted } from \"plinkfx\";\n\nplay(\"laser\");\nplay(\"coin\", { volume: 0.5, rate: 1.2 });   // quieter, a bit higher\nplay(\"step-wood\", { variant: 2 });          // a specific take (0-3)",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-10T13:37:40Z",
+    "homepage": "https://maximilianfeix.github.io/plinkfx/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:hfg-gmuend/openmoji",
+    "name": "openmoji",
+    "title": "Open emoji artwork in color and outline for designers and apps",
+    "description": "Open emoji artwork in color and outline for designers and apps. License is CC BY-SA 4.0 (credit and share-alike).",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "hfg-gmuend/openmoji",
+    "source": "https://github.com/hfg-gmuend/openmoji",
+    "origin": "github",
+    "keywords": [
+      "colorfont",
+      "emoji",
+      "openmoji",
+      "styleguide",
+      "svg"
+    ],
+    "possibilities": [
+      "Open emoji artwork in color and outline for designers and apps. License is CC BY-SA 4.0 (credit and share-alike)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "CC-BY-SA-4.0",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "122132b88b586f31f75e50794908a81c9718314e",
+      "checkedAt": "2026-12-30T22:41:25.959Z",
+      "license": "CC-BY-SA-4.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Attribution-ShareAlike 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses does not create a lawyer-client or",
+      "readmePath": "README.md",
+      "readmeExcerpt": "OpenMoji\n========\n\n<img width=\"1157\" alt=\"openmoji-github-keyvisual\" src=\"https://user-images.githubusercontent.com/480224/124712580-c8b0f880-deff-11eb-8516-3def8df2a42e.png\">\n\nOpen-source emojis for designers, developers and everyone else! OpenMoji is an open-source project of the HfG Schwäbisch Gmünd by Benedikt Groß, Daniel Utz, 70+ students and external contributors.\n\n👉 [OpenMoji.org/](http://openmoji.org/)\n\nInteract, create, save, and share your work! 🌈`#openmoji`\n\nThis GitHub repository contains all of the source files and exported png/svg files of the OpenMoji project.\n\n⚠️ Please note that the master branch is in active development, so if you're looking for stable production version please use one of the releases.\n\n🛠 You can check the latest work in progress developments via the [OpenMoji Dev Catalog](https://hfg-gmuend.github.io/openmoji/) which lists all OpenMojis of the master branch.\n\n\n## Table of Contents\n\n- [Styleguide](http://openmoji.org/styleguide) Our beloved styleguide.\n- [FAQ](FAQ.md) Check if your question has already been answered\n- [Contributing](CONTRIBUTING.md) Pull Requests are welcome!\n- [Developer Setup](CONTRIBUTING.md#-Developer-Setup) How to setup a environment.\n- [API](API.md) documentation for the npm OpenMoji package.\n- [Font](font) infos on the OpenMoji-Color and OpenMoji-Black fonts.\n- [Team](http://openmoji.org/about/#team) list of all authors and contributors.\n- [Acknowledgements](http://openmoji.org/about/#acknowledgement) Thanks!\n- [Code of Conduct](CODE_OF_CONDUCT.md) and OpenMoji Community Statement.\n\n\n## Downloads & Distribution Channels\nYou can download, use and \"consume\" OpenMoji in various ways:\n\n- [SVG](https://github.com/hfg-gmuend/openmoji/releases/latest): Color & Black (production ready)\n- [Fonts](https://github.com/h",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-14T15:29:53Z",
+    "homepage": "http://openmoji.org",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/480224/124712580-c8b0f880-deff-11eb-8516-3def8df2a42e.png",
+      "creditUrl": "https://github.com/hfg-gmuend/openmoji/blob/122132b88b586f31f75e50794908a81c9718314e/README.md",
+      "creditLabel": "Project media · hfg-gmuend/openmoji",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:game-icons/icons",
+    "name": "icons",
+    "title": "All SVG icons from game-icons.net (Lorc, Delapouite, and others) for RPG UI, items,",
+    "description": "All SVG icons from game-icons.net (Lorc, Delapouite, and others) for RPG UI, items, and map markers. Typically CC BY 3.0—attribution required.",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "game-icons/icons",
+    "source": "https://github.com/game-icons/icons",
+    "origin": "github",
+    "keywords": [
+      "boardgame",
+      "dungeons-and-dragons",
+      "gamedev",
+      "icons",
+      "svg",
+      "svg-icons"
+    ],
+    "possibilities": [
+      "All SVG icons from game-icons.net (Lorc, Delapouite, and others) for RPG UI, items, and map markers. Typically CC BY 3.0—attribution required."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "assets",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "checkedAt": "2026-12-30T22:41:26.736Z",
+      "license": null,
+      "licensePath": "license.txt",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Icons provided under the Creative Commons 3.0 BY or CC0 if mentioned below.\n\nEach sub-folders in this archive correspond to a different contributor :\n\n- Lorc, http://lorcblog.blogspot.com\n- Delapouite, http://delapouite.com\n- John Colburn, http://ninmunanmu.com\n- Felbrigg, http://blackdogofdoom.blogspot.co.uk\n- John Re",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Game Icons\n\nAll SVG icons available on https://game-icons.net\n\nAlso, this repository is used to [track](https://github.com/game-icons/icons/issues) requests made on Twitter or by email.\nYou can add your own suggestions.\n\n## Contribution\n\nContributions are welcomed! Have a look at this [document](https://github.com/game-icons/icons/blob/master/CONTRIBUTING.md) for help.\n\n## Scripts\n\nA few shell-scripts are at your disposal for various batch tasks.\n\n### colorize-svgs.sh\n\nBy default, all the provided icons in this repository have a white foreground on a black background.\nYou may need them in other color combinations.\n\nThe `colorize-svgs.sh` script takes two optional arguments, the first one for the foreground color in hexadecimal,\nthe second one for the background color also in hexadecimal or with the special value `transparent`.\n\n```sh\n# red on green\n./colorize-svgs.sh '#f00' '#0f0'\n\n# blue on transparent\n./colorize-svgs.sh '#0011da' 'transparent'\n```\n\nThe generated SVG files are created in the gitignored `_out` directory.\n\n### rasterize-svgs.sh\n\nThis script walks through the whole content of the `_out` directory and generates an optimized PNG file for every SVG file it encounters.\nSo it means, that if you want to rasterize the default collection of white on black icons:\n\n```sh\n# first copy the default SVG file to \"_out\" directory\n./colorize-svgs.sh\n\n# then generate one PNG file for each SVG file\n./rasterize-svgs.sh\n```\n\nDepending on the power of your machine, the execution of the script may take a while. (no parallel executions yet).\n\n## License\n\nCC-BY\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-04-23T19:09:10Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:simple-icons/simple-icons",
+    "name": "simple-icons",
+    "title": "SVG marks for popular brands, released CC0 (brand trademarks still apply separately)",
+    "description": "SVG marks for popular brands, released CC0 (brand trademarks still apply separately).",
+    "category": "Free Assets",
+    "categoryIds": [
+      "assets"
+    ],
+    "art": "design",
+    "repo": "simple-icons/simple-icons",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "origin": "github",
+    "keywords": [
+      "brand",
+      "brand-assets",
+      "brand-colors",
+      "branding",
+      "branding-assets",
+      "brands",
+      "company-brands",
+      "design",
+      "design-assets",
+      "icon-pack",
+      "icon-packs",
+      "icons",
+      "iconset",
+      "logo",
+      "logos",
+      "svg",
+      "svg-files",
+      "svg-icons",
+      "svg-images"
+    ],
+    "possibilities": [
+      "SVG marks for popular brands, released CC0 (brand trademarks still apply separately)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "CC0-1.0",
+    "vetted": true,
+    "kind": "assets",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bdb4f106a53f2468024038146b41b590200caa87",
+      "checkedAt": "2026-12-30T22:41:27.527Z",
+      "license": "CC0-1.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# CC0 1.0 Universal\n\n## Statement of Purpose\n\nThe laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an “owner”) of an original work of authorship and/or a database (each, a “Work”).\n\nCertain",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n<img src=\"https://cdn.simpleicons.org/simpleicons/000/fff\" alt=\"Simple Icons\" width=70>\n<h3 align=\"center\">Simple Icons</h3>\n<p align=\"center\">\nOver 3400 SVG icons for popular brands. See them all on one page at <a href=\"https://simpleicons.org\">SimpleIcons.org</a>. Contributions, corrections & requests can be made on GitHub.</p>\n</p>\n\n<p align=\"center\">\n<a href=\"https://simpleicons.org\"><img src=\"https://img.shields.io/badge/dynamic/json?color=informational&label=icons&prefix=%20&logo=simpleicons&query=%24.length&url=https%3A%2F%2Fraw.githubusercontent.com%2Fsimple-icons%2Fsimple-icons%2Fdevelop%2Fdata%2Fsimple-icons.json\" alt=\"Number of icons currently in the library\"/></a>\n<a href=\"https://www.npmjs.com/package/simple-icons\"><img src=\"https://img.shields.io/npm/v/simple-icons.svg?logo=npm\" alt=\"NPM version\"/></a>\n<a href=\"https://packagist.org/packages/simple-icons/simple-icons\"><img src=\"https://img.shields.io/packagist/v/simple-icons/simple-icons?logo=packagist&logoColor=white\" alt=\"Packagist version\"/></a>\n<br/>\n<a href=\"https://github.com/simple-icons/simple-icons/actions?query=workflow%3AVerify+branch%3Adevelop\"><img src=\"https://img.shields.io/github/actions/workflow/status/simple-icons/simple-icons/verify.yml?branch=develop&logo=github&label=tests\" alt=\"Build status\"/></a>\n<a href=\"https://discord.gg/vUXFa7t5xJ\"><img src=\"https://img.shields.io/discord/1142044630909726760?logo=discord&logoColor=white&label=discord\" alt=\"Number of users active in our Discord server\"/></a>\n<a href=\"https://opencollective.com/simple-icons\"><img src=\"https://img.shields.io/opencollective/all/simple-icons?logo=opencollective&logoColor=fff\" alt=\"Backers and sponsors on Open Collective\"/></a>\n</p>\n\n## Usage\n\n> [!IMPORTANT]\\\n> We ask that all users read our [legal d",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T07:34:47Z",
+    "homepage": "https://simpleicons.org",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:payloadcms/payload",
+    "name": "payload",
+    "title": "Next.js CMS and admin backend: collections, auth, uploads, and a live editor you",
+    "description": "Next.js CMS and admin backend: collections, auth, uploads, and a live editor you self-host to run a site or app.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "payloadcms/payload",
+    "source": "https://github.com/payloadcms/payload",
+    "origin": "github",
+    "keywords": [
+      "cms",
+      "content-management",
+      "content-management-system",
+      "express",
+      "graphql",
+      "headless",
+      "headless-cms",
+      "jamstack",
+      "javascript",
+      "mit-license",
+      "mongodb",
+      "nextjs",
+      "nodejs",
+      "open-source",
+      "payload",
+      "payloadcms",
+      "postgres",
+      "react",
+      "typescript"
+    ],
+    "possibilities": [
+      "Next.js CMS and admin backend: collections, auth, uploads, and a live editor you self-host to run a site or app."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e2ef403795f40adaa150f53263b49c0adc86c5cf",
+      "checkedAt": "2026-12-30T22:41:28.337Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2018-2026 Payload CMS, LLC <info@payloadcms.com>\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n'Software'), to deal in the Software without restriction, including\nwithout limitation the rights to use, cop",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quickstart\n\nBefore beginning to work with Payload, make sure you have all of the [required software](https://payloadcms.com/docs/getting-started/installation).\n\n```text\npnpx create-payload-app@latest\n```\n\n**If you're new to Payload, you should start with the website template** (`pnpx create-payload-app@latest -t website`). It shows how to do _everything_ - including custom Rich Text blocks, on-demand revalidation, live preview, and more. It comes with a frontend built with Tailwind all in one `/app` folder.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T07:11:45Z",
+    "homepage": "https://payloadcms.com",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:strapi/strapi",
+    "name": "strapi",
+    "title": "Headless CMS with an admin panel so you can write pages, media, and APIs, then publish",
+    "description": "Headless CMS with an admin panel so you can write pages, media, and APIs, then publish a site or app from your own server.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "strapi/strapi",
+    "source": "https://github.com/strapi/strapi",
+    "origin": "github",
+    "keywords": [
+      "api",
+      "cms",
+      "cms-framework",
+      "content-management",
+      "content-management-system",
+      "customizable",
+      "dashboard",
+      "graphql",
+      "hacktoberfest",
+      "headless-cms",
+      "jamstack",
+      "javascript",
+      "mysql",
+      "no-code",
+      "nodejs",
+      "posgresql",
+      "rest",
+      "strapi",
+      "typescript"
+    ],
+    "possibilities": [
+      "Headless CMS with an admin panel so you can write pages, media, and APIs, then publish a site or app from your own server."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "34eb4370b8ca2eabd707bc86f076c7dd3397a937",
+      "checkedAt": "2026-12-30T22:41:29.366Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright (c) 2015-present Strapi Solutions SAS\n \nPortions of the Strapi software are licensed as follows:\n \n* If you are accessing or using any component of the software that resides under an \"ee/\" directory, then you are deemed to be using our “Enterprise Edition” of the software and you understand and agree that the",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\n<a href=\"https://docs.strapi.io/developer-docs/latest/getting-started/quick-start.html\" target=\"_blank\">Read the Getting Started tutorial</a> or follow the steps below:\n\n### ⏳ Installation\n\nUse the **Quickstart** command below to create a new Strapi project instantly:\n\n```bash\nnpx create-strapi@latest my-project\n```\n\nThis command generates a brand new project with the default features (authentication, permissions, content management, content type builder & file upload).\n\n> Full installation options (including TypeScript, `--quickstart`, etc.) in the **[CLI installation docs](https://docs.strapi.io/cms/installation/cli#creating-a-strapi-project)**\n\n### Requirements\n\n> Hardware & software requirements (OS, Node.js, databases) at **[Requirements docs](https://docs.strapi.io/cms/deployment#hardware-and-software-requirements)**\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:43:32Z",
+    "homepage": "https://strapi.io",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:medusajs/medusa",
+    "name": "medusa",
+    "title": "Headless commerce engine for catalogs, carts, checkout, and orders that you run",
+    "description": "Headless commerce engine for catalogs, carts, checkout, and orders that you run yourself instead of Shopify.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "medusajs/medusa",
+    "source": "https://github.com/medusajs/medusa",
+    "origin": "github",
+    "keywords": [
+      "ai-coding",
+      "ai-tools",
+      "commerce",
+      "e-commerce",
+      "ecommerce",
+      "framework",
+      "javascript",
+      "medusa",
+      "nodejs",
+      "react",
+      "typescript"
+    ],
+    "possibilities": [
+      "Headless commerce engine for catalogs, carts, checkout, and orders that you run yourself instead of Shopify."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bcca1e18c19dba5e62b9fe267495b35bcc343d4d",
+      "checkedAt": "2026-12-30T22:41:30.235Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Except for the Enterprise Edition materials identified in\nENTERPRISE-LICENSE.md, the repository is licensed under the MIT License below.\nThe Enterprise Edition materials are not licensed under the MIT License and\nare governed by ENTERPRISE-LICENSE.md and, where applicable, a separate\ncommercial agreement with MedusaJS,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nThe fastest way to get started is with [Medusa Cloud](https://medusajs.com/cloud/), a managed environment for Medusa applications with automated deployments, scaling, and maintenance. [Get started on Medusa Cloud](https://cloud.medusajs.com).\n\nTo create a Medusa application locally, you need Node.js v22.22.0 or later and a running PostgreSQL database. Then run:\n\n```bash\nnpx create-medusa-app@latest my-medusa-store\n```\n\nThis sets up the Medusa server and admin dashboard, and optionally the Next.js Starter Storefront. See the [installation guide](https://docs.medusajs.com/learn/installation) for all options, or [install with Docker](https://docs.medusajs.com/learn/installation/docker).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:50:12Z",
+    "homepage": "https://medusajs.com",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:kimai/kimai",
+    "name": "kimai",
+    "title": "Web time tracker with clients, projects, rates, reports, and invoices for freelancers",
+    "description": "Web time tracker with clients, projects, rates, reports, and invoices for freelancers and teams.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "kimai/kimai",
+    "source": "https://github.com/kimai/kimai",
+    "origin": "github",
+    "keywords": [
+      "doctrine",
+      "invoice",
+      "invoicing",
+      "kimai",
+      "multilanguage",
+      "php",
+      "self-hosted",
+      "symfony",
+      "tabler",
+      "time-tracker",
+      "time-tracking",
+      "timetracker",
+      "timetracking",
+      "timetrackingapp",
+      "twig"
+    ],
+    "possibilities": [
+      "Web time tracker with clients, projects, rates, reports, and invoices for freelancers and teams."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "240c4e18960c0eee9125fe753c531b82bdef4dbc",
+      "checkedAt": "2026-12-30T22:41:31.301Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Requirements\n\n- PHP 8.3 minimum, with tested support for 8.3, 8.4, 8.5\n- MariaDB / MySQL: oldest maintained LTS release (MariaDB >= [10.6](https://endoflife.date/mariadb) or MySQL >= [8.4](https://endoflife.date/mysql)) or newer\n- A webserver and subdomain (subdirectory is not supported)\n- PHP extensions: `gd`, `intl`, `json`, `mbstring`, `pdo`, `tokenizer`, `xml`, `xsl`, `zip`\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:25:10Z",
+    "homepage": "https://www.kimai.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:webstudio-is/webstudio",
+    "name": "webstudio",
+    "title": "Visual website builder (Webflow-style) with full CSS, CMS connections, and hosting",
+    "description": "Visual website builder (Webflow-style) with full CSS, CMS connections, and hosting anywhere including self-host.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "webstudio-is/webstudio",
+    "source": "https://github.com/webstudio-is/webstudio",
+    "origin": "github",
+    "keywords": [
+      "accessibility",
+      "alternative",
+      "cloudflare",
+      "cloudflare-workers",
+      "design",
+      "free",
+      "frontend",
+      "open-source",
+      "radix-ui",
+      "react",
+      "remix",
+      "web-development",
+      "webflow",
+      "website-builder",
+      "website-development",
+      "websites",
+      "webstudio"
+    ],
+    "possibilities": [
+      "Visual website builder (Webflow-style) with full CSS, CMS connections, and hosting anywhere including self-host."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d01416ccd9d3a872cd65d26e1d6e6e2b5b5b4517",
+      "checkedAt": "2026-12-30T22:41:32.475Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<img width=\"1512\" alt=\"builder-screenshot\" src=\"https://github.com/webstudio-is/.github/blob/main/assets/builder-screenshot.png?raw=true\">\n<br /><br />\n\n<section align=\"center\">\n  Webstudio is an Open Source Visual Development Platform for developers, designers, and cross-functional teams. You own the data, components, and infrastructure. You can use the hosted version or roll out your own.\n</section>\n<br /><br />\n\n## Learning Resources\n\n- [Blog](https://webstudio.is/blog)\n- [Documentation](https://docs.webstudio.is/)\n- [Contributing](https://docs.webstudio.is/contributing/contributions)\n- [Builder Issues Tracker](https://github.com/webstudio-is/webstudio/issues)\n- [Roadmap](https://github.com/orgs/webstudio-is/projects/11)\n\n## Social Media\n\n- [Twitter](https://twitter.com/getwebstudio)\n- [Youtube](https://www.youtube.com/@getwebstudio)\n- [Discord](https://wstd.us/community)\n\n## License\n\nWebstudio is free/open-source under AGPL-3.0-or-later (see [LICENSE](./LICENSE)).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:57:21Z",
+    "homepage": "https://webstudio.is",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:twentyhq/twenty",
+    "name": "twenty",
+    "title": "Open CRM for leads, companies, and deals you can self-host instead of Salesforce",
+    "description": "Open CRM for leads, companies, and deals you can self-host instead of Salesforce.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "twentyhq/twenty",
+    "source": "https://github.com/twentyhq/twenty",
+    "origin": "github",
+    "keywords": [
+      "crm",
+      "crm-system",
+      "customer",
+      "good-first-issue",
+      "graphql",
+      "hacktoberfest",
+      "javascript",
+      "marketing",
+      "monorepo",
+      "nestjs",
+      "open-source",
+      "postgresql",
+      "react",
+      "reactjs",
+      "sales",
+      "typescript",
+      "web"
+    ],
+    "possibilities": [
+      "Open CRM for leads, companies, and deals you can self-host instead of Salesforce."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "server",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "b169eb2ec9f53a46a3ac5acae0af1ee08a1a63f3",
+      "checkedAt": "2026-12-30T22:41:33.544Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "This project is mostly licensed under the GNU Affero General Public License v3.0 (AGPLv3) as described below, with two qualifications:\n\n1. Certain files are licensed under a commercial license. These files are clearly marked with the following comment at the top of the file: /* @license Enterprise */\nFiles with this co",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Installation\n\n### <img src=\"./packages/twenty-website/public/images/readme/globe-icon.svg\" width=\"14\" height=\"14\"/> Cloud\n\nThe fastest way to get started. Sign up at [twenty.com](https://twenty.com) and spin up a workspace in under a minute, with no infrastructure to manage and always up to date.\n\n### <img src=\"./packages/twenty-website/public/images/readme/book-icon.svg\" width=\"14\" height=\"14\"/> Build an app\n\nScaffold a new app with the Twenty CLI:\n\n```bash\nnpm install -g twenty\ntwenty app init my-app\ncd my-app\nyarn install\n```\n\nDefine objects, fields, and views as code:\n\n```ts\nimport { defineObject, FieldType } from 'twenty-sdk/define';\n\nexport default defineObject({\n  nameSingular: 'deal',\n  namePlural: 'deals',\n  labelSingular: 'Deal',\n  labelPlural: 'Deals',\n  fields: [\n    { name: 'name', label: 'Name', type: FieldType.TEXT },\n    { name: 'amount', label: 'Amount', type: FieldType.CURRENCY },\n    { name: 'closeDate', label: 'Close Date', type: FieldType.DATE_TIME },\n  ],\n});\n```\n\nThen ship it to your workspace:\n\n```bash\ntwenty auth login --url https://your-workspace.twenty.com\ntwenty app publish --private\n```\n\nSee the [app development guide](https://docs.twenty.com/developers/extend/apps/getting-started) for objects, views, agents, and logic functions.\n\nBuilding with a coding agent? Install the official [Twenty app skills](./packages/twenty-agent-skills), which work in Claude Code, Codex, Cursor, Pi, and any other harness supported by the `skills` CLI:\n\n```bash\nnpx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list\n```\n\n[`SKILLS.md`](./SKILLS.md) explains the other skill families in this repository and who they are for.\n\n### <img src=\"./packages/twenty-website/public/images/readme/rocket-icon.svg\" width=\"14\" height=\"14\"/> Self-hosting\n\nRun Tw",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:22:54Z",
+    "homepage": "https://twenty.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/twentyhq/twenty/b169eb2ec9f53a46a3ac5acae0af1ee08a1a63f3/packages/twenty-website/public/images/readme/github-cover-dark.webp",
+      "creditUrl": "https://github.com/twentyhq/twenty/blob/b169eb2ec9f53a46a3ac5acae0af1ee08a1a63f3/README.md",
+      "creditLabel": "Screenshot · twentyhq/twenty",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:saleor/saleor",
+    "name": "saleor",
+    "title": "GraphQL-native headless commerce API for catalogs, checkout, warehouses, and",
+    "description": "GraphQL-native headless commerce API for catalogs, checkout, warehouses, and multi-channel shops you self-host.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "saleor/saleor",
+    "source": "https://github.com/saleor/saleor",
+    "origin": "github",
+    "keywords": [
+      "cart",
+      "checkout",
+      "commerce",
+      "composable",
+      "e-commerce",
+      "ecommerce",
+      "graphql",
+      "headless",
+      "headless-commerce",
+      "multichannel",
+      "oms",
+      "order-management",
+      "payments",
+      "pim",
+      "python",
+      "shop",
+      "shopping-cart",
+      "store"
+    ],
+    "possibilities": [
+      "GraphQL-native headless commerce API for catalogs, checkout, warehouses, and multi-channel shops you self-host."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "30e96205b5ec2045a8f298aea62f831a296eecfe",
+      "checkedAt": "2026-12-30T22:41:34.528Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "BSD 3-Clause License\n\nCopyright (c) 2020-2023, Saleor Commerce\nCopyright (c) 2010-2020, Mirumee Software\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n[See the Saleor docs](https://docs.saleor.io/setup/docker-compose) for step-by-step installation and deployment instructions. For local development without Docker, follow our [Contributing Guide](./CONTRIBUTING.md).\n\nNote:\nThe `main` branch is the development version of Saleor and it may be unstable. To use the latest stable version, download it from the [Releases](https://github.com/saleor/saleor/releases/) page or switch to a release tag.\n\nThe current production-ready version is 3.x and you should use this version for all three components:\n\n- Saleor: <https://github.com/saleor/saleor/releases/>\n- Dashboard: <https://github.com/saleor/saleor-dashboard/releases/>\n- Storefront: <https://github.com/saleor/react-storefront/releases/>\n\n### Saleor Cloud\n\nThe fastest way to develop with Saleor is by using developer accounts in [Saleor Cloud](https://cloud.saleor.io).\n\nRegister [here](https://cloud.saleor.io/register) or install our [CLI tool](https://github.com/saleor/saleor-cli):\n\n`npm i -g @saleor/cli`\n\nand run the following command:\n\n`saleor register`\n\nBootstrap your first [storefront](https://github.com/saleor/react-storefront) with:\n\n`saleor storefront create --url {your-saleor-graphql-endpoint}`\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T02:17:56Z",
+    "homepage": "https://saleor.io",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/76e3079f-696a-4fcd-8658-89739647090b",
+      "creditUrl": "https://github.com/saleor/saleor/blob/30e96205b5ec2045a8f298aea62f831a296eecfe/README.md",
+      "creditLabel": "Screenshot · saleor/saleor",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:frappe/erpnext",
+    "name": "erpnext",
+    "title": "Full ERP for accounting, invoicing, inventory, HR, and projects that a small business",
+    "description": "Full ERP for accounting, invoicing, inventory, HR, and projects that a small business can run on its own server.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "frappe/erpnext",
+    "source": "https://github.com/frappe/erpnext",
+    "origin": "github",
+    "keywords": [
+      "accounting",
+      "asset-management",
+      "crm",
+      "distribution",
+      "erp",
+      "erpnext",
+      "frappe",
+      "healthcare",
+      "hrms",
+      "manufacturing",
+      "point-of-sale",
+      "procurement",
+      "project-management",
+      "python",
+      "retail",
+      "support"
+    ],
+    "possibilities": [
+      "Full ERP for accounting, invoicing, inventory, HR, and projects that a small business can run on its own server."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c3b7ded4207641e7eecba7d01aa02d2339099c58",
+      "checkedAt": "2026-12-30T22:41:35.431Z",
+      "license": "GPL-3.0",
+      "licensePath": "license.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "#### Prerequisites\n\n- [Docker](https://docs.docker.com/get-docker/)\n- [Docker Compose v2](https://docs.docker.com/compose/)\n- [git](https://docs.github.com/en/get-started/getting-started-with-git/set-up-git)\n\n> For Docker basics and best practices refer to Docker's [documentation](https://docs.docker.com)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:41:02Z",
+    "homepage": "https://frappe.io/erpnext",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:makeplane/plane",
+    "name": "plane",
+    "title": "Issue tracker with cycles, modules, pages, and views, meant as a Linear/Jira-style",
+    "description": "Issue tracker with cycles, modules, pages, and views, meant as a Linear/Jira-style board you can self-host.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "makeplane/plane",
+    "source": "https://github.com/makeplane/plane",
+    "origin": "github",
+    "keywords": [
+      "boards",
+      "bug-tracker",
+      "django",
+      "docker",
+      "gantt",
+      "issue-tracker",
+      "jira",
+      "jira-alternative",
+      "kanban",
+      "linear",
+      "postgresql",
+      "product-management",
+      "project-management",
+      "project-planning",
+      "python",
+      "react",
+      "redis",
+      "typescipt",
+      "vite",
+      "work-management"
+    ],
+    "possibilities": [
+      "Issue tracker with cycles, modules, pages, and views, meant as a Linear/Jira-style board you can self-host."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "306fb48c4ff1197bdbd25bd0e5ae5066fd9e696a",
+      "checkedAt": "2026-12-30T22:41:36.488Z",
+      "license": null,
+      "licensePath": "LICENSE.txt",
+      "additionalLicensePaths": [
+        "COPYRIGHT.txt",
+        "COPYRIGHT_CHECK.md"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<br /><br />\n\n<p align=\"center\">\n<a href=\"https://plane.so\">\n  <img src=\"https://media.docs.plane.so/logo/plane_github_readme.png\" alt=\"Plane Logo\" width=\"400\">\n</a>\n</p>\n<p align=\"center\"><b>Modern project management for all teams</b></p>\n\n<p align=\"center\">\n    <a href=\"https://plane.so/\"><b>Website</b></a> •\n    <a href=\"https://forum.plane.so\"><b>Forum</b></a> •\n    <a href=\"https://x.com/planepowers\"><b>X</b></a> •\n    <a href=\"https://docs.plane.so/\"><b>Documentation</b></a>\n</p>\n\n<p>\n    <a href=\"https://app.plane.so/#gh-light-mode-only\" target=\"_blank\">\n      <img\n        src=\"https://media.docs.plane.so/GitHub-readme/github-top.webp\"\n        alt=\"Plane Screens\"\n        width=\"100%\"\n      />\n    </a>\n</p>\n\nMeet [Plane](https://plane.so/), an open-source project management tool to track issues, run ~sprints~ cycles, and manage product roadmaps without the chaos of managing the tool itself. 🧘‍♀️\n\n> Plane is evolving every day. Your suggestions, ideas, and reported bugs help us immensely. Do not hesitate to join in the conversation on [Forum](https://forum.plane.so) or raise a GitHub issue. We read everything and respond to most.\n\n## 🚀 Installation\n\nGetting started with Plane is simple. Choose the setup that works best for you:\n\n- **Plane Cloud**\n  Sign up for a free account on [Plane Cloud](https://app.plane.so)—it's the fastest way to get up and running without worrying about infrastructure.\n\n- **Self-host Plane**\n  Prefer full control over your data and infrastructure? Install and run Plane on your own servers. Follow our detailed [deployment guides](https://developers.plane.so/self-hosting/overview) to get started.\n\n| Installation methods | Docs link                                                                                                               ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:31:13Z",
+    "homepage": "http://plane.so",
+    "defaultBranch": "preview"
+  },
+  {
+    "id": "github:leantime/leantime",
+    "name": "leantime",
+    "title": "Goal-first project board with Kanban, Gantt, time tracking, and strategy canvases",
+    "description": "Goal-first project board with Kanban, Gantt, time tracking, and strategy canvases aimed at non-PM teams.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "Leantime/leantime",
+    "source": "https://github.com/Leantime/leantime",
+    "origin": "github",
+    "keywords": [
+      "agile",
+      "asana",
+      "calendar",
+      "clickup",
+      "gantt",
+      "hacktoberfest",
+      "jira",
+      "kanban",
+      "lean",
+      "leantime",
+      "notion",
+      "php",
+      "project-management",
+      "projects",
+      "retrospective",
+      "scrum",
+      "sql",
+      "strategy",
+      "timesheets",
+      "trello"
+    ],
+    "possibilities": [
+      "Goal-first project board with Kanban, Gantt, time tracking, and strategy canvases aimed at non-PM teams."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2d016aab348f136ff6ede092f676e20aeed0c21f",
+      "checkedAt": "2026-12-30T22:41:37.465Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "\n<div align=\"center\">\n<a href=\"https://leantime.io\"><img src=\"https://leantime.io/wp-content/uploads/2023/03/leantime_logo.png\" alt=\"Leantime Logo\" width=\"300\"/></a>\n\n# Leantime&reg; \n\n⭐ If you find Leantime useful, please star us on GitHub! ⭐\n\nLeantime is an open source project management system for non-project managers.<br />\nWe combine strategy, planning and execution while making it easy for everyone on the team to use.<br />\nBuilt with ADHD, dyslexia and autism in mind. 🧠<br />\n\n💪 As simple as Trello but as feature-rich as Jira<br />\n🔄 A perfect alternative to ClickUp, Monday, or Asana<br />\n🌐 [https://leantime.io](https://leantime.io)<br />\n\n<a href=\"https://trendshift.io/repositories/2264\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/2264\" alt=\"A screenshot of Leantime's my work dashboard showing a few boxes with large metrics represnting todos complete, goals contributing to, scheduled todos. Also shows a day calendar with one task on it and a list of tasks grouped by Overdue, Due this week and Due Later\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n[![License Badge](https://img.shields.io/github/license/leantime/leantime?style=flat-square)](https://www.gnu.org/licenses/agpl-3.0.en.html)\n[![Docker Hub Badge](https://img.shields.io/docker/pulls/leantime/leantime?style=flat-square)](https://hub.docker.com/r/leantime/leantime)\n![Github Downloads](https://img.shields.io/github/downloads/leantime/leantime/total)\n[![Discord Badge](https://img.shields.io/discord/990001288026677318?label=Discord&style=flat-square)](https://discord.gg/4zMzJtAq9z)\n![GitHub Sponsors](https://img.shields.io/github/sponsors/leantime)\n<br />\n\n  ![alt text](public/assets/images/Screenshots/mywork-v3.5.png \"Home Screen\")\n\n</div>\n<br /><br />\n\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:08:04Z",
+    "homepage": "https://leantime.io",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Leantime/leantime/2d016aab348f136ff6ede092f676e20aeed0c21f/public/assets/images/Screenshots/mywork-v3.5.png",
+      "creditUrl": "https://github.com/Leantime/leantime/blob/2d016aab348f136ff6ede092f676e20aeed0c21f/README.md",
+      "creditLabel": "Screenshot · Leantime/leantime",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:heyform/heyform",
+    "name": "heyform",
+    "title": "Typeform-style builder for surveys, quizzes, and intake forms you host so submissions",
+    "description": "Typeform-style builder for surveys, quizzes, and intake forms you host so submissions stay on your server.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "heyform/heyform",
+    "source": "https://github.com/heyform/heyform",
+    "origin": "github",
+    "keywords": [
+      "form",
+      "quiz",
+      "survey"
+    ],
+    "possibilities": [
+      "Typeform-style builder for surveys, quizzes, and intake forms you host so submissions stay on your server."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2b52a5934fa5ea3014dc580f3bbd113a4d7d39f4",
+      "checkedAt": "2026-12-30T22:41:38.452Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started with HeyForm\n\nThe simplest and most efficient way to dive into HeyForm is through [our official hosted service](https://my.heyform.net). When you choose this cloud version, you're getting the advantage of high reliability, automatic backups, robust security, and hassle-free maintenance—all carefully managed by us, the passionate duo behind HeyForm.\n\nChoosing our hosted version not only saves a significant amount of time and resources but also supports HeyForm's development and the open-source community. Get a great service while backing innovation. 💙\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:37:06Z",
+    "homepage": "https://heyform.net",
+    "defaultBranch": "next",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/heyform/heyform/2b52a5934fa5ea3014dc580f3bbd113a4d7d39f4/assets/images/screenshot.png",
+      "creditUrl": "https://github.com/heyform/heyform/blob/2b52a5934fa5ea3014dc580f3bbd113a4d7d39f4/README.md",
+      "creditLabel": "Screenshot · heyform/heyform",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:appsmithorg/appsmith",
+    "name": "appsmith",
+    "title": "Drag-and-drop builder for internal admin panels, intake forms, and dashboards on your",
+    "description": "Drag-and-drop builder for internal admin panels, intake forms, and dashboards on your databases and APIs.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "appsmithorg/appsmith",
+    "source": "https://github.com/appsmithorg/appsmith",
+    "origin": "github",
+    "keywords": [
+      "admin-dashboard",
+      "admin-panels",
+      "app-builder",
+      "automation",
+      "crud",
+      "custom-internal",
+      "developer-tools",
+      "gui",
+      "gui-application",
+      "hacktoberfest",
+      "internal-tools",
+      "java",
+      "javascript",
+      "low-code",
+      "low-code-framework",
+      "react",
+      "self-hosted",
+      "typescript",
+      "webdevelopment",
+      "workflows"
+    ],
+    "possibilities": [
+      "Drag-and-drop builder for internal admin panels, intake forms, and dashboards on your databases and APIs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "48ed368200dbad14aa253be0199acb8f6838b52d",
+      "checkedAt": "2026-12-30T22:41:39.427Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\nThere are two ways to start using Appsmith:\n\n- Signup on [Appsmith Cloud](https://login.appsmith.com/?utm_source=github&utm_medium=organic&utm_campaign=readme).\n- Install Appsmith on your machine. See the installation guides below. \n\n| Installation Methods                                                                                                            | Documentation                                                                                                                                                    |\n| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://docs.appsmith.com/getting-started/setup/installation-guides/docker?utm_source=github&utm_medium=organic&utm_campaign=readme)                  | [Docker](https://docs.appsmith.com/getting-started/setup/installation-guides/docker?utm_source=github&utm_medium=organic&utm_campaign=readme) (*Recommended*)       |\n| [![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes?utm_source=github&utm_medium=organic&utm_campaign=readme)        | [Kubernetes](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes?utm_source=github&utm_medium=organic&utm_campaign=readme) |\n| [![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=whit",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:29:26Z",
+    "homepage": "https://www.appsmith.com",
+    "defaultBranch": "release",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/appsmithorg/appsmith/48ed368200dbad14aa253be0199acb8f6838b52d/static/images/appsmith-introduction-video-tile.png",
+      "creditUrl": "https://github.com/appsmithorg/appsmith/blob/48ed368200dbad14aa253be0199acb8f6838b52d/README.md",
+      "creditLabel": "Project media · appsmithorg/appsmith",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:umami-software/umami",
+    "name": "umami",
+    "title": "Cookie-free website analytics for traffic, pages, campaigns, and conversions that you",
+    "description": "Cookie-free website analytics for traffic, pages, campaigns, and conversions that you host yourself.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "umami-software/umami",
+    "source": "https://github.com/umami-software/umami",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "audience-segmentation",
+      "charts",
+      "cohort-analysis",
+      "google-analytics",
+      "product-analytics",
+      "statistics",
+      "user-journey",
+      "web-analytics"
+    ],
+    "possibilities": [
+      "Cookie-free website analytics for traffic, pages, campaigns, and conversions that you host yourself."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "71b7be542490e6b7b342e4cf6873af592fbc1833",
+      "checkedAt": "2026-12-30T22:41:40.218Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2022 Umami Software, Inc. <hello@umami.is>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mod",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Requirements\n\n- A server with Node.js version 20.19+ (22 LTS recommended).\n- A PostgreSQL database version v12.14+.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T00:43:42Z",
+    "homepage": "https://umami.is",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:opf/openproject",
+    "name": "openproject",
+    "title": "Project suite with Gantt charts, boards, time tracking, meetings, and reporting for",
+    "description": "Project suite with Gantt charts, boards, time tracking, meetings, and reporting for teams that need dates and hours.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "opf/openproject",
+    "source": "https://github.com/opf/openproject",
+    "origin": "github",
+    "keywords": [
+      "agile-development",
+      "angular",
+      "bcf",
+      "boards",
+      "bug-tracker",
+      "gantt",
+      "gantt-chart",
+      "ifc",
+      "issue-tracker",
+      "jira-alternative",
+      "kanban",
+      "openproject",
+      "product-management",
+      "project-management",
+      "project-planning",
+      "roadmap",
+      "ruby",
+      "scrum",
+      "timeline",
+      "workflows"
+    ],
+    "possibilities": [
+      "Project suite with Gantt charts, boards, time tracking, meetings, and reporting for teams that need dates and hours."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2d6b0a3378bd9d9a3e54a157915f80b027b54db2",
+      "checkedAt": "2026-12-30T22:41:41.194Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "COPYRIGHT",
+        "COPYRIGHT_short"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# OpenProject\n![GitHub release (latest by date)](https://img.shields.io/github/v/release/opf/openproject)\n![GitHub commit activity](https://img.shields.io/github/commit-activity/m/opf/openproject)\n![GitHub branch checks state](https://img.shields.io/github/checks-status/opf/openproject/dev)\n[![Github Tests](https://github.com/opf/openproject/actions/workflows/test-core.yml/badge.svg?branch=dev)](https://github.com/opf/openproject/actions/workflows/test-core.yml)\n\n**We empower teams to achieve great things together for the good of society.**\n\nOpenProject is a web-based open source project management software for teams and organizations that require transparency, flexibility, and data sovereignty.\nManage projects, portfolios, products, tasks, bugs, agile workflows, roadmaps, and team collaboration in a single platform. OpenProject can be self-hosted and is designed for organizations looking for an open source enterprise-ready alternative to tools such as Jira, MS Project, Monday, Asana, YouTrack while maintaining full control over their data and infrastructure.\n\nOpenProject is trusted by organizations worldwide, including enterprises, public institutions, and highly regulated industries.\n\n![Screenshot of OpenProject, showing the GitHub tab on a work package](GitHub-tab-new.png)\n\n**OpenProject's key features include:**\n\n* [Project and portfolio management](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)\n* [Agile boards, Kanban, Scrum, SAFe](https://www.openproject.org/collaboration-software-features/agile-project-management/)\n* [Project planning and scheduling with Gantt charts](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)\n* [Product and release planning](https://www.openproject.org/col",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:46:51Z",
+    "homepage": "https://www.openproject.org",
+    "defaultBranch": "dev",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/opf/openproject/2d6b0a3378bd9d9a3e54a157915f80b027b54db2/GitHub-tab-new.png",
+      "creditUrl": "https://github.com/opf/openproject/blob/2d6b0a3378bd9d9a3e54a157915f80b027b54db2/README.md",
+      "creditLabel": "Screenshot · opf/openproject",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:mastodon/mastodon",
+    "name": "mastodon",
+    "title": "Self-hosted microblogging server: run a community timeline, moderate it, and federate",
+    "description": "Self-hosted microblogging server: run a community timeline, moderate it, and federate with other ActivityPub instances.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "mastodon/mastodon",
+    "source": "https://github.com/mastodon/mastodon",
+    "origin": "github",
+    "keywords": [
+      "activity-stream",
+      "activitypub",
+      "docker",
+      "fediverse",
+      "mastodon",
+      "microblog",
+      "social-network",
+      "social-web",
+      "webfinger"
+    ],
+    "possibilities": [
+      "Self-hosted microblogging server: run a community timeline, moderate it, and federate with other ActivityPub instances."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "aa681189f3ef03f319cdb8674c3bdb623f6da4f1",
+      "checkedAt": "2026-12-30T22:41:42.194Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Requirements\n\n- **Ruby** 4.0\n- **PostgreSQL** 14+\n- **Redis** 7.2+\n- **Node.js** 24+\n- **FFmpeg** 5.1+\n\nThis repository includes deployment configurations for **Docker and docker-compose**, as well as for other environments like Heroku and Scalingo. For Helm charts, reference the [mastodon/chart repository](https://github.com/mastodon/chart). A [**standalone** installation guide](https://docs.joinmastodon.org/admin/install/) is available in the main documentation.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:41:39Z",
+    "homepage": "https://joinmastodon.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:plausible/analytics",
+    "name": "analytics",
+    "title": "Simple, cookie-free Google Analytics alternative with a small script; run the",
+    "description": "Simple, cookie-free Google Analytics alternative with a small script; run the Community Edition on your own server.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "plausible/analytics",
+    "source": "https://github.com/plausible/analytics",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "analytics-dashboard",
+      "clickhouse",
+      "elixir",
+      "google-analytics",
+      "marketing",
+      "open-source-analytics",
+      "phoenix",
+      "plausible-analytics",
+      "postgresql",
+      "privacy",
+      "privacy-friendly",
+      "self-hosted",
+      "simple-analytics",
+      "statistics",
+      "tailwindcss",
+      "web-analytics",
+      "website-analytics",
+      "website-stats",
+      "website-tracking"
+    ],
+    "possibilities": [
+      "Simple, cookie-free Google Analytics alternative with a small script; run the Community Edition on your own server."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8868e5f8ad5cc40ff21ea32f204be88ed78316c9",
+      "checkedAt": "2026-12-30T22:41:43.131Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started with Plausible\n\nThe easiest way to get started with Plausible Analytics is with [our official managed service in the cloud](https://plausible.io/register).\n\n- Takes ~2 minutes to set up  \n- Global CDN, high availability, backups and security included  \n- No maintenance required\n\nIn order to be compliant with the GDPR and the Schrems II ruling, all visitor data for our managed service in the cloud is exclusively processed on servers and cloud infrastructure owned and operated by European providers. Your website data never leaves the EU.\n\nOur managed hosting can save a substantial amount of developer time and resources. For most sites this ends up being the best value option and the revenue goes to funding the maintenance and further development of Plausible. So you’ll be supporting open source software and getting a great service!\n\n### Can Plausible be self-hosted?\n\nPlausible is [open source web analytics](https://plausible.io/open-source-website-analytics) and we have a free as in beer and self-hosted solution called [Plausible Community Edition (CE)](https://plausible.io/self-hosted-web-analytics). Here are the differences between Plausible Analytics managed hosting in the cloud and the Plausible CE:\n\n|  | Plausible Analytics Cloud  | Plausible Community Edition |\n| ------------- | ------------- | ------------- |\n| **Infrastructure management** | Easy and convenient. It takes 2 minutes to start counting your stats with a worldwide CDN, high availability, backups, security and maintenance all done for you by us. We manage everything so you don’t have to worry about anything and can focus on your stats. | You do it all yourself. You need to get a server and you need to manage your infrastructure. You are responsible for installation, maintenance, upgra",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T18:20:31Z",
+    "homepage": "https://plausible.io",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:matomo-org/matomo",
+    "name": "matomo",
+    "title": "Full-featured web analytics you host yourself: reports, goals, privacy controls, and",
+    "description": "Full-featured web analytics you host yourself: reports, goals, privacy controls, and on-premise data ownership.",
+    "category": "Run a Project, Business or Site",
+    "categoryIds": [
+      "business"
+    ],
+    "art": "notes",
+    "repo": "matomo-org/matomo",
+    "source": "https://github.com/matomo-org/matomo",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "growth",
+      "hacktoberfest",
+      "intranet",
+      "log",
+      "marketing",
+      "matomo",
+      "mobile",
+      "mysql",
+      "php",
+      "piwik",
+      "privacy",
+      "security",
+      "web-analytics",
+      "website"
+    ],
+    "possibilities": [
+      "Full-featured web analytics you host yourself: reports, goals, privacy controls, and on-premise data ownership."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "27325684f1e741bf8edc0a06e6457659636595a0",
+      "checkedAt": "2026-12-30T22:41:50.267Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Requirements\n\n  * PHP 8.1.0 or greater\n  * MySQL version 8.0 or greater, or MariaDB version 10.6 or greater\n  * PHP extension pdo and pdo_mysql, or the MySQLi extension\n  * Matomo is OS / server independent\n\nSee https://matomo.org/docs/requirements/.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:29:21Z",
+    "homepage": "https://matomo.org/",
+    "defaultBranch": "6.x-dev"
+  },
+  {
+    "id": "github:misskey-dev/misskey",
+    "name": "misskey",
+    "title": "App-like federated social server with reactions, clips, channels, and a rich web UI on",
+    "description": "App-like federated social server with reactions, clips, channels, and a rich web UI on ActivityPub.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "misskey-dev/misskey",
+    "source": "https://github.com/misskey-dev/misskey",
+    "origin": "github",
+    "keywords": [
+      "activitypub",
+      "federation",
+      "fediverse",
+      "microblog",
+      "misskey"
+    ],
+    "possibilities": [
+      "App-like federated social server with reactions, clips, channels, and a rich web UI on ActivityPub."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "abbd96f43145970527e852615cefe9915c2943fa",
+      "checkedAt": "2026-12-30T22:41:51.286Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "COPYING"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n<a href=\"https://misskey-hub.net\">\n\t<img src=\"./assets/title_float.svg\" alt=\"Misskey logo\" style=\"border-radius:50%\" width=\"300\"/>\n</a>\n\n**🌎 **Misskey** is an open source, federated social media platform that's free forever! 🚀**\n\n[Learn more](https://misskey-hub.net/)\n\n---\n\n<a href=\"https://misskey-hub.net/servers/\">\n\t\t<img src=\"https://custom-icon-badges.herokuapp.com/badge/find_an-instance-acea31?logoColor=acea31&style=for-the-badge&logo=misskey&labelColor=363B40\" alt=\"find an instance\"/></a>\n\n<a href=\"https://misskey-hub.net/docs/for-admin/install/guides/\">\n\t\t<img src=\"https://custom-icon-badges.herokuapp.com/badge/create_an-instance-FBD53C?logoColor=FBD53C&style=for-the-badge&logo=server&labelColor=363B40\" alt=\"create an instance\"/></a>\n\n<a href=\"./CONTRIBUTING.md\">\n\t\t<img src=\"https://custom-icon-badges.herokuapp.com/badge/become_a-contributor-A371F7?logoColor=A371F7&style=for-the-badge&logo=git-merge&labelColor=363B40\" alt=\"become a contributor\"/></a>\n\n<a href=\"https://discord.gg/Wp8gVStHW3\">\n\t\t<img src=\"https://custom-icon-badges.herokuapp.com/badge/join_the-community-5865F2?logoColor=5865F2&style=for-the-badge&logo=discord&labelColor=363B40\" alt=\"join the community\"/></a>\n\n<a href=\"https://www.patreon.com/syuilo\">\n\t\t<img src=\"https://custom-icon-badges.herokuapp.com/badge/become_a-patron-F96854?logoColor=F96854&style=for-the-badge&logo=patreon&labelColor=363B40\" alt=\"become a patron\"/></a>\n\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/misskey-dev/misskey)\n\n<a href=\"https://flatt.tech/oss/gmo/trampoline\" target=\"_blank\"><img src=\"https://flatt.tech/assets/images/badges/gmo-oss.svg\" height=\"24px\"/></a>\n\n</div>\n\n## Thanks\n\n<a href=\"https://sentry.io/\"><img src=\"https://github.com/misskey-dev/misskey/assets/4439005/98",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T09:16:22Z",
+    "homepage": "https://misskey-hub.net/",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:bluesky-social/social-app",
+    "name": "social-app",
+    "title": "Official Bluesky client for web, iOS, and Android on the AT Protocol, with custom",
+    "description": "Official Bluesky client for web, iOS, and Android on the AT Protocol, with custom feeds and portable identity.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "bluesky-social/social-app",
+    "source": "https://github.com/bluesky-social/social-app",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Official Bluesky client for web, iOS, and Android on the AT Protocol, with custom feeds and portable identity."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "unknown",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "f48f479098a5b3d0c9d038343a30c838c7feedcd",
+      "checkedAt": "2026-12-30T22:41:52.560Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE.md"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Copyright 2023–2026 Bluesky Social PBC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Bluesky Social App\n\nWelcome friends! This is the codebase for the Bluesky Social app.\n\nGet the app itself:\n\n- **Web: [bsky.app](https://bsky.app)**\n- **iOS: [App Store](https://apps.apple.com/us/app/bluesky-social/id6444370199)**\n- **Android: [Play Store](https://play.google.com/store/apps/details?id=xyz.blueskyweb.app)**\n\n## Development Resources\n\nThis is a [React Native](https://reactnative.dev/) application, written in the TypeScript programming language. It builds on the `atproto` TypeScript packages (like [`@atproto/api`](https://www.npmjs.com/package/@atproto/api)), which are also open source, but in [a different git repository](https://github.com/bluesky-social/atproto).\n\nThere is a small amount of Go language source code (in `./bskyweb/`), for a web service that returns the React Native Web application.\n\nThe [Build Instructions](./docs/build.md) are a good place to get started with the app itself.\n\nThe Authenticated Transfer Protocol (\"AT Protocol\" or \"atproto\") is a decentralized social media protocol. You don't *need* to understand AT Protocol to work with this application, but it can help. Learn more at:\n\n- [Overview and Guides](https://atproto.com/guides/overview)\n- [GitHub Discussions](https://github.com/bluesky-social/atproto/discussions) 👈 Great place to ask questions\n- [Protocol Specifications](https://atproto.com/specs/atp)\n- [Blogpost on self-authenticating data structures](https://bsky.social/about/blog/3-6-2022-a-self-authenticating-social-protocol)\n\nThe Bluesky Social application encompasses a set of schemas and APIs built in the overall AT Protocol framework. The namespace for these \"Lexicons\" is `app.bsky.*`.\n\n## Contributions\n\n> [!NOTE]\n> While we do accept contributions, we prioritize high quality issues and pull requests. Adhering to the bel",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:37:21Z",
+    "homepage": "https://bsky.app",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:pixelfed/pixelfed",
+    "name": "pixelfed",
+    "title": "Federated photo and short-video sharing: Instagram-style feeds, stories, and albums",
+    "description": "Federated photo and short-video sharing: Instagram-style feeds, stories, and albums that talk to the rest of the Fediverse.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "pixelfed/pixelfed",
+    "source": "https://github.com/pixelfed/pixelfed",
+    "origin": "github",
+    "keywords": [
+      "activitypub",
+      "federation",
+      "fediverse",
+      "laravel",
+      "pixelfed",
+      "social-network"
+    ],
+    "possibilities": [
+      "Federated photo and short-video sharing: Instagram-style feeds, stories, and albums that talk to the rest of the Fediverse."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8bd84c43bf3de11b11d7dbad3d2012d4cf5c60c2",
+      "checkedAt": "2026-12-30T22:41:53.531Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Requirements\n\n- **PHP 8.5** recommended. PHP 8.4 is supported until 31 Dec 2026. PHP 8.6 is supported.\n- **MySQL 8+** or **MariaDB 11+**. PostgreSQL 14+ works on a best effort basis. Please report any database regressions.\n- **NodeJS 24+** is required.\n- **FFmpeg 9.0+** is required.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:37:20Z",
+    "homepage": "https://pixelfed.org",
+    "defaultBranch": "dev"
+  },
+  {
+    "id": "github:apache/answer",
+    "name": "answer",
+    "title": "Q&A community software for product forums, help centers, and member knowledge bases",
+    "description": "Q&A community software for product forums, help centers, and member knowledge bases.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "apache/answer",
+    "source": "https://github.com/apache/answer",
+    "origin": "github",
+    "keywords": [
+      "community",
+      "forum",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "q-and-a",
+      "question",
+      "react",
+      "typescript"
+    ],
+    "possibilities": [
+      "Q&A community software for product forums, help centers, and member knowledge bases."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "dc6589fbe1517b69c7624faa92dfa13555aaee41",
+      "checkedAt": "2026-12-30T22:41:54.609Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\n\n### Running with docker\n\n```bash\ndocker run -d -p 9080:80 -v answer-data:/data --name answer apache/answer:2.0.4\n```\n\nFor more information, see [Installation](https://answer.apache.org/docs/installation).\n\n### Plugins\n\nAnswer provides a plugin system for developers to create custom plugins and expand Answer’s features. You can find the [plugin documentation here](https://answer.apache.org/community/plugins).\n\nWe value your feedback and suggestions to improve our documentation. If you have any comments or questions, please feel free to contact us. We’re excited to see what you can create using our plugin system!\n\nYou can also check out the [plugins here](https://answer.apache.org/plugins).\n\n### Personal access tokens\n\nAdministrators can enable **Personal access tokens** under **Admin → Security**. Users can create scoped, expiring tokens from **Settings → Personal access tokens** to use existing REST endpoints as their own account.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T03:21:28Z",
+    "homepage": "https://answer.apache.org",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/apache/answer/dc6589fbe1517b69c7624faa92dfa13555aaee41/docs/img/screenshot.png",
+      "creditUrl": "https://github.com/apache/answer/blob/dc6589fbe1517b69c7624faa92dfa13555aaee41/README.md",
+      "creditLabel": "Screenshot · apache/answer",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:phpbb/phpbb",
+    "name": "phpbb",
+    "title": "Classic PHP bulletin board: forums, user groups, moderation, and a full membership",
+    "description": "Classic PHP bulletin board: forums, user groups, moderation, and a full membership community site.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "phpbb/phpbb",
+    "source": "https://github.com/phpbb/phpbb",
+    "origin": "github",
+    "keywords": [
+      "bulletin-board",
+      "forum",
+      "hacktoberfest",
+      "php",
+      "phpbb"
+    ],
+    "possibilities": [
+      "Classic PHP bulletin board: forums, user groups, moderation, and a full membership community site."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "15ea9e01ce979e347d07964747e285d081682024",
+      "checkedAt": "2026-12-30T22:41:55.560Z",
+      "license": "GPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n                          675 Mass Ave, Cambridge, MA 02139, USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[<img src=\"phpBB/styles/all/imgs/svg/phpbb_logo_large_cosmic.svg\" alt=\"phpBB\" style=\"max-width:40%\" width=\"400\">](https://www.phpbb.com)\n\nphpBB is a free open-source bulletin board written in PHP.\n\n## 🧑🏻‍🤝🏻🧑🏽 Community\n\nGet your copy of phpBB, find support and lots more on [phpBB.com](https://www.phpbb.com). Discuss the development on [area51](https://area51.phpbb.com/phpBB/index.php).\n\n## 👨‍💻 Contribute\n\n1. [Create an account on phpBB.com](https://www.phpbb.com/community/ucp.php?mode=register)\n2. [Create a ticket (unless there already is one)](https://tracker.phpbb.com/secure/CreateIssue!default.jspa)\n3. Read our [Coding guidelines](https://area51.phpbb.com/docs/dev/development/coding_guidelines.html) and [Git Contribution Guidelines](https://area51.phpbb.com/docs/dev/development/git.html)\n4. Send us a pull request\n\n### 🏗️ Setting up a development build of phpBB\n\nTo run an installation from the repo (and not from a pre-built package) on a local server, run the following commands:\n\n- Fork phpbb/phpbb to your GitHub account, then create a local clone of it:\n  ```\n  git clone https://github.com/your_github_name/phpbb.git\n  ```\n- Install phpBB's dependencies (from the root of your phpbb repo):\n  ```\n  cd phpBB\n  php ../composer install\n  ```\n\nAlternatively, you can read:\n\n* Our [Vagrant documentation](phpBB/docs/vagrant.md) to find out how to use Vagrant to develop and contribute to phpBB.\n* Our [GitHub Codespaces documentation](phpBB/docs/codespaces.md) to learn about phpBB's cloud-based development environment.\n\n## 📓 Documentation\n\nphpBB's [Development Documentation](https://area51.phpbb.com/docs/dev/index.html) contains all the information you'll need to learn about developing for phpBB's core, extensions and automated testing.\n\n## 🔬 Automated Testing\n\nWe hav",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:51:55Z",
+    "homepage": "https://www.phpbb.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:nodebb/nodebb",
+    "name": "NodeBB",
+    "title": "Real-time Node.js forum with live thread updates, plugins, and a modern membership",
+    "description": "Real-time Node.js forum with live thread updates, plugins, and a modern membership community UI.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "NodeBB/NodeBB",
+    "source": "https://github.com/NodeBB/NodeBB",
+    "origin": "github",
+    "keywords": [
+      "community",
+      "forum",
+      "javascript",
+      "mongodb",
+      "node",
+      "nodebb",
+      "nodejs",
+      "postgresql",
+      "redis",
+      "socket-io",
+      "websockets"
+    ],
+    "possibilities": [
+      "Real-time Node.js forum with live thread updates, plugins, and a modern membership community UI."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "cecfd06aa34266d36735f6937b8e5af7582d702b",
+      "checkedAt": "2026-12-30T22:41:56.601Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Requirements\n\nNodeBB requires the following software to be installed:\n\n* A version of Node.js at least 22 or greater ([installation/upgrade instructions](https://github.com/nodesource/distributions))\n* MongoDB, version 5 or greater **or** Redis, version 7.2 or greater\n* If you are using [clustering](https://docs.nodebb.org/configuring/scaling/) you need Redis installed and configured.\n* nginx, version 1.3.13 or greater (**only if** intending to use nginx to proxy requests to a NodeBB)\n*  (Optional) [Docker](https://docs.docker.com/get-docker/) for container-based setup\n\n> Installation steps vary by operating system. Please follow the official documentation links above.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:02:36Z",
+    "homepage": "https://nodebb.org",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/923011/228570420-2a4db745-b20d-474a-a571-1b59259508ef.png",
+      "creditUrl": "https://github.com/NodeBB/NodeBB/blob/cecfd06aa34266d36735f6937b8e5af7582d702b/README.md",
+      "creditLabel": "Screenshot · NodeBB/NodeBB",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:element-hq/element-web",
+    "name": "element-web",
+    "title": "Full Matrix client for group chat, rooms, voice, and video on a homeserver you or a",
+    "description": "Full Matrix client for group chat, rooms, voice, and video on a homeserver you or a community control.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "element-hq/element-web",
+    "source": "https://github.com/element-hq/element-web",
+    "origin": "github",
+    "keywords": [
+      "hacktoberfest",
+      "matrix"
+    ],
+    "possibilities": [
+      "Full Matrix client for group chat, rooms, voice, and video on a homeserver you or a community control."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "483f34012c0506e551b944bea85fb8b6656fe015",
+      "checkedAt": "2026-12-30T22:41:57.563Z",
+      "license": null,
+      "licensePath": "LICENSE-AGPL-3.0",
+      "additionalLicensePaths": [
+        "LICENSE-COMMERCIAL",
+        "LICENSE-GPL-3.0"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n                            Preamble\n\nThe GNU",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Getting Started\n\nThe easiest way to test Element is to just use the hosted copy at <https://app.element.io>.\nThe `develop` branch is continuously deployed to <https://develop.element.io>\nfor those who like living dangerously.\n\nTo host your own instance of Element see [Installing Element Web](docs/install.md).\n\nTo install Element as a desktop application, see [Running as a desktop app](#running-as-a-desktop-app) below.\n\n---\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:53:45Z",
+    "homepage": "https://element.io",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:stoatchat/stoatchat",
+    "name": "stoatchat",
+    "title": "Self-hostable Discord-style chat (formerly Revolt): servers, channels, roles, files,",
+    "description": "Self-hostable Discord-style chat (formerly Revolt): servers, channels, roles, files, and voice.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "stoatchat/stoatchat",
+    "source": "https://github.com/stoatchat/stoatchat",
+    "origin": "github",
+    "keywords": [
+      "api",
+      "mongodb",
+      "redis",
+      "revolt",
+      "revolt-chat",
+      "revoltchat",
+      "rust",
+      "stoat",
+      "stoat-chat",
+      "stoatchat"
+    ],
+    "possibilities": [
+      "Self-hostable Discord-style chat (formerly Revolt): servers, channels, roles, files, and voice."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "874fbe60e5ba1a69a64e119a82e517dc590a09c1",
+      "checkedAt": "2026-12-30T22:41:58.529Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n<h1>\n  Stoat Backend\n  \n  [![Stars](https://img.shields.io/github/stars/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/stargazers)\n  [![Forks](https://img.shields.io/github/forks/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/network/members)\n  [![Pull Requests](https://img.shields.io/github/issues-pr/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/pulls)\n  [![Issues](https://img.shields.io/github/issues/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/issues)\n  [![Contributors](https://img.shields.io/github/contributors/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/graphs/contributors)\n  [![License](https://img.shields.io/github/license/stoatchat/stoatchat?style=flat-square&logoColor=white)](https://github.com/stoatchat/stoatchat/blob/main/LICENSE)\n</h1>\nThe services and libraries that power the Stoat service.<br/>\n<br/>\n\n| Crate              | Path                                               | Description                         |                                                                                                                                                                                                                                                                                                           |\n| ------------------ | -------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T22:54:46Z",
+    "homepage": "https://developers.revolt.chat/api/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:lemmynet/lemmy",
+    "name": "lemmy",
+    "title": "Federated link aggregator and discussion boards: communities, votes, and threads that",
+    "description": "Federated link aggregator and discussion boards: communities, votes, and threads that federate like Reddit on ActivityPub.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "LemmyNet/lemmy",
+    "source": "https://github.com/LemmyNet/lemmy",
+    "origin": "github",
+    "keywords": [
+      "activitypub",
+      "chat",
+      "fediverse",
+      "lemmy",
+      "link-aggregator",
+      "reddit",
+      "rust"
+    ],
+    "possibilities": [
+      "Federated link aggregator and discussion boards: communities, votes, and threads that federate like Reddit on ActivityPub."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "367901fb922ecde0a38dfafa8b8e3655feed2506",
+      "checkedAt": "2026-12-30T22:41:59.537Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n- [Lemmy Administration Docs](https://join-lemmy.org/docs/administration/administration.html)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T19:50:00Z",
+    "homepage": "https://join-lemmy.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:mumble-voip/mumble",
+    "name": "mumble",
+    "title": "Low-latency voice chat client and server for game groups, clubs, and always-on talk",
+    "description": "Low-latency voice chat client and server for game groups, clubs, and always-on talk channels.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "mumble-voip/mumble",
+    "source": "https://github.com/mumble-voip/mumble",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "client",
+      "cmake",
+      "cross-platform",
+      "gaming",
+      "hacktoberfest",
+      "linux",
+      "macos",
+      "open-source",
+      "quality-voice-chat",
+      "server",
+      "voicechat",
+      "voip",
+      "windows"
+    ],
+    "possibilities": [
+      "Low-latency voice chat client and server for game groups, clubs, and always-on talk channels."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "unknown",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "d559a302daa21c3ad8f33097c7ba38861a69cc68",
+      "checkedAt": "2026-12-30T22:42:00.514Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright (C) The Mumble Developers\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n- Redistributions of source code must retain the above copyright notice,\n  this list of conditions and the following",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Mumble screenshot](screenshots/Mumble.png)\n\n# Mumble - Open Source voice-chat software\n\n[![https://www.mumble.info](https://img.shields.io/badge/Website-https%3A%2F%2Fwww.mumble.info-blue?style=for-the-badge)](https://www.mumble.info)\n\n[![#mumble:matrix.org](https://img.shields.io/matrix/mumble:matrix.org?label=%23mumble:matrix.org&style=for-the-badge)](https://matrix.to/#/#mumble:matrix.org)\n\n[![Codacy](https://img.shields.io/codacy/grade/262a5e20c83a40599050e22e700d8a3e?label=Codacy&style=for-the-badge)](https://app.codacy.com/manual/mumble-voip/mumble)\n[![Azure](https://img.shields.io/azure-devops/build/Mumble-VoIP/c819eb06-7b22-4ef3-bbcd-860094454eb3/1?label=Azure&style=for-the-badge)](https://dev.azure.com/Mumble-VoIP/Mumble)\n[![Cirrus CI](https://img.shields.io/cirrus/github/mumble-voip/mumble?label=Cirrus%20CI&style=for-the-badge)](https://cirrus-ci.com/github/mumble-voip/mumble)\n[![Travis CI](https://img.shields.io/travis/com/mumble-voip/mumble?label=Travis%20CI&style=for-the-badge)](https://travis-ci.com/mumble-voip/mumble)\n\nMumble is an Open Source, low-latency and high-quality voice-chat program\nwritten on top of Qt and Opus.\n\nThere are two modules in Mumble; the client (mumble) and the server (mumble-server formerly known as murmur).\nThe client works on Windows, Linux, FreeBSD, OpenBSD, and macOS,\nwhile the server should work on anything Qt can be installed on.\n\nThe documentation of the project can be found on [the website](https://www.mumble.info/documentation/).\n\n\n## Contributing\n\nWe always welcome contributions to the project. If you have some code that you would like to contribute, please go ahead and create a PR. While doing so,\nplease try to make sure that you follow our [commit guidelines](COMMIT_GUIDELINES.md).\n\nIf you are new to the Mumble project",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:05:14Z",
+    "homepage": "https://www.mumble.info",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/mumble-voip/mumble/d559a302daa21c3ad8f33097c7ba38861a69cc68/screenshots/Mumble.png",
+      "creditUrl": "https://github.com/mumble-voip/mumble/blob/d559a302daa21c3ad8f33097c7ba38861a69cc68/README.md",
+      "creditLabel": "Screenshot · mumble-voip/mumble",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:pentacent/keila",
+    "name": "keila",
+    "title": "Self-hosted newsletter tool: signup forms, campaigns, segmentation, and sending",
+    "description": "Self-hosted newsletter tool: signup forms, campaigns, segmentation, and sending through your own SMTP.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "pentacent/keila",
+    "source": "https://github.com/pentacent/keila",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Self-hosted newsletter tool: signup forms, campaigns, segmentation, and sending through your own SMTP."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ceedf2a629fd0fdef1ba67b65e80ac06125403c0",
+      "checkedAt": "2026-12-30T22:42:01.542Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "### GNU AFFERO GENERAL PUBLIC LICENSE\n\nVersion 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc.\n<https://fsf.org/>\n\nEveryone is permitted to copy and distribute verbatim copies of this\nlicense document, but changing it is not allowed.\n\n### Preamble\n\nThe GNU Affero General Public License is a free,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/pentacent/keila/ci.yml?label=build&style=flat-square&branch=main)\n[![Docker Image Version (latest semver)](https://img.shields.io/docker/v/pentacent/keila?color=blue&label=docker%20image&style=flat-square)](https://hub.docker.com/r/pentacent/keila/tags)\n[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/pentacent/keila?label=latest%20version&style=flat-square)](https://github.com/pentacent/keila/releases)\n[![GitHub Sponsors](https://img.shields.io/github/sponsors/pentacent?color=ff69b4)](https://github.com/sponsors/pentacent)\n\n<a href=\"https://fosstodon.org/@keila\" title=\"Folow Keila on Mastodon\" rel=\"me\"><img src=\"https://img.shields.io/mastodon/follow/109370923780670804?domain=https%3A%2F%2Ffosstodon.org&label=Follow&style=flat-square&logo=mastodon&color=blue&logoColor=white\"></a>\n<a href=\"https://bsky.app/profile/pentacent.bsky.social\" title=\"Folow the development of Keila on Bluesky\"><img src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpublic.api.bsky.app%2Fxrpc%2Fapp.bsky.actor.getProfile%2F%3Factor%3Dpentacent.bsky.social&query=%24.followersCount&style=flat-square&logo=bluesky&logoColor=white&label=Bluesky\"></a>\n\n\n# ![The Keila logo is a stylized elephant](.github/assets/logo.svg) Keila - An Open Source Newsletter Tool\n\nKeila is an Open Source alternative to newsletter tools like Mailchimp or\nSendinblue.\n\nWith Keila you can easily send out newsletter campaigns and create sign-up\nforms.\n\nFor smaller newsletters, you can use your own email inbox to send out campaigns.\nFor larger newsletter projects, AhaSend, Mailgun, Postmark, Sendgrid, and AWS SES are supported in\naddition to SMTP.\n\n![Screenshot of the Keila campaign editor showing the WYSIWYG ed",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-18T13:53:24Z",
+    "homepage": "https://keila.io",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:writefreely/writefreely",
+    "name": "writefreely",
+    "title": "Minimalist Markdown blogging: a single blog or a whole writing community that",
+    "description": "Minimalist Markdown blogging: a single blog or a whole writing community that federates via ActivityPub.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "writefreely/writefreely",
+    "source": "https://github.com/writefreely/writefreely",
+    "origin": "github",
+    "keywords": [
+      "activitypub",
+      "blogging",
+      "federation",
+      "go",
+      "markdown",
+      "publishing",
+      "web-application",
+      "writefreely",
+      "writers",
+      "writing"
+    ],
+    "possibilities": [
+      "Minimalist Markdown blogging: a single blog or a whole writing community that federates via ActivityPub."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "985c07d460eee6cd814d11c6fc55a01316a69e6b",
+      "checkedAt": "2026-12-30T22:42:02.577Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\n\nWriteFreely deploys as a static binary on any platform and architecture that Go supports. Just use our built-in SQLite support, or add a MySQL or MariaDB database, and you'll be up and running!\n\nFor common platforms, start with our [pre-built binaries](https://github.com/writefreely/writefreely/releases/) and head over to our [installation guide](https://writefreely.org/start) to get started.\n\n### Packages\n\nYou can also find WriteFreely in these package repositories, thanks to our wonderful community!\n\n* [Arch User Repository](https://aur.archlinux.org/packages/writefreely/)\n* [Nanos Repository](https://repo.ops.city/v2/packages/eyberg/writefreely/show)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T22:41:46Z",
+    "homepage": "https://writefreely.org",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:thelounge/thelounge",
+    "name": "thelounge",
+    "title": "Self-hosted web IRC client that stays connected, with a modern UI for persistent chat",
+    "description": "Self-hosted web IRC client that stays connected, with a modern UI for persistent chat communities.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "thelounge/thelounge",
+    "source": "https://github.com/thelounge/thelounge",
+    "origin": "github",
+    "keywords": [
+      "chat",
+      "irc",
+      "irc-client",
+      "ircv3",
+      "javascript",
+      "nodejs",
+      "thelounge",
+      "vuejs",
+      "web"
+    ],
+    "possibilities": [
+      "Self-hosted web IRC client that stays connected, with a modern UI for persistent chat communities."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "server",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "70db8bcb6faf98e9c2a09018e26c28ae3eaa0b09",
+      "checkedAt": "2026-12-30T22:42:03.379Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2016 All contributors to The Lounge\nCopyright (c) 2014 Mattias Erming and contributors, as part of Shout.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software witho",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation and usage\n\nThe Lounge requires latest [Node.js](https://nodejs.org/) LTS version or more recent.\nThe [Yarn package manager](https://yarnpkg.com/) is also recommended.\nIf you want to install with npm, `--unsafe-perm` is required for a correct install.\n\n### Running stable releases\n\nPlease refer to the [install and upgrade documentation on our website](https://thelounge.chat/docs/install-and-upgrade) for all available installation methods.\n\n### Running from source\n\nThe following commands install and run the development version of The Lounge:\n\n```sh\ngit clone https://github.com/thelounge/thelounge.git\ncd thelounge\nyarn install\nNODE_ENV=production yarn build\nyarn start\n```\n\nWhen installed like this, `thelounge` executable is not created. Use `node index <command>` to run commands.\n\n⚠️ While it is the most recent codebase, this is not production-ready! Run at\nyour own risk. It is also not recommended to run this as root.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T11:15:53Z",
+    "homepage": "https://thelounge.chat",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:bigbluebutton/bigbluebutton",
+    "name": "bigbluebutton",
+    "title": "Self-hosted web conferencing with audio, video, slides, whiteboard, chat, breakout",
+    "description": "Self-hosted web conferencing with audio, video, slides, whiteboard, chat, breakout rooms, and polling.",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "bigbluebutton/bigbluebutton",
+    "source": "https://github.com/bigbluebutton/bigbluebutton",
+    "origin": "github",
+    "keywords": [
+      "bigbluebutton",
+      "collaboration",
+      "conferencing",
+      "video",
+      "video-conferencing",
+      "webrtc"
+    ],
+    "possibilities": [
+      "Self-hosted web conferencing with audio, video, slides, whiteboard, chat, breakout rooms, and polling."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "LGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "82bab7da2215a3edeed2b51465bf57a7cd19cb03",
+      "checkedAt": "2026-12-30T22:42:04.478Z",
+      "license": "LGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Publ",
+      "readmePath": "README.md",
+      "readmeExcerpt": "BigBlueButton\n=============\nBigBlueButton is an open-source virtual classroom designed to help teachers teach and learners learn.  \n\nBigBlueButton supports real-time sharing of audio, video, slides (with whiteboard annotations), chat, and the screen.  Instructors can engage remote students with polling, emojis, multi-user whiteboards, shared notes, and breakout rooms.  During the session, BigBlueButton generates analytics that are visible to moderators in the Learning Analytics Dashboard.\n\nPresenters can record and playback content for later sharing with others.\n\nWe designed BigBlueButton for online learning, it can be used for many other applications as well.  The educational use cases for BigBlueButton are\n\n  * Online tutoring (one-to-one)\n  * Flipped classrooms (recording content ahead of your session)\n  * Group collaboration (many-to-many)\n  * Online classes (one-to-many)\n\nThe latest version is BigBlueButton 4.0.  You can install BigBlueButton it on Ubuntu 24.04 using [bbb-install.sh](https://github.com/bigbluebutton/bbb-install) within 30 minutes (or your money back 😉).\n\nFor full technical documentation of BigBlueButton -- including architecture, features, API, and GreenLight (the default front-end) -- see [https://docs.bigbluebutton.org/](https://docs.bigbluebutton.org/).\n\nBigBlueButton and the BigBlueButton Logo are trademarks of [BigBlueButton Inc](https://bigbluebutton.org).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T12:07:01Z",
+    "homepage": "https://bigbluebutton.org",
+    "defaultBranch": "v4.0.x-develop"
+  },
+  {
+    "id": "github:ad-aures/castopod",
+    "name": "castopod",
+    "title": "Self-hosted podcast platform for publishing episodes, feeds, and audience interaction",
+    "description": "Self-hosted podcast platform for publishing episodes, feeds, and audience interaction (GitHub mirror of Codeberg).",
+    "category": "Communities & Communication",
+    "categoryIds": [
+      "community"
+    ],
+    "art": "notes",
+    "repo": "ad-aures/castopod",
+    "source": "https://github.com/ad-aures/castopod",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "castopod",
+      "codeigniter4",
+      "hosting",
+      "podcasters",
+      "podcasting20",
+      "podcasts",
+      "self-hosted"
+    ],
+    "possibilities": [
+      "Self-hosted podcast platform for publishing episodes, feeds, and audience interaction (GitHub mirror of Codeberg)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "88e613d1ddd49b628f723ae4ecce08b08a795b3c",
+      "checkedAt": "2026-12-30T22:42:05.455Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# GNU Affero General Public License\n\n_Version 3, 19 November 2007_ _Copyright © 2007 Free Software Foundation, Inc.\n&lt;<http://fsf.org/>&gt;_\n\nEveryone is permitted to copy and distribute verbatim copies of this license\ndocument, but changing it is not allowed.\n\n## Preamble\n\nThe GNU Affero General Public License is a",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started\n\nCastopod comes pre-packaged with all the required static assets and\ndependencies. You can download and install it by checking out the\n[getting started page](https://castopod.org/getting-started/)!\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T19:40:34Z",
+    "homepage": "https://castopod.org",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:dominikscholz/open-bot-avatar",
+    "name": "open-bot-avatar",
+    "title": "A JSON spec plus renderer for interactive, animated bot/agent avatars people can drop",
+    "description": "A JSON spec plus renderer for interactive, animated bot/agent avatars people can drop into sites and plugins.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "DominikScholz/open-bot-avatar",
+    "source": "https://github.com/DominikScholz/open-bot-avatar",
+    "origin": "github",
+    "keywords": [
+      "agents",
+      "animation",
+      "avatar",
+      "bot",
+      "json",
+      "svg"
+    ],
+    "possibilities": [
+      "A JSON spec plus renderer for interactive, animated bot/agent avatars people can drop into sites and plugins."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e10afe49d46da8ffcc6545f5d6e8ba1de4ea8c5d",
+      "checkedAt": "2026-12-30T22:42:06.406Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Dominik Scholz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install\n\n```sh\npnpm add open-bot-avatar\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-26T11:18:32Z",
+    "homepage": "https://dominikscholz.github.io/open-bot-avatar/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:ffd8/p5live",
+    "name": "P5LIVE",
+    "title": "A collaborative p5.js live-coding VJ environment in the browser: sketches compile as",
+    "description": "A collaborative p5.js live-coding VJ environment in the browser: sketches compile as you type, with local save and optional sharing.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "ffd8/P5LIVE",
+    "source": "https://github.com/ffd8/P5LIVE",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A collaborative p5.js live-coding VJ environment in the browser: sketches compile as you type, with local save and optional sharing."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "eccc563eb4b992c5ac8be6474999dff756ceb2d1",
+      "checkedAt": "2026-12-30T22:42:07.078Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## GETTING STARTED\n### LIVE-CODE IN 3... 2... 1...  \n<img src=\"includes/images/menu-sketches-new-7.png\" width=\"220px\">  \n\n- <img class=\"svg\" src=\"includes/icons/file-plus.svg\" height=\"12px\"> Create New Sketch or `CTRL + N` and start coding!  \n- Live-coding active by default, `CTRL + ENTER` to force recompile.  \n- Sketches are auto-saved to localStorage + IndexDB on every keystroke.  \n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-10T21:36:50Z",
+    "homepage": "https://p5live.org",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/ffd8/P5LIVE/eccc563eb4b992c5ac8be6474999dff756ceb2d1/includes/images/menu-cocoding-syncdata-window-2.png",
+      "creditUrl": "https://github.com/ffd8/P5LIVE/blob/eccc563eb4b992c5ac8be6474999dff756ceb2d1/README.md",
+      "creditLabel": "Screenshot · ffd8/P5LIVE",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:openrndr/openrndr",
+    "name": "openrndr",
+    "title": "A Kotlin/JVM library for real-time and interactive graphics, shaders, and",
+    "description": "A Kotlin/JVM library for real-time and interactive graphics, shaders, and installation-scale creative coding.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "openrndr/openrndr",
+    "source": "https://github.com/openrndr/openrndr",
+    "origin": "github",
+    "keywords": [
+      "creative-coding",
+      "graphics",
+      "jvm",
+      "kotlin",
+      "shaders",
+      "webgl"
+    ],
+    "possibilities": [
+      "A Kotlin/JVM library for real-time and interactive graphics, shaders, and installation-scale creative coding."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a2c641846590f647e045167f588da7d09cddd24e",
+      "checkedAt": "2026-12-30T22:42:07.860Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright (c) 2018, Edwin Jakobs, RNDR\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the follow",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installing OPENRNDR as Maven artifacts\n\nIn order to use the OPENRNDR build from your applications one has to install OPENRNDR's Maven artifacts in the local Maven repository.\n\n```sh\n./gradlew publishToMavenLocal snapshot\n```\n\nA more detailed walk-through of building, publishing to Maven local and contributing can be found in the [wiki](https://github.com/openrndr/openrndr/wiki/Building-OPENRNDR-and-ORX).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T14:20:25Z",
+    "homepage": "http://openrndr.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:processing/processing4",
+    "name": "processing4",
+    "title": "The Processing sketchbook and Java-based language for drawing, animation, and",
+    "description": "The Processing sketchbook and Java-based language for drawing, animation, and interactive pieces, with the PDE editor and core library.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "processing/processing4",
+    "source": "https://github.com/processing/processing4",
+    "origin": "github",
+    "keywords": [
+      "art",
+      "creative-coding",
+      "design",
+      "education",
+      "generative-art",
+      "generative-design",
+      "java",
+      "learning",
+      "processing"
+    ],
+    "possibilities": [
+      "The Processing sketchbook and Java-based language for drawing, animation, and interactive pieces, with the PDE editor and core library."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "60b5ec530ead2ea63bcfb7b3ca67ef46a2c7f65d",
+      "checkedAt": "2026-12-30T22:42:08.844Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Introduction\n====================================================================================================\nWe use GPL v2 for the parts of the project that we've developed ourselves.\nFor the 'core' library, it's LGPL, for everything else, it's GPL.\n\nOver the course of many years of development, files being moved",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!-- Uncomment the shield below once the repo is made public -->\n<!-- [![All Contributors](https://img.shields.io/github/all-contributors/processing/processing4?color=ee8449)](#contributors) -->\n\n> [!NOTE]\n> **Processing 5.0 development is underway on `main`.**\n>\n> - **New features and 5.0 work:** Open pull requests against `main`.\n> - **Bug fixes for Processing 4:** Open pull requests against the [`4.x`](https://github.com/processing/processing4/tree/4.x) branch. \n>\n> Not sure which branch to use? Ask in the issue thread or on [Discord](https://discord.processing.org) in #devs-chat.\n\n<img alt=\"Processing Logo\" src=\"https://processing.org/favicon.svg\" width=\"250\">\n\nProcessing is a flexible software sketchbook and a programming language designed for learning how to code.\n\nThis repository contains the source code for the [Processing](https://processing.org/) project for people who want to help improve the code.\n\nWe welcome new contributors! Join us on the [Discord Server](https://discord.processing.org), and see the [Contributor Guide](CONTRIBUTING.md) for guidelines and tips on getting started.\n\n## Acknowledgement\nProcessing was initiated in 2001 by Ben Fry and Casey Reas, who led the development and maintenance of the project until 2023. We are grateful for their vision and dedication to the project. Processing is also indebted to over two decades of contributions from the broader Processing community.\n\n## Using Processing\n\nIf you're interested in *using* Processing, head over to the [download page](https://processing.org/download), or read more about the project on the [Processing website](https://processing.org/). There are also several [tutorials](https://processing.org/tutorials) that provide a helpful introduction. They are complemented by hundreds of examples that",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-15T16:59:09Z",
+    "homepage": "https://processing.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:sonic-pi-net/sonic-pi",
+    "name": "sonic-pi",
+    "title": "Live-coding musical instrument and teaching environment: write code, hear synths and",
+    "description": "Live-coding musical instrument and teaching environment: write code, hear synths and samples in real time.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "sonic-pi-net/sonic-pi",
+    "source": "https://github.com/sonic-pi-net/sonic-pi",
+    "origin": "github",
+    "keywords": [
+      "art",
+      "audio",
+      "education",
+      "instrument",
+      "live-coding",
+      "livecoding",
+      "music",
+      "schools",
+      "sonic-pi",
+      "synthesis",
+      "synthesizer"
+    ],
+    "possibilities": [
+      "Live-coding musical instrument and teaching environment: write code, hear synths and samples in real time."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9b639d4e282561e42375a5529d0459a680eb97f5",
+      "checkedAt": "2026-12-30T22:42:09.702Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "additionalLicensePaths": [
+        "COPYING"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "readmePath": "README.md",
+      "readmeExcerpt": "                                           ╘\n                                    ─       ╛▒╛\n                                     ▐╫       ▄█├\n                              ─╟╛      █▄      ╪▓▀\n                    ╓┤┤┤┤┤┤┤┤┤  ╩▌      ██      ▀▓▌\n                     ▐▒   ╬▒     ╟▓╘    ─▓█      ▓▓├\n                     ▒╫   ▒╪      ▓█     ▓▓─     ▓▓▄\n                    ╒▒─  │▒       ▓█     ▓▓     ─▓▓─\n                    ╬▒   ▄▒ ╒    ╪▓═    ╬▓╬     ▌▓▄\n                    ╥╒   ╦╥     ╕█╒    ╙▓▐     ▄▓╫\n                               ▐╩     ▒▒      ▀▀\n                                    ╒╪      ▐▄\n\n                 _____             __        ____  __\n                / ___/____  ____  /_/____   / __ \\/_/\n                \\__ \\/ __ \\/ __ \\/ / ___/  / /_/ / /\n               ___/ / /_/ / / / / / /__   / ____/ /\n              /____/\\____/_/ /_/_/\\___/  /_/   /_/\n\n\n## Code. Music. Live.\n\nSonic Pi is a *new kind of musical instrument*. Instead of strumming\nstrings or whacking things with sticks - you write code - **live**.\n\nSonic Pi has been designed with the aim to find a harmonious balance\nbetween three core principles:\n\n* **Simple** enough for the 10 year old within you\n* **Joyful** enough for you to lose yourself through play\n* **Powerful** enough for your own expressions\n\nSonic Pi is a complete open source programming environment originally\ndesigned to explore and *teach programming concepts* within schools through\nthe process of creating *new sounds*.\n\nIn addition to being an engaging education resource it has evolved into\nan *extremely powerful* and performance-ready *live coding instrument* suitable\nfor professional artists and DJs.\n\nWhilst Education is a core focus it now sits at the intersection\nbetween three core domains:\n\n* **Art** - providing the means to express y",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T22:03:25Z",
+    "homepage": "https://sonic-pi.net",
+    "defaultBranch": "dev"
+  },
+  {
+    "id": "github:openframeworks/openframeworks",
+    "name": "openFrameworks",
+    "title": "A C++ toolkit for real-time graphics, cameras, audio, and hardware I/O used for",
+    "description": "A C++ toolkit for real-time graphics, cameras, audio, and hardware I/O used for generative work and gallery-scale installations.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "openframeworks/openFrameworks",
+    "source": "https://github.com/openframeworks/openFrameworks",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "audio",
+      "computer-vision",
+      "creative-coding",
+      "emscripten",
+      "graphics",
+      "ios",
+      "linux",
+      "opencv",
+      "openframeworks",
+      "opengl",
+      "osx",
+      "raspberry-pi",
+      "video",
+      "windows"
+    ],
+    "possibilities": [
+      "A C++ toolkit for real-time graphics, cameras, audio, and hardware I/O used for generative work and gallery-scale installations."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a17d46876eca615cce476ebea28a8d098fa30a47",
+      "checkedAt": "2026-12-30T22:42:10.626Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "**openFrameworks** is distributed under the [MIT License](https://en.wikipedia.org/wiki/MIT_License). This gives everyone the freedoms to use openFrameworks in any context: commercial or non-commercial, public or private, open or closed source.\n\n---\n\nCopyright (c) 2025 - openFrameworks Community\n\nPermission is hereby g",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[openFrameworks](http://openframeworks.cc/)\n================\n\nopenFrameworks is a C++ toolkit for creative coding.  If you are new to OF, welcome!\n\n- [Grab the Nightly Release (to avoid submodule cloning)](https://github.com/openframeworks/openFrameworks/releases)\n- [Setup guides for different Platforms](https://openframeworks.cc/download/)\n- [Join Our Slack](https://join.slack.com/t/openframeworks/shared_invite/zt-1r2brqms0-dZMMFZgZhFTgomjJ0vlCjA)\n- [Discuss on the Forum](https://forum.openframeworks.cc) \n- [Follow OF on Mastodon](https://fosstodon.org/@openframeworks)\n\n## Build status\n\n* The **master** branch contains the newest, most recently updated code. This code is packaged and available for download in the \"Nightly Builds\" section of [openframeworks.cc/download](https://openframeworks.cc/download/).\n* The **stable** branch contains the code corresponding to the last stable openFrameworks release. This stable code is packaged and available for download at [openframeworks.cc/download](https://openframeworks.cc/download/).\n\nPlatform                     | Master branch  | Stable branch\n-----------------------------|:---------|:---------\nWindows MSYS2        | [![Build status](https://github.com/openframeworks/openFrameworks/workflows/build-msys2/badge.svg)](https://github.com/openframeworks/openFrameworks/actions) | [![Build status](https://github.com/openframeworks/openFrameworks/workflows/build-msys2/badge.svg?branch=stable)](https://github.com/openframeworks/openFrameworks/actions)\nWindows Visual Studio  | [![Build status](https://github.com/openframeworks/openFrameworks/workflows/build-vs/badge.svg)](https://github.com/openframeworks/openFrameworks/actions) | [![Build status](https://github.com/openframeworks/openFrameworks/workflows/build-vs/badge.svg?branch=st",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T07:00:52Z",
+    "homepage": "http://openframeworks.cc",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Windows",
+      "Linux",
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:adryd325/oneko.js",
+    "name": "oneko.js",
+    "title": "A tiny script that puts the classic pixel cat on a page so it chases the cursor—Neko,",
+    "description": "A tiny script that puts the classic pixel cat on a page so it chases the cursor—Neko, revived for the web.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "adryd325/oneko.js",
+    "source": "https://github.com/adryd325/oneko.js",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A tiny script that puts the classic pixel cat on a page so it chases the cursor—Neko, revived for the web."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d41f4e5101a0d8aacb6f0f26847ce3c235383a14",
+      "checkedAt": "2026-12-30T22:42:12.630Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright © 2022 adryd\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, an",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# oneko.js\n\nA hacky script I wrote to put a cat on my site.\n\nThe default image is `oneko.gif` in the same directory as the script. This can be changed by adding `data-cat=\"yourimage.png\"` to your `<script>` tag.\n\ndemo: https://adryd.com\n\nThis script is meant to be simple so that it can easily be extended upon. Pull requests adding features not seen in the [original neko program \n](https://en.wikipedia.org/wiki/Neko_(software)) will probably not be merged.\n\nimplemented in a few different places\n  - Userscript: https://openuserjs.org/scripts/sjehuda/Oneko_WebMate\n  - Vencord: https://vencord.dev/plugins/oneko\n  - Spicetify: https://github.com/kyrie25/spicetify-oneko\n\nfeature forks\n - Pet the cat: https://github.com/tylxr59/oneko.js/tree/main\n - Move the cat using scroll wheel: https://github.com/rozbrajaczpoziomow/fork-oneko.js/tree/main\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-02T14:45:23Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:susam/fxyt",
+    "name": "fxyt",
+    "title": "A 36-command stack-based postfix language that colours a 256×256 canvas; a tixy-like",
+    "description": "A 36-command stack-based postfix language that colours a 256×256 canvas; a tixy-like golf playground with its own esolang.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "susam/fxyt",
+    "source": "https://github.com/susam/fxyt",
+    "origin": "github",
+    "keywords": [
+      "canvas2d",
+      "graphics",
+      "programming",
+      "stack"
+    ],
+    "possibilities": [
+      "A 36-command stack-based postfix language that colours a 256×256 canvas; a tixy-like golf playground with its own esolang."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2c6c0fa89ac36e2ed2542b0f69cdba47f53679dc",
+      "checkedAt": "2026-12-30T22:42:13.365Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n=====================\n\nCopyright (c) 2023-2025 Susam Pal\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "FXYT\n====\n\nFXYT is a tiny canvas colouring language that consists of 36 simple\nstack-based commands.  The input code is evaluated for each cell of a\n256x256 graphical canvas.  The colour of each cell is determined by\nthe result of the evaluation.  Here is an extremely simple FXYT code:\n\n```\nXY^\n```\n\nThe result looks like this:\n\n[![Screenshot of XOR pattern][IMG1]][DEMO1]\n\nSee some more demos here:\n\n- [Demo 1](https://susam.net/fxyt.html#XYxTN1srN255pTN1sqD)\n- [Demo 2](https://susam.net/fxyt.html#XYaTN1srN255pTN1sqN0)\n- [Demo 3](https://susam.net/fxyt.html#XYoTN1srN255pTN1sqDN0S)\n- [Demo 4](https://susam.net/fxyt.html#XYpTN1srN255pTN1sqD)\n- [Demo 5](https://susam.net/fxyt.html#XYN256sTdrD)\n- [Community Demos][demo.html]\n\nVisit https://susam.net/fxyt.html to write your own code!\n\nThis project is inspired by Martin Kleppe's [Tixy][TIXY] project.\nWhile Tixy supports JavaScript expressions to determine the size and\ncolour of circles in a 16x16 grid, FXYT comes with its own tiny,\nstack-based language that is written in postfix notation.  Further,\nFXYT provides a 256x256 grid of cells each of which can be painted\nwith an arbitrary colour determined by the result of the evaluation of\nthe input code.\n\nThis project is intentionally minimal in nature.  It is intended to be\na creative code golfing playground that offers the challenge of\ncrafting interesting visuals with a limited set of commands.\n\nFXYT stands for *function of x, y and t* and it may be pronounced\n/fɒksɪt/ (\"foxit\").\n\n[IMG1]: https://susam.github.io/blob/img/fxyt/fxyt-0.1.0-xor.png\n[DEMO1]: https://susam.net/fxyt.html#XYx\n[TIXY]: https://github.com/aemkei/tixy\n[DRAW1]: https://susam.net/fxyt.html\n[demo.html]: http://susam.github.io/fxyt/demo.html\n\n\nContents\n--------\n\n* [Coordinates](#coordinates)\n* [Data Stack](#data",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2025-12-08T10:50:50Z",
+    "homepage": "https://susam.net/fxyt.html",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:hundredrabbits/orca",
+    "name": "Orca",
+    "title": "A 2D esoteric live-coding language: each letter is an operator on a grid that sends",
+    "description": "A 2D esoteric live-coding language: each letter is an operator on a grid that sends MIDI, OSC, or UDP pulses (it does not make sound itself).",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "hundredrabbits/Orca",
+    "source": "https://github.com/hundredrabbits/Orca",
+    "origin": "github",
+    "keywords": [
+      "esoteric-language",
+      "livecoding",
+      "midi",
+      "osc",
+      "programming-language",
+      "udp"
+    ],
+    "possibilities": [
+      "A 2D esoteric live-coding language: each letter is an operator on a grid that sends MIDI, OSC, or UDP pulses (it does not make sound itself)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "223e45c84db14cb77fb1d31e29a3ad94652080d8",
+      "checkedAt": "2026-12-30T22:42:14.192Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2017 Hundredrabbits\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install & Run\n\nIf you wish to use Orca inside of [Electron](https://electronjs.org/), follow these steps:\n\n```\ngit clone https://github.com/hundredrabbits/Orca.git\ncd Orca/desktop/\nnpm install\nnpm start\n```\n\n<img src='https://raw.githubusercontent.com/hundredrabbits/Orca/master/resources/preview.jpg' width=\"600\"/>\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2025-11-16T18:19:05Z",
+    "homepage": "https://100r.co/site/orca.html",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/hundredrabbits/Orca/223e45c84db14cb77fb1d31e29a3ad94652080d8/resources/preview.jpg",
+      "creditUrl": "https://github.com/hundredrabbits/Orca/blob/223e45c84db14cb77fb1d31e29a3ad94652080d8/README.md",
+      "creditLabel": "Screenshot · hundredrabbits/Orca",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:uiua-lang/uiua",
+    "name": "uiua",
+    "title": "A tacit array language with Unicode glyphs, a stack, and an online pad—compact",
+    "description": "A tacit array language with Unicode glyphs, a stack, and an online pad—compact programs for golf, audio, and odd algorithms.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "uiua-lang/uiua",
+    "source": "https://github.com/uiua-lang/uiua",
+    "origin": "github",
+    "keywords": [
+      "apl",
+      "array-programming",
+      "rust",
+      "tacit",
+      "uiua"
+    ],
+    "possibilities": [
+      "A tacit array language with Unicode glyphs, a stack, and an online pad—compact programs for golf, audio, and odd algorithms."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "9f9d2ba1e8a94932a434b047eed5d6676de7eca2",
+      "checkedAt": "2026-12-30T22:42:15.093Z",
+      "license": "MIT",
+      "licensePath": "license",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2023 Kaikalii\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribu",
+      "readmePath": "readme.md",
+      "readmeExcerpt": "## Installation\n\nYou can try the language without installing anything on [the website](https://uiua.org).\n\nIf you want to install the interpreter locally, there are 2 options:\n- If your OS is supported, you can simply download the [latest release](https://github.com/uiua-lang/uiua/releases).\n- If not, you will need to install via Cargo.\nThis requires [Rust](https://www.rust-lang.org/tools/install) (>=1.88) to be installed.\n\n  You can install with one of the following commands:\n  ```\n  cargo install uiua -F full # Installs all features\n  cargo install uiua         # No audio, webcam, or window features\n  ```\n  On Linux, you may need to install some dependencies first:\n  ```\n  apt install libx11-dev libffi-dev\n  ```\n\n  The following optional features are available but not enabled by default (enabled by passing `--features <feature>`):\n  - `full`: Enables all optional features below\n  - `audio`: Enables audio system functions (may require `libasound2-dev libudev-dev pkg-config` on Linux)\n  - `webcam`: Enables webcam system functions (may require `libjpeg-dev` on Linux)\n  - `window`: Enables output in a window\n\n- If you want the most recent development version of Uiua, you can install from the git repository.\n  ```\n  cargo install --git https://github.com/uiua-lang/uiua uiua -F full\n  cargo install --git https://github.com/uiua-lang/uiua uiua\n  ```\n- If you use Nix or NixOS, you can clone this repo and do the following:\n  ```\n  nix develop    # to drop into a shell prompt with all the dependencies\n  cargo check    # to make sure you can compile/build latest version\n  cargo build    # to build latest debug version of uiua\n  cargo run repl # to get uiua repl\n  ```\n\n  *Note:* If you encounter errors such as `rustc` or any other package\n  version mismatch, it is most likely tha",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T20:26:37Z",
+    "homepage": "https://www.uiua.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:copy/v86",
+    "name": "v86",
+    "title": "An x86 PC emulator and x86-to-Wasm JIT that boots old operating systems in the browser",
+    "description": "An x86 PC emulator and x86-to-Wasm JIT that boots old operating systems in the browser.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "copy/v86",
+    "source": "https://github.com/copy/v86",
+    "origin": "github",
+    "keywords": [
+      "emulator",
+      "virtualization",
+      "wasm",
+      "x86"
+    ],
+    "possibilities": [
+      "An x86 PC emulator and x86-to-Wasm JIT that boots old operating systems in the browser."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d7a5364d4c760cd9f758a3b5fe6654180f3c1e80",
+      "checkedAt": "2026-12-30T22:42:16.931Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE.MIT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Copyright (c) 2012, The v86 contributors\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the foll",
+      "readmePath": "Readme.md",
+      "readmeExcerpt": "[![Join the chat at https://gitter.im/copy/v86](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/copy/v86) or #v86 on [irc.libera.chat](https://libera.chat/)\n\nv86 emulates an x86-compatible CPU and hardware. Machine code is translated to\nWebAssembly modules at runtime in order to achieve decent performance. Here's a\nlist of emulated hardware:\n\n- An x86-compatible CPU. The instruction set is around Pentium 4 level,\n  including full SSE3 support. Some features are missing, in particular:\n  - Task gates, far calls in protected mode\n  - Some 16 bit protected mode features\n  - Single stepping (trap flag, debug registers)\n  - Some exceptions, especially floating point and SSE\n  - Multicore\n  - 64-bit extensions\n- A floating point unit (FPU). Calculations are done using the Berkeley\n  SoftFloat library and therefore should be precise (but slow). Trigonometric\n  and log functions are emulated using 64-bit floats and may be less precise.\n  Not all FPU exceptions are supported.\n- A floppy disk controller (8272A).\n- An 8042 Keyboard Controller, PS2. With mouse support.\n- An 8254 Programmable Interval Timer (PIT).\n- An 8259 Programmable Interrupt Controller (PIC).\n- Partial APIC support.\n- A CMOS Real Time Clock (RTC).\n- A generic VGA card with SVGA support and Bochs VBE Extensions.\n- A PCI bus. This one is partly incomplete and not used by every device.\n- An IDE disk controller.\n  - A built-in ISO 9660 CD-ROM generator with Joliet support.\n- An NE2000 (RTL8390) PCI network card.\n- Various virtio devices: Filesystem, network and balloon.\n- A SoundBlaster 16 sound card.\n- A hayes-compatible dial-up Modem.\n\n## Demos\n\n[9front](https://copy.sh/v86/?profile=9front) —\n[Arch Linux](https://copy.sh/v86/?profile=archlinux) —\n[Android-x86 1.6-r2](https://copy.sh/v86?profile=andro",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T05:03:47Z",
+    "homepage": "https://copy.sh/v86/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:xlightssequencer/xlights",
+    "name": "xLights",
+    "title": "A sequencer for light shows: design playlists, drive USB/E1.31 pixels, and schedule",
+    "description": "A sequencer for light shows: design playlists, drive USB/E1.31 pixels, and schedule displays on houses, trees, and props.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "xLightsSequencer/xLights",
+    "source": "https://github.com/xLightsSequencer/xLights",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A sequencer for light shows: design playlists, drive USB/E1.31 pixels, and schedule displays on houses, trees, and props."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "5e773a69ec376771faedf2cdb1924531c490c462",
+      "checkedAt": "2026-12-30T22:42:18.125Z",
+      "license": "GPL-3.0",
+      "licensePath": "License.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.linux",
+      "readmeExcerpt": "xLights Linux build instructions\n------------------------------------------------------------------------------\n\nxLights can be built and run on Linux, Mac OS/X, or Windows. This\ndocument describes how **developers** should set up their tool chain to build\nxLights on Linux.\nUbuntu packages are provided for users at https://code.launchpad.net/~chris-debenham/+archive/ubuntu/xlights\n\nxLights is written in C++ and uses the wxWidgets library as a\ncompatibility layer across operating systems.  The minimum required version\nof wxWidgets for xLights is v3.1.5.  This can be compiled from\nsource or installed via packages if they are available for your distribution.\nThe provided makefile will download and build wxWidgets if needed - including\napplication of a small patch from the end of this file to fix the sizing of\nbitmap buttons.\nSDL2 needs to be 2.0.5 or later.\nA precompiled libliquidfun.a.`uname -p` library and QM Vamp plugins are included for\ni686, x86_64 and aarm64 - for other platforms it would need to be recompiled from\nhttps://github.com/google/liquidfun\n\n== Building for linux via docker container ==\n\nIf you wish to build for linux from other platforms or without having to touch your local install you can use Docker to test building\nTo setup the nessecary docker image you can checkout the build file from git and build directly via:\n\n    docker build -t xlights-build https://github.com/xLightsSequencer/xlights-build-docker.git\n\nThis will leave you with a suitable base image\nOnce this is setup you can build xLights via:\n\n    docker run --name buildvm xlights-build /bin/bash Recipe\n\nIf you want to build the appimage you can use:\n\n    docker run --name buildvm xlights-build /bin/bash Recipe.appimage\n\nIf you want to create a fresh build then the container can be removed with:",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:17:12Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:mapmapteam/mapmap",
+    "name": "mapmap",
+    "title": "Free video/projection mapping: warp movies onto irregular surfaces, with OSC control",
+    "description": "Free video/projection mapping: warp movies onto irregular surfaces, with OSC control for live installations.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "mapmapteam/mapmap",
+    "source": "https://github.com/mapmapteam/mapmap",
+    "origin": "github",
+    "keywords": [
+      "linux",
+      "mapmap",
+      "opensource",
+      "osx",
+      "projection-mapping",
+      "video-mapping",
+      "windows"
+    ],
+    "possibilities": [
+      "Free video/projection mapping: warp movies onto irregular surfaces, with OSC control for live installations."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "7807815e681b5b1e3c8f55e0a7575fe23e8d5cf7",
+      "checkedAt": "2026-12-30T22:42:18.962Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "MapMap\n====== \n\nMapMap is a free video mapping software.\n\nProjection mapping, also known as video mapping and spatial augmented\nreality, is a projection technology used to turn objects, often\nirregularly shaped, into a display surface for video projection.\nThese objects may be complex industrial landscapes, such as buildings.\nBy using specialized software, a two or three dimensional object is\nspatially mapped on the virtual program which mimics the real\nenvironment it is to be projected on. The software can interact with a\nprojector to fit any desired image onto the surface of that object.\nThis technique is used by artists and advertisers alike who can add\nextra dimensions, optical illusions, and notions of movement onto\npreviously static objects. The video is commonly combined with, or\ntriggered by, audio to create an audio-visual narrative.\n\n\nStatus\n------\n\n![Build](https://github.com/mapmapteam/mapmap/actions/workflows/build.yml/badge.svg?branch=dev)\n\nMapMap is actively developed. Version 1.0 is being prepared on the `dev`\nbranch: it moves MapMap to Qt 6 and to a new project file format. The changes\nare listed in [CHANGELOG.md](CHANGELOG.md).\n\nReleases are published on the\n[releases page](https://github.com/mapmapteam/mapmap/releases).\n\nAcknowledgements\n----------------\nThis project is sponsored by Art Plus Code.\nhttps://www.artpluscode.com/\n\nThis project was made possible by the support of the International\nOrganization of La Francophonie.\nhttp://www.francophonie.org/\n\nCe projet a été rendu possible grâce au support de l'Organisation\ninternationale de la Francophonie.\nhttp://www.francophonie.org/\n\nThis project also received the support of Perte de Signal.\nhttps://perte-de-signal.org/\n\n\nBuild and installation\n----------------------\nTo build MapMap from its source cod",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T20:19:32Z",
+    "homepage": "http://mapmapteam.github.io",
+    "defaultBranch": "dev",
+    "platformHints": [
+      "Windows",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:stride3d/stride",
+    "name": "stride",
+    "title": "Free C# 2D/3D game engine with a visual editor, formerly Xenko",
+    "description": "Free C# 2D/3D game engine with a visual editor, formerly Xenko.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "stride3d/stride",
+    "source": "https://github.com/stride3d/stride",
+    "origin": "github",
+    "keywords": [
+      "csharp",
+      "direct3d",
+      "game-development",
+      "game-engine",
+      "gamedev",
+      "multi-platform",
+      "stride",
+      "vulkan",
+      "xenko"
+    ],
+    "possibilities": [
+      "Free C# 2D/3D game engine with a visual editor, formerly Xenko."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "unknown",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "7a3082660cb172ad6630d49b62051480b9434edc",
+      "checkedAt": "2026-12-30T22:42:20.049Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2021 .NET Foundation and Contributors (https://dotnetfoundation.org/)\nCopyright (c) 2018-2021 Stride contributors (https://stride3d.net)  \nCopyright (c) 2011-2018 Silicon Studio Corp. (https://www.siliconstudio.co.jp)\n\nAll rights reserved.\n\nPermission is hereby granted, free of char",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Prerequisites\n\n1. **Latest [Git](https://git-scm.com/downloads) with LFS** - the Windows installer includes LFS by default. For convenience, you can also use a UI client like [GitExtensions](https://gitextensions.github.io/).\n2. **[Visual Studio 2026](https://visualstudio.microsoft.com/downloads/)** (Community edition is free), with these two workloads:\n   - **.NET desktop development** (bundles the .NET 10 SDK)\n   - **Desktop development with C++**\n\n> See [docs/build/README.md](docs/build/README.md) for a detailed list of prerequisites (specific MSVC toolset versions, optional iOS/Android/ARM64/VSIX components, command-line builds without Visual Studio, and troubleshooting).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T08:56:57Z",
+    "homepage": "https://stride3d.net",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:bevyengine/bevy",
+    "name": "bevy",
+    "title": "Data-driven Rust game engine (ECS) for shipping 2D and 3D games without a locked editor",
+    "description": "Data-driven Rust game engine (ECS) for shipping 2D and 3D games without a locked editor.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "bevyengine/bevy",
+    "source": "https://github.com/bevyengine/bevy",
+    "origin": "github",
+    "keywords": [
+      "bevy",
+      "game-development",
+      "game-engine",
+      "gamedev",
+      "open-source",
+      "rust"
+    ],
+    "possibilities": [
+      "Data-driven Rust game engine (ECS) for shipping 2D and 3D games without a locked editor."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "dcba42879860faf8513a4b53c1cc2b8b04567c04",
+      "checkedAt": "2026-12-30T22:42:20.976Z",
+      "license": null,
+      "licensePath": "LICENSE-APACHE",
+      "additionalLicensePaths": [
+        "LICENSE-MIT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nWe recommend checking out the [Quick Start Guide](https://bevy.org/learn/quick-start/introduction) for a brief introduction.\n\nFollow the [Setup guide](https://bevy.org/learn/quick-start/getting-started/setup) to ensure your development environment is set up correctly.\nOnce set up, you can quickly try out the [examples](https://github.com/bevyengine/bevy/tree/latest/examples) by cloning this repo and running the following commands:\n\n```sh\n# Switch to the correct version (latest release, default is main development branch)\ngit checkout latest\n# Runs the \"breakout\" example\ncargo run --example breakout\n```\n\nTo draw a window with standard functionality enabled, use:\n\n```rust\nuse bevy::prelude::*;\n\nfn main() {\n    App::new()\n        .add_plugins(DefaultPlugins)\n        .run();\n}\n```\n\n### Fast Compiles\n\nBevy can be built just fine using default configuration on stable Rust. However for really fast iterative compiles, you should enable the \"fast compiles\" setup by [following the instructions here](https://bevy.org/learn/quick-start/getting-started/setup).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T04:57:44Z",
+    "homepage": "https://bevy.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:ledfx/ledfx",
+    "name": "LedFx",
+    "title": "A network LED effect engine that turns live audio into effects on many strips and",
+    "description": "A network LED effect engine that turns live audio into effects on many strips and devices (including WLED) from a web UI.",
+    "category": "Weird & Experimental",
+    "categoryIds": [
+      "experimental"
+    ],
+    "art": "design",
+    "repo": "LedFx/LedFx",
+    "source": "https://github.com/LedFx/LedFx",
+    "origin": "github",
+    "keywords": [
+      "audio-processing",
+      "e131",
+      "led-strips",
+      "microphone",
+      "music-visualizer",
+      "python",
+      "qlc",
+      "raspberry-pi",
+      "react",
+      "webinterface",
+      "wled"
+    ],
+    "possibilities": [
+      "A network LED effect engine that turns live audio into effects on many strips and devices (including WLED) from a web UI."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "63cec3cedd64b08ff8253ade69831022782f167d",
+      "checkedAt": "2026-12-30T22:42:23.934Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/LedFx/LedFx/main/ledfx_assets/discord.png\" alt=\"The LedFx logo: FX in a ring of all colors\" width=\"140\">\n</p>\n\n<h1 align=\"center\">LedFx</h1>\n\n<p align=\"center\"><strong>Makes your LEDs dance to your music.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/LedFx/LedFx/releases/latest\"><img src=\"https://img.shields.io/github/v/release/LedFx/LedFx\" alt=\"Latest release\"></a>\n  <a href=\"https://docs.ledfx.app/en/latest/\"><img src=\"https://img.shields.io/badge/docs-docs.ledfx.app-blue\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/xyyHEquZKQ\"><img src=\"https://img.shields.io/discord/469985374052286474?label=discord\" alt=\"Chat on Discord\"></a>\n</p>\n\nLedFx is a free program for a computer in your home. It listens to your music and sends live\neffects to your LED strips, panels and bulbs over the network. You control it in a browser, also from\nyour phone.\n\n![Five lights on LedFx's page, each with an effect that moves with the music](https://raw.githubusercontent.com/LedFx/LedFx/main/docs/_static/guide/lights.webp)\n\n- **Lights:** [WLED](https://kno.wled.ge/), Philips Hue, LIFX, Nanoleaf, Govee, Twinkly, OpenRGB,\n  and whatever takes Art-Net, E1.31 (sACN) or DDP. [All devices](https://docs.ledfx.app/en/latest/devices/index_devices.html)\n- **Music:** what the computer plays, a microphone or a cable, or a sound server such as\n  Music Assistant or Snapcast. [Where is your music?](https://docs.ledfx.app/en/latest/guide/where_is_your_music.html)\n\n## Get LedFx\n\n| You have | Get it |\n|---|---|\n| **Windows** | [Download](https://github.com/LedFx/LedFx/releases/latest) the file that ends in `win-x64-setup.zip` |\n| **Mac** | [Download](https://github.com/LedFx/LedFx/releases/latest) the file that ends in `o",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:22:20Z",
+    "homepage": "https://docs.ledfx.app/en/stable",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/LedFx/LedFx/63cec3cedd64b08ff8253ade69831022782f167d/docs/_static/guide/lights.webp",
+      "creditUrl": "https://github.com/LedFx/LedFx/blob/63cec3cedd64b08ff8253ade69831022782f167d/README.md",
+      "creditLabel": "Project media · LedFx/LedFx",
+      "kind": "media"
+    },
+    "platformHints": [
+      "Hardware"
+    ]
+  },
+  {
+    "id": "github:klembot/twinejs",
+    "name": "twinejs",
+    "title": "A visual editor for choice-based interactive stories that exports playable HTML, with",
+    "description": "A visual editor for choice-based interactive stories that exports playable HTML, with story formats such as Harlowe and SugarCube.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "klembot/twinejs",
+    "source": "https://github.com/klembot/twinejs",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A visual editor for choice-based interactive stories that exports playable HTML, with story formats such as Harlowe and SugarCube."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "4edcbe67efb3c409cdc3c2c39a84a8fd8cd9437e",
+      "checkedAt": "2026-12-30T22:42:25.134Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### INSTALL\n\nRun `npm install` at the top level of the directory to install all goodies.\n\nWorking with the documentation requires installing\n[mdbook](https://rust-lang.github.io/mdBook/), which is not a Node-based\nproject. You can either install it directly from the project web site or use\nyour operating system's package manager.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-06T04:19:12Z",
+    "homepage": "https://twinery.org",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:chrismaltby/gb-studio",
+    "name": "gb-studio",
+    "title": "Drag-and-drop maker for Game Boy–style pixel adventures, maps, characters, dialogue,",
+    "description": "Drag-and-drop maker for Game Boy–style pixel adventures, maps, characters, dialogue, and ROM/web export.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "chrismaltby/gb-studio",
+    "source": "https://github.com/chrismaltby/gb-studio",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Drag-and-drop maker for Game Boy–style pixel adventures, maps, characters, dialogue, and ROM/web export."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f80ab72b5813650bde7451ef7c6c04d0414d7da5",
+      "checkedAt": "2026-12-30T22:42:26.101Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2019-2026 Chris Maltby\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nDownload a release for your operating system from the [GB Studio Downloads](https://www.gbstudio.dev/download) page.\n\nOr to run from source, clone this repo then:\n\n- Install [NodeJS](https://nodejs.org/) (required version is given in [.nvmrc](.nvmrc))\n\n```bash\n> cd gb-studio\n> corepack enable\n> yarn\n> npm run fetch-deps\n> npm start\n```\n\nAfter checking out a new version you may also need to fetch dependencies again to ensure you have the latest version of GBVM + GBDK etc.\n\n```bash\n> cd gb-studio\n> npm run fetch-deps\n```\n\nGB Studio currently uses Node 24 LTS. If you have [NVM](https://github.com/nvm-sh/nvm) installed you can use the included `.nvmrc` to switch to the supported Node version.\n\n```bash\n> cd gb-studio\n> nvm use\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T07:17:41Z",
+    "homepage": "https://www.gbstudio.dev",
+    "defaultBranch": "develop",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/chrismaltby/gb-studio/f80ab72b5813650bde7451ef7c6c04d0414d7da5/gbstudio.gif",
+      "creditUrl": "https://github.com/chrismaltby/gb-studio/blob/f80ab72b5813650bde7451ef7c6c04d0414d7da5/README.md",
+      "creditLabel": "Animated demo · chrismaltby/gb-studio",
+      "kind": "screenshot",
+      "animated": true
+    }
+  },
+  {
+    "id": "github:dialogic-godot/dialogic",
+    "name": "dialogic",
+    "title": "Godot plugin for dialogue, portraits, choices, and visual-novel or RPG character scenes",
+    "description": "Godot plugin for dialogue, portraits, choices, and visual-novel or RPG character scenes.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "dialogic-godot/dialogic",
+    "source": "https://github.com/dialogic-godot/dialogic",
+    "origin": "github",
+    "keywords": [
+      "addon",
+      "dialogic",
+      "dialogue",
+      "game",
+      "gdscript",
+      "godot",
+      "plugin",
+      "visual-novel",
+      "visualnovel"
+    ],
+    "possibilities": [
+      "Godot plugin for dialogue, portraits, choices, and visual-novel or RPG character scenes."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d0f40633f25481b3dcd1871a76de850b26c10a1b",
+      "checkedAt": "2026-12-30T22:42:27.089Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 - present Emilio Coppola\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, p",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nFollow the installation instructions on our [Getting Started](https://docs.dialogic.pro/getting-started.html#1-installation--activation) documentation.\n\nDialogic comes with an auto-updater so you can install future versions right from within the plugin.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-19T19:15:39Z",
+    "homepage": "https://dialogic.pro",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/2206700/189457799-6327bab0-b085-4421-8640-6a18e395d17d.png",
+      "creditUrl": "https://github.com/dialogic-godot/dialogic/blob/d0f40633f25481b3dcd1871a76de850b26c10a1b/README.md",
+      "creditLabel": "Project header · dialogic-godot/dialogic",
+      "kind": "header"
+    }
+  },
+  {
+    "id": "github:nesbox/tic-80",
+    "name": "TIC-80",
+    "title": "Fantasy computer for making, playing, and sharing tiny games in several languages",
+    "description": "Fantasy computer for making, playing, and sharing tiny games in several languages.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "nesbox/TIC-80",
+    "source": "https://github.com/nesbox/TIC-80",
+    "origin": "github",
+    "keywords": [
+      "8bit",
+      "fantasy-computer",
+      "fantasy-console",
+      "gamedev",
+      "gameengine",
+      "retro",
+      "tic-80",
+      "tic80",
+      "tiny"
+    ],
+    "possibilities": [
+      "Fantasy computer for making, playing, and sharing tiny games in several languages."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "3f80fb39cdb07e1d4d71ec631edae0b6dc94dd21",
+      "checkedAt": "2026-12-30T22:42:28.027Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2017 Vadim Grigoruk\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, di",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Install instructions\n\n## Linux\n- Build with `cmake --build . --parallel` and locate the binary at `TIC-80/build/bin/tic80`.\n- To install system-wide run `sudo cmake --install .` from the build directory.\n\nTIC-80 can now be run with `tic80` (if installed) or `./tic80` (with no installation).\n\n## Legacy iOS / tvOS\nThere is no iOS or tvOS build in the releases; the native Apple backend is macOS only. These community forks were built from much older versions:\n\n- 0.60.3: https://github.com/brunophilipe/TIC-80\n- 0.45.0: https://github.com/CliffsDover/TIC-80\n\n## Android\nYou can find the compiled version ready download and install [on F-Droid](https://f-droid.org/packages/com.nesbox.tic/):  \n[<img alt=\"Get it on F-Droid\" src=\"https://fdroid.gitlab.io/artwork/badge/get-it-on.png\" width=\"256\">](https://f-droid.org/packages/com.nesbox.tic/)\n\n## Credits\n* Filippo Rivato — [Twitter @HomineLudens](https://twitter.com/HomineLudens)\n* Fred Bednarski — [Twitter @FredBednarski](https://twitter.com/FredBednarski)\n* Al Rado — [Twitter @alrado2](https://twitter.com/alrado2)\n* Trevor Martin — [Twitter @trelemar](https://twitter.com/trelemar)\n* MonstersGoBoom — [Twitter @MonstersGoBoom](https://twitter.com/MonstersGo)\n* Matheus Lessa — [Twitter @matheuslrod](https://twitter.com/matheuslrod)\n* CliffsDover — [Twitter @DancingBottle](https://twitter.com/DancingBottle)\n* Frantisek Jahoda — [GitHub @jahodfra](https://github.com/jahodfra)\n* Guilherme Medeiros — [GitHub @frenetic](https://github.com/frenetic)\n* Andrei Rudenko — [GitHub @AndreiRudenko](https://github.com/AndreiRudenko)\n* Phil Hagelberg — [@technomancy](https://technomancy.us/colophon)\n* Rob Loach — [Twitter @RobLoach](https://twitter.com/RobLoach) [GitHub @RobLoach](https://github.com/RobLoach)\n* Wade Brainerd — [GitHub @wadetb](ht",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-15T17:05:22Z",
+    "homepage": "https://tic80.com",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:inkle/ink",
+    "name": "ink",
+    "title": "inkle’s scripting language and compiler for branching narrative, used for text-centric",
+    "description": "inkle’s scripting language and compiler for branching narrative, used for text-centric games and for dialogue inside larger games.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "inkle/ink",
+    "source": "https://github.com/inkle/ink",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "inkle’s scripting language and compiler for branching narrative, used for text-centric games and for dialogue inside larger games."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "checkedAt": "2026-12-30T22:42:29.011Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2025 inkle Ltd.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distri",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Getting started\n\n**Download [Inky, our ink editor](https://github.com/inkle/inky), and the follow either:**\n\n * [The basics tutorial](https://www.inklestudios.com/ink/web-tutorial/) if you're non-technical and/or if you'd like to use ink to make a web-based interactive fiction game\n *  [The full tutorial](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md) if you want to see everything that ink has to offer.\n\n\nFor those who are very technically-minded, you can also use *inklecate* directly, our ink command line compiler (and player).\n\nTo keep up to date with the latest news about ink [sign up for the mailing list](http://www.inklestudios.com/ink#signup).\n\n## Writing with Unity\n\n* Download the latest [ink-unity-integration package](https://github.com/inkle/ink-unity-integration), or grab it from the Unity AssetStore, and place in your project.\n* Create a `.ink` text file such as `myStory.ink`, containing the text `Hello, world!`.\n* Select the file in Unity, and you should see a *Play* button in the file's inspector.\n* Click it, and you should get an Editor window that lets you play (preview) your story.\n* Follow the tutorial: [Writing with Ink](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md).\n\n## Ink, Inky, ink-unity-integration, inkjs, inklecate, inkle oh my!\n\n* [Ink](https://www.inklestudios.com/ink) is the core narrative engine itself, written in C#. It includes the code for the compiler. If you're not technical, you don't need to worry about this.\n* [Inky](https://www.github.com/inkle/inky) is our ink editor, which is a text editor with support for playing as you write. If you're just starting out with ink, this is all you need.\n* [ink-unity-integration](https://www.github.com/inkle/ink-unity-integration) is a plugin ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-16T16:21:09Z",
+    "homepage": "http://www.inklestudios.com/ink",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:anuken/mindustry",
+    "name": "Mindustry",
+    "title": "Factory automation plus tower-defense RTS you can play on desktop and mobile",
+    "description": "Factory automation plus tower-defense RTS you can play on desktop and mobile.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "Anuken/Mindustry",
+    "source": "https://github.com/Anuken/Mindustry",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "desktop",
+      "game",
+      "java",
+      "mindustry",
+      "mobile-game",
+      "multiplatform",
+      "rts",
+      "sandbox-game",
+      "tower-defense"
+    ],
+    "possibilities": [
+      "Factory automation plus tower-defense RTS you can play on desktop and mobile."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "40da0047a1b78bd11d384ca5ea82e5722b84e0b5",
+      "checkedAt": "2026-12-30T22:42:29.807Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Logo](core/assets-raw/sprites/ui/logo.png)\n\n[![Build Status](https://github.com/Anuken/Mindustry/workflows/Tests/badge.svg?event=push)](https://github.com/Anuken/Mindustry/actions)\n[![Discord](https://img.shields.io/discord/391020510269669376.svg?logo=discord&logoColor=white&logoWidth=20&labelColor=7289DA&label=Discord&color=17cf48)](https://discord.gg/mindustry)  \n\nThe automation tower defense RTS, written in Java.\n\n_[Trello Board](https://trello.com/b/aE2tcUwF/mindustry-40-plans)_  \n_[Wiki](https://mindustrygame.github.io/wiki)_  \n_[Javadoc](https://mindustrygame.github.io/docs/)_ \n\n## Contributing\n\nSee [CONTRIBUTING](CONTRIBUTING.md) for general code style and PR guidelines.\n\nIf you are a first-time contributor looking for features to implement or bugs to fix, see the issues tagged with 'candidate' [in the Mindustry-Suggestions repostiory](https://github.com/Anuken/Mindustry-Suggestions/issues?q=is%3Aissue%20state%3Aopen%20label%3Acandidate).\n\n## Building\n\nBleeding-edge builds are generated automatically for every commit. You can see them [here](https://github.com/Anuken/MindustryBuilds/releases).\n\nIf you'd rather compile on your own, follow these instructions.\nFirst, make sure you have [JDK 17](https://adoptium.net/temurin/releases/?os=any&arch=any&version=17) installed. **Other JDK versions will not work.** Open a terminal in the Mindustry directory and run the following commands:\n\n### Windows\n\n_Running:_ `gradlew desktop:run`  \n_Building:_ `gradlew desktop:dist`  \n_Sprite Packing:_ `gradlew tools:pack`\n\n### Linux/Mac OS\n\n_Running:_ `./gradlew desktop:run`  \n_Building:_ `./gradlew desktop:dist`  \n_Sprite Packing:_ `./gradlew tools:pack`\n\n### Server\n\nServer builds are bundled with each released build (in Releases). If you'd rather compile on your own, replace 'des",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-22T00:05:35Z",
+    "homepage": "https://mindustrygame.github.io",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:openra/openra",
+    "name": "OpenRA",
+    "title": "Open real-time strategy engine and game for classic Westwood-style C&C / Red Alert play",
+    "description": "Open real-time strategy engine and game for classic Westwood-style C&C / Red Alert play.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "OpenRA/OpenRA",
+    "source": "https://github.com/OpenRA/OpenRA",
+    "origin": "github",
+    "keywords": [
+      "command-and-conquer",
+      "cross-platform",
+      "csharp",
+      "dotnet",
+      "dune-2000",
+      "engine",
+      "game",
+      "game-engine",
+      "hacktoberfest",
+      "openra",
+      "real-time-strategy",
+      "red-alert",
+      "rts",
+      "strategy-game-engine",
+      "tiberian-dawn"
+    ],
+    "possibilities": [
+      "Open real-time strategy engine and game for classic Westwood-style C&C / Red Alert play."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2947773b4c8f09c9448be54d6dd946bd0decd104",
+      "checkedAt": "2026-12-30T22:42:30.650Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# OpenRA\n\nA Libre/Free Real Time Strategy game engine supporting early Westwood classics.\n\n* Website: [https://www.openra.net](https://www.openra.net)\n* Chat: [#openra on Libera](ircs://irc.libera.chat:6697/openra) ([web](https://web.libera.chat/#openra)) or [Discord](https://discord.openra.net) ![Discord Badge](https://discordapp.com/api/guilds/153649279762694144/widget.png)\n* Repository: [https://github.com/OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) ![Continuous Integration](https://github.com/OpenRA/OpenRA/workflows/Continuous%20Integration/badge.svg)\n\nPlease read the [FAQ](https://github.com/OpenRA/OpenRA/wiki/FAQ) in our [Wiki](https://github.com/OpenRA/OpenRA/wiki) and report problems at [https://github.com/OpenRA/OpenRA/issues](https://github.com/OpenRA/OpenRA/issues).\n\nJoin the [Forum](https://forum.openra.net/) for discussion.\n\n## Play\n\nDistributed mods include a reimagining of\n\n* Command & Conquer: Red Alert\n* Command & Conquer: Tiberian Dawn\n* Dune 2000\n\nEA has not endorsed and does not support this product.\n\nCheck our [Playing the Game](https://github.com/OpenRA/OpenRA/wiki/Playing-the-game) Guide to win multiplayer matches.\n\n## Contribute\n\n* Please read [INSTALL.md](https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md) and [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) on how to set up an OpenRA development environment.\n* See [Hacking](https://github.com/OpenRA/OpenRA/wiki/Hacking) for a (now very outdated) overview of the engine.\n* Read and follow our [Code of Conduct](https://github.com/OpenRA/OpenRA/blob/bleed/CODE_OF_CONDUCT.md).\n* To get your patches merged, please adhere to the [Contributing](https://github.com/OpenRA/OpenRA/blob/bleed/CONTRIBUTING.md) guidelines.\n\n## Mapping\n\n* We offer a [Mapping](https://github.com/OpenRA/Open",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T11:23:00Z",
+    "homepage": "https://www.openra.net",
+    "defaultBranch": "bleed",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:wesnoth/wesnoth",
+    "name": "wesnoth",
+    "title": "Turn-based high-fantasy strategy with campaigns, multiplayer, and a huge user-made",
+    "description": "Turn-based high-fantasy strategy with campaigns, multiplayer, and a huge user-made content library.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "wesnoth/wesnoth",
+    "source": "https://github.com/wesnoth/wesnoth",
+    "origin": "github",
+    "keywords": [
+      "fantasy",
+      "free",
+      "game",
+      "opensource",
+      "strategy-game",
+      "turn-based-strategy"
+    ],
+    "possibilities": [
+      "Turn-based high-fantasy strategy with campaigns, multiplayer, and a huge user-made content library."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "7eb44091379031615cd58fc6e4de2da1cf3c4748",
+      "checkedAt": "2026-12-30T22:42:31.709Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "additionalLicensePaths": [
+        "copyright"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n                       51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)\n\n|Branch|CI status|\n|------|---------|\n|Master|[![CI](https://github.com/wesnoth/wesnoth/actions/workflows/ci-main.yml/badge.svg)](https://github.com/wesnoth/wesnoth/actions/workflows/ci-main.yml?query=branch%3Amaster)|\n|1.20|[![CI](https://github.com/wesnoth/wesnoth/actions/workflows/ci-main.yml/badge.svg?branch=1.20)](https://github.com/wesnoth/wesnoth/actions/workflows/ci-main.yml?query=branch%3A1.20)|\n\nAbout\n=====\n\n**The Battle for Wesnoth** is an Open Source, turn-based tactical strategy game with a high fantasy theme, featuring both singleplayer and online/hotseat multiplayer combat. Fight a desperate battle to reclaim the throne of Wesnoth, search for the key to immortality, or take part in any number of other adventures.\n\nCommunity\n---------\n\nThe official Battle for Wesnoth Forums:\n  <https://forums.wesnoth.org/>\n\nDiscord:\n  <https://discord.gg/battleforwesnoth>\n\nIRC:\n  <https://wiki.wesnoth.org/Support#IRC>\n\nMastodon:\n  <https://fosstodon.org/@wesnoth>\n\nSteam forums:\n  <https://steamcommunity.com/app/599390/discussions/>\n\nFeatures\n--------\n\n* A variety of different campaigns, each with their own tactical challenges, emotionally charged story, and multiple difficulty levels.\n* A detailed world and storytelling with hundreds of sprites, animations, and characters.\n* Many different unit skills and traits across several factions.\n* A map editor with multiple tools, hundreds types of terrain, and the ability for you to save and share maps with others. Create your own scenarios/battles for near infinite replayability.\n* Highly moddable, allowing a wide array of community created map packs, eras, and entire campaigns.\n* Online and loc",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T13:20:12Z",
+    "homepage": "https://www.wesnoth.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:pathoschild/smapi",
+    "name": "SMAPI",
+    "title": "Stardew Modding API: the standard loader and toolkit for Stardew Valley mods",
+    "description": "Stardew Modding API: the standard loader and toolkit for Stardew Valley mods.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "Pathoschild/SMAPI",
+    "source": "https://github.com/Pathoschild/SMAPI",
+    "origin": "github",
+    "keywords": [
+      "mod-api",
+      "modloader",
+      "stardew-valley"
+    ],
+    "possibilities": [
+      "Stardew Modding API: the standard loader and toolkit for Stardew Valley mods."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "LGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c4f7ec04b6f76a3d221f4202a4adf2777a4ea2ae",
+      "checkedAt": "2026-12-30T22:42:32.526Z",
+      "license": "LGPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Publi",
+      "readmePath": null,
+      "readmeExcerpt": null,
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T06:50:21Z",
+    "homepage": "https://smapi.io/",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:yairm210/unciv",
+    "name": "Unciv",
+    "title": "Open-source Civilization V–style 4X strategy game for Android and desktop",
+    "description": "Open-source Civilization V–style 4X strategy game for Android and desktop.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "yairm210/Unciv",
+    "source": "https://github.com/yairm210/Unciv",
+    "origin": "github",
+    "keywords": [
+      "4x",
+      "4x-strategy-game",
+      "android",
+      "civ",
+      "civilization",
+      "civilization-v",
+      "game",
+      "itch",
+      "libgdx",
+      "strategy-game"
+    ],
+    "possibilities": [
+      "Open-source Civilization V–style 4X strategy game for Android and desktop."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "150f99943863ac497b9fddb32c234624f4e7feb2",
+      "checkedAt": "2026-12-30T22:42:33.402Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE-TextureArraySpriteBatch"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Mozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that creates, contributes to\n    the creation of, or owns Covered Software.\n\n1.2. \"Contributor Version\"\n    means the combination of the Contributions of oth",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Unciv - Civ V remake for Android & Desktop\n\n![](/extraImages/GithubPreviewImage.jpg)\n\n[![Google Play](https://img.shields.io/badge/Google-Play-blue?logo=google-play)](https://play.google.com/store/apps/details?id=com.unciv.app)\n[![F-Droid](https://img.shields.io/f-droid/v/com.unciv.app?logo=f-droid)](https://f-droid.org/en/packages/com.unciv.app/)\n[![itch.io](https://rarebadges.touhidur.bd/itch/yairm210/unciv/windows64)](https://yairm210.itch.io/unciv)\n[![Flathub](https://img.shields.io/flathub/v/io.github.yairm210.unciv?logo=flathub)](https://flathub.org/apps/details/io.github.yairm210.unciv)\n[![AUR](https://img.shields.io/aur/version/unciv-bin?logo=arch-linux)](https://aur.archlinux.org/packages/unciv-bin)\n[![pi-apps](https://img.shields.io/badge/dynamic/json?color=c51a4a&label=Pi-Apps&logo=raspberry-pi&query=%24.Unciv.Version&url=https%3A%2F%2Fraw.githubusercontent.com%2FBotspot%2Fpi-apps-analytics%2Fmain%2Fpackage_data_v2.json)](https://github.com/Botspot/pi-apps)\n![Brew](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fformulae.brew.sh%2Fapi%2Fformula%2Funciv.json&query=%24.versions.stable&logo=homebrew&label=Brew)\n[![Chocolatey](https://img.shields.io/chocolatey/v/unciv?logo=chocolatey)](https://community.chocolatey.org/packages/unciv)\n[![Scoop](https://img.shields.io/scoop/v/unciv?bucket=games)](https://scoop.sh/#/apps?q=unciv)\n\n[![Build status](https://github.com/yairm210/Unciv/actions/workflows/buildAndTest.yml/badge.svg)](https://github.com/yairm210/Unciv/actions/workflows/buildAndTest.yml)\n[![Discord](https://img.shields.io/discord/586194543280390151?color=%237289DA&logo=discord&logoColor=%23FFFFFF)](https://discord.gg/bjrB4Xw)\n\n\n## What is this?\n\nAn open source, moddability-focused Android and Desktop remake of Civ V, made with [LibGDX](https://",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:07:53Z",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:openttd/openttd",
+    "name": "OpenTTD",
+    "title": "Transport-tycoon simulation: railways, roads, ships, planes, industries, and multiplayer",
+    "description": "Transport-tycoon simulation: railways, roads, ships, planes, industries, and multiplayer.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "OpenTTD/OpenTTD",
+    "source": "https://github.com/OpenTTD/OpenTTD",
+    "origin": "github",
+    "keywords": [
+      "game",
+      "isometric",
+      "openttd",
+      "sandbox",
+      "simulation"
+    ],
+    "possibilities": [
+      "Transport-tycoon simulation: railways, roads, ships, planes, industries, and multiplayer."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "de623c4333dd7fd8b64be4b051372219e13949e0",
+      "checkedAt": "2026-12-30T22:42:34.183Z",
+      "license": null,
+      "licensePath": "COPYING.md",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "This is the license which applies to OpenTTD with the exception of some\n3rd party modules. See [our readme](./README.md) for details\n\nGNU General Public License\n==========================\n\n_Version 2, June 1991_\n_Copyright © 1989, 1991 Free Software Foundation, Inc.,_\n_[https://fsf.org/](https://fsf.org/)_\n\nEveryone is",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# OpenTTD\n\n## Table of contents\n\n- 1.0) [About](#10-about)\n    - 1.1) [Downloading OpenTTD](#11-downloading-openttd)\n    - 1.2) [OpenTTD gameplay manual](#12-openttd-gameplay-manual)\n    - 1.3) [Supported platforms](#13-supported-platforms)\n    - 1.4) [Installing and running OpenTTD](#14-installing-and-running-openttd)\n    - 1.5) [Add-on content / mods](#15-add-on-content--mods)\n    - 1.6) [OpenTTD directories](#16-openttd-directories)\n    - 1.7) [Compiling OpenTTD](#17-compiling-openttd)\n- 2.0) [Contact and community](#20-contact-and-community)\n    - 2.1) [Multiplayer games](#21-multiplayer-games)\n    - 2.2) [Contributing to OpenTTD](#22-contributing-to-openttd)\n    - 2.3) [Reporting bugs](#23-reporting-bugs)\n    - 2.4) [Translating](#24-translating)\n- 3.0) [Licensing](#30-licensing)\n- 4.0) [Credits](#40-credits)\n\n## 1.0) About\n\nOpenTTD is a transport simulation game based upon the popular game Transport Tycoon Deluxe, written by Chris Sawyer.\nIt attempts to mimic the original game as closely as possible while extending it with new features.\n\nOpenTTD is licensed under the GNU General Public License version 2.0, but includes some 3rd party software under different licenses.\nSee the section [\"Licensing\"](#30-licensing) below for details.\n\n## 1.1) Downloading OpenTTD\n\nOpenTTD can be downloaded for free from the [official OpenTTD website](https://www.openttd.org/).\n\nBoth 'stable' and 'nightly' versions are available for download:\n\n- most people should choose the 'stable' version, as this has been more extensively tested\n- the 'nightly' version includes the latest changes and features, but may sometimes be less reliable\n\nOpenTTD is also available on [Steam](https://store.steampowered.com/app/1536610/OpenTTD/), [GOG.com](https://www.gog.com/game/openttd), and the [Microsoft ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:57:31Z",
+    "homepage": "https://www.openttd.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:koenkk/zigbee2mqtt",
+    "name": "zigbee2mqtt",
+    "title": "Local Zigbee-to-MQTT bridge so lights, sensors, and plugs work without a vendor hub,",
+    "description": "Local Zigbee-to-MQTT bridge so lights, sensors, and plugs work without a vendor hub, in Home Assistant or any MQTT stack.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "Koenkk/zigbee2mqtt",
+    "source": "https://github.com/Koenkk/zigbee2mqtt",
+    "origin": "github",
+    "keywords": [
+      "hacktoberfest"
+    ],
+    "possibilities": [
+      "Local Zigbee-to-MQTT bridge so lights, sensors, and plugs work without a vendor hub, in Home Assistant or any MQTT stack."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "11eb3b11ecf942e1668ffefa250dc039734e30c6",
+      "checkedAt": "2026-12-30T22:42:34.982Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n    <a href=\"https://github.com/koenkk/zigbee2mqtt\">\n        <img width=\"150\" height=\"150\" src=\"images/logo.png\">\n    </a>\n    <br>\n    <br>\n    <div style=\"display: flex;\">\n        <a href=\"https://github.com/Koenkk/zigbee2mqtt/releases\">\n            <img src=\"https://img.shields.io/github/release/koenkk/zigbee2mqtt.svg\">\n        </a>\n        <a href=\"https://www.npmjs.com/package/zigbee2mqtt\">\n            <img src=\"https://img.shields.io/npm/v/zigbee2mqtt\">\n        </a>\n        <a href=\"https://github.com/Koenkk/zigbee2mqtt/actions/workflows/ci.yml\">\n            <img src=\"https://github.com/Koenkk/zigbee2mqtt/actions/workflows/ci.yml/badge.svg\">\n        </a>\n        <a href=\"https://github.com/Koenkk/zigbee2mqtt/actions/workflows/github-code-scanning/codeql\">\n            <img src=\"https://github.com/Koenkk/zigbee2mqtt/actions/workflows/github-code-scanning/codeql/badge.svg\">\n        </a>\n        <a href=\"https://discord.gg/dadfWYE\">\n            <img src=\"https://img.shields.io/discord/556563650429583360.svg\">\n        </a>\n        <a href=\"https://github.com/Koenkk/zigbee2mqtt/stargazers\">\n            <img src=\"https://img.shields.io/github/stars/koenkk/zigbee2mqtt.svg\">\n        </a>\n        <a href=\"https://www.paypal.me/koenkk\">\n            <img src=\"https://img.shields.io/badge/donate-PayPal-blue.svg\">\n        </a>\n    </div>\n    <h1>Zigbee2MQTT  🌉 🐝</h1>\n    <p>\n        Allows you to use your Zigbee devices <b>without</b> the vendor's bridge or gateway.\n    </p>\n    <p>\n        It bridges events and allows you to control your Zigbee devices via MQTT. In this way you can integrate your Zigbee devices with whatever smart home infrastructure you are using.\n    </p>\n</div>\n\n## [Getting started](https://www.zigbee2mqtt.io/guide/getting-started)\n\nT",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:05:24Z",
+    "homepage": "https://www.zigbee2mqtt.io",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Koenkk/zigbee2mqtt/11eb3b11ecf942e1668ffefa250dc039734e30c6/images/architecture-new.png",
+      "creditUrl": "https://github.com/Koenkk/zigbee2mqtt/blob/11eb3b11ecf942e1668ffefa250dc039734e30c6/README.md",
+      "creditLabel": "Project media · Koenkk/zigbee2mqtt",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:arendst/tasmota",
+    "name": "Tasmota",
+    "title": "Open firmware for ESP8266/ESP32 plugs, switches, and sensors with a web UI, MQTT,",
+    "description": "Open firmware for ESP8266/ESP32 plugs, switches, and sensors with a web UI, MQTT, Matter, and local rules—no cloud required.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "arendst/Tasmota",
+    "source": "https://github.com/arendst/Tasmota",
+    "origin": "github",
+    "keywords": [
+      "arduino",
+      "automation",
+      "esp32",
+      "esp8266",
+      "firmware",
+      "iot",
+      "knx",
+      "mqtt",
+      "ota",
+      "smart-home",
+      "sonoff",
+      "tasmota",
+      "tuya"
+    ],
+    "possibilities": [
+      "Open firmware for ESP8266/ESP32 plugs, switches, and sensors with a web UI, MQTT, Matter, and local rules—no cloud required."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a8fabac4bd614558e426632be7b59979dde655f2",
+      "checkedAt": "2026-12-30T22:42:35.789Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Tasmota logo](/tools/logo/TASMOTA_FullLogo_Vector.svg#gh-light-mode-only)![Tasmota logo](/tools/logo/TASMOTA_FullLogo_Vector_White.svg#gh-dark-mode-only)\n\nAlternative firmware for [ESP8266](https://en.wikipedia.org/wiki/ESP8266) and [ESP32](https://en.wikipedia.org/wiki/ESP32) based devices with **easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX**.\n_Written for PlatformIO._\n\n[![GitHub version](https://img.shields.io/github/release/arendst/Tasmota.svg)](http://ota.tasmota.com/tasmota/release)\n[![GitHub download](https://img.shields.io/github/downloads/arendst/Tasmota/total.svg)](https://github.com/arendst/Tasmota/releases/latest)\n[![License](https://img.shields.io/github/license/arendst/Tasmota.svg)](LICENSE.txt)\n[![Discord](https://img.shields.io/discord/479389167382691863.svg?logo=discord&logoColor=white&color=5865F2&label=Discord)](https://discord.gg/Ks2Kzd4)\n\n<hr></hr>\n\n**In light of current events we like to support the people behind _PlatformIO Project_, especially Ivan Kravets, and wish them the strength to help stop the war. See [platformio-is-ukrainian-project-please-help-us-stop-the-war](https://community.platformio.org/t/platformio-is-ukrainian-project-please-help-us-stop-the-war/26330) for what you can do.**\n\n<hr></hr>\n\n## Why Tasmota?\n\nTasmota is open-source firmware born for the **ESP8266**/**ESP8285**, now covering the whole ESP32 family: **ESP32**, **ESP32-S2**, **ESP32-S3**, **ESP32-C2**, **ESP32-C3**, **ESP32-C5**, **ESP32-C6**, **ESP32-C61**, **ESP32-P4**, **ESP32-S31**, with PSRAM and USB/CDC support where available.\n\nIt talks MQTT (v3.1.1 or v5) to your own broker or a cloud one over TLS ([AWS IoT Core](https://tasmota.github.io/docs/AWS-IoT/) and ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T08:14:50Z",
+    "homepage": "https://tasmota.github.io/docs",
+    "defaultBranch": "development",
+    "platformHints": [
+      "Hardware"
+    ]
+  },
+  {
+    "id": "github:homebridge/homebridge",
+    "name": "homebridge",
+    "title": "Lightweight HomeKit (and Matter) bridge that brings non-Apple gadgets into Apple Home",
+    "description": "Lightweight HomeKit (and Matter) bridge that brings non-Apple gadgets into Apple Home and Siri via plugins.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "homebridge/homebridge",
+    "source": "https://github.com/homebridge/homebridge",
+    "origin": "github",
+    "keywords": [
+      "hap",
+      "homebridge",
+      "homekit",
+      "homekit-accessory-protocol",
+      "homekit-api",
+      "homekit-bridge",
+      "siri"
+    ],
+    "possibilities": [
+      "Lightweight HomeKit (and Matter) bridge that brings non-Apple gadgets into Apple Home and Siri via plugins."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d75e4aaffc51f2a394e10080f1890792c277d2a4",
+      "checkedAt": "2026-12-30T22:42:36.731Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n<img align=\"left\" src=\"https://user-images.githubusercontent.com/3979615/59594350-07b45b80-9137-11e9-85fd-e75093ba91a4.png\" alt=\"raspbian\" height=\"75\" width=\"75\"/>\n\n### Raspberry Pi\n\n[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [Install Homebridge on Raspberry Pi OS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)\n\n---\n\n<img align=\"left\" src=\"https://user-images.githubusercontent.com/3979615/59595664-93c78280-9139-11e9-83dc-4d6f9405e788.png\" alt=\"linux\" height=\"75\" width=\"75\"/>\n\n### Linux\n\n[Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux) |\n[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>\n\n---\n\n<img align=\"left\" src=\"https://user-images.githubusercontent.com/3979615/59594527-56fa8c00-9137-11e9-937b-32092dfcff41.png\" alt=\"docker\" height=\"75\" width=\"75\"/>\n\n### Docker\n\n[Install Homebridge on Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker) <br> [Synology](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology) | [Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid) | [QNAP](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP) | [TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later)\n\n---\n\n<img align=\"left\" src=\"https://github.com/user-attachments/assets/c305ca8b-146c-4d43-98b6-ebabb23be290\" alt=\"VM\" height=\"75\" width=\"75\"/>\n\n### ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:17:15Z",
+    "homepage": "https://homebridge.io",
+    "defaultBranch": "latest"
+  },
+  {
+    "id": "github:openhab/openhab-distro",
+    "name": "openhab-distro",
+    "title": "Vendor-neutral Java home automation distribution that unifies bindings, UIs, and rules",
+    "description": "Vendor-neutral Java home automation distribution that unifies bindings, UIs, and rules across many device protocols.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "openhab/openhab-distro",
+    "source": "https://github.com/openhab/openhab-distro",
+    "origin": "github",
+    "keywords": [
+      "homeautomation",
+      "java",
+      "openhab",
+      "smarthome"
+    ],
+    "possibilities": [
+      "Vendor-neutral Java home automation distribution that unifies bindings, UIs, and rules across many device protocols."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "EPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a2fad570110b130dcdef7b9255e02d72fdfddd2e",
+      "checkedAt": "2026-12-30T22:42:37.704Z",
+      "license": "EPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Eclipse Public License - v 2.0\n\n    THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE\n    PUBLIC LICENSE (\"AGREEMENT\"). ANY USE, REPRODUCTION OR DISTRIBUTION\n    OF THE PROGRAM CONSTITUTES RECIPIENT'S ACCEPTANCE OF THIS AGREEMENT.\n\n1. DEFINITIONS\n\n\"Contribution\" means:\n\n  a) in the case of the initia",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nPlease refer to [our tutorials](https://www.openhab.org/docs/tutorial/) on how to get started with openHAB.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T08:56:54Z",
+    "homepage": "https://www.openhab.org/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:tmodloader/tmodloader",
+    "name": "tModLoader",
+    "title": "Mod loader for Terraria so players can make and run community mods on 1.4 and earlier",
+    "description": "Mod loader for Terraria so players can make and run community mods on 1.4 and earlier.",
+    "category": "Games & Interactive Experiences",
+    "categoryIds": [
+      "games"
+    ],
+    "art": "game",
+    "repo": "tModLoader/tModLoader",
+    "source": "https://github.com/tModLoader/tModLoader",
+    "origin": "github",
+    "keywords": [
+      "api",
+      "game",
+      "steam",
+      "terraria",
+      "terraria-modding-api",
+      "tml",
+      "tmodloader"
+    ],
+    "possibilities": [
+      "Mod loader for Terraria so players can make and run community mods on 1.4 and earlier."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c4c4f7be785c8621455f360fb341dc3d729c10a7",
+      "checkedAt": "2026-12-30T22:42:38.793Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright 2019 tModLoader Team\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublic",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# tModLoader, a Terraria modding API [![Build Status](https://travis-ci.org/tModLoader/tModLoader.svg?branch=master)](https://travis-ci.org/tModLoader/tModLoader) [![Discord](https://img.shields.io/discord/103110554649894912.svg?style=flat-square)](https://tmodloader.net/discord)\n\ntModLoader (TML) is an open-source, community-driven, modification and expansion of the Terraria game that makes it possible to make and play mods. TML expands your Terraria adventures with new content to explore created by the Terraria community! TML allows players to create and play Terraria mods and is designed in such a way so that you can play alone or together with friends, with one mod or with multiple mods: choose to play however you like! It is however required that all your friends also install TML if you want to play together; vanilla users can't play with TML users. Find the instructions below to learn how to install TML.\n\n**Note**: the code on this GitHub repository will be ahead of the current released version.\n\n<p align=\"center\" >\n<img src=\"http://i.imgur.com/kdcROYP.png\"/>\n</p>\n\n## Instructions\n\nWant to play or create mods? Or do you want to contribute to tModLoader perhaps?\nClick the text that applies to you.\n\n### [Get tModLoader on Steam](https://store.steampowered.com/app/1281930/tModLoader/)\n\n### [I am a **player**](https://github.com/tModLoader/tModLoader/wiki/tModLoader-guide-for-players) (Play mods)\n\n### [I am a **developer**](https://github.com/tModLoader/tModLoader/wiki/tModLoader-guide-for-developers) (Create mods)\n\n### [I am a **contributor**](https://github.com/tModLoader/tModLoader/wiki/tModLoader-guide-for-contributors) (Help create tModLoader)\n\n## Support us\n\nFirst and foremost, TML is largely a community endeavor: built by the community; used by the community. W",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T20:52:18Z",
+    "homepage": "https://www.tmodloader.net/",
+    "defaultBranch": "1.4.5"
+  },
+  {
+    "id": "github:zwave-js/zwave-js-ui",
+    "name": "zwave-js-ui",
+    "title": "Full Z-Wave control panel and MQTT gateway: pair nodes, update firmware, map the mesh,",
+    "description": "Full Z-Wave control panel and MQTT gateway: pair nodes, update firmware, map the mesh, and expose devices to other hubs.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "zwave-js/zwave-js-ui",
+    "source": "https://github.com/zwave-js/zwave-js-ui",
+    "origin": "github",
+    "keywords": [
+      "control-panel",
+      "hacktoberfest",
+      "mqtt",
+      "ui",
+      "vue",
+      "zwave",
+      "zwave-js-ui",
+      "zwavejs"
+    ],
+    "possibilities": [
+      "Full Z-Wave control panel and MQTT gateway: pair nodes, update firmware, map the mesh, and expose devices to other hubs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "db8ea1c542887453624a7bb61e1814eb673e35d2",
+      "checkedAt": "2026-12-30T22:42:39.812Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2021 Daniel Lando\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, dist",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Z-Wave JS UI\n\n<div>\n  <img style=\"background-color: #fff; border-radius: 15px\" src=\"docs/_images/app_logo.svg\" alt=\"Z-Wave JS UI\">\n</div>\n\n![GitHub package.json version](https://img.shields.io/github/package-json/v/zwave-js/zwave-js-ui)\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)\n[![MadeWithVueJs.com shield](https://madewithvuejs.com/storage/repo-shields/1897-shield.svg)](https://madewithvuejs.com/p/zwave2mqtt/shield-link)\n[![MIT Licence](https://badges.frapsoft.com/os/mit/mit.png)](https://opensource.org/licenses/mit-license.php)\n[![ci](https://github.com/zwave-js/zwave-js-ui/workflows/ci/badge.svg?branch=master)](https://github.com/zwave-js/zwave-js-ui/actions?query=workflow%3Aci+branch%3Amaster)\n[![Docker Release](https://github.com/zwave-js/zwave-js-ui/actions/workflows/docker-release.yml/badge.svg)](https://github.com/zwave-js/zwave-js-ui/actions/workflows/docker-release.yml)\n[![GitHub All Releases](https://img.shields.io/github/downloads/zwave-js/zwave-js-ui/total)](https://github.com/zwave-js/zwave-js-ui/releases)\n[![Coverage Status](https://coveralls.io/repos/github/zwave-js/zwave-js-ui/badge.svg?branch=master)](https://coveralls.io/github/zwave-js/zwave-js-ui?branch=master)\n[![Known Vulnerabilities](https://snyk.io/test/github/zwave-js/zwave-js-ui/badge.svg?targetFile=package.json)](https://snyk.io/test/github/zwave-js/zwave-js-ui?targetFile=package.json)\n\n[![Discord](https://img.shields.io/discord/1111193770935996459?color=D82167&label=Chat%20on%20Discord&logo=Discord&logoColor=ffffff)](https://discord.gg/HFqcyFNfWd)\n\n[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/MVg9wc2HE \"Buy Me A Coffee\") [<img style=\"back",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:31:38Z",
+    "homepage": "https://zwave-js.github.io/zwave-js-ui",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:1technophile/openmqttgateway",
+    "name": "OpenMQTTGateway",
+    "title": "ESP32/ESP8266 firmware that bridges BLE sensors, 433/315/868 MHz radio, infrared, and",
+    "description": "ESP32/ESP8266 firmware that bridges BLE sensors, 433/315/868 MHz radio, infrared, and LoRa to MQTT and Home Assistant.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "1technophile/OpenMQTTGateway",
+    "source": "https://github.com/1technophile/OpenMQTTGateway",
+    "origin": "github",
+    "keywords": [
+      "arduino",
+      "arduino-uno",
+      "ble",
+      "ble-beacons",
+      "bridge",
+      "esp32",
+      "esp8266",
+      "gateway",
+      "home-assistant",
+      "home-automation",
+      "lora",
+      "miflora",
+      "mqtt",
+      "nodemcu",
+      "openhab2",
+      "platformio",
+      "rcswitch",
+      "wemos-d1",
+      "xiaomi"
+    ],
+    "possibilities": [
+      "ESP32/ESP8266 firmware that bridges BLE sensors, 433/315/868 MHz radio, infrared, and LoRa to MQTT and Home Assistant."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "91aed795a7a446d7960a582aa5302eaa0f166005",
+      "checkedAt": "2026-12-30T22:42:40.683Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![Community forum](https://img.shields.io/badge/community-forum-brightgreen.svg)](https://community.openmqttgateway.com)\n\n[![OpenMQTTGateway capabilities](https://github.com/1technophile/OpenMQTTGateway/blob/development/docs/img/OpenMQTTGateway.png)](https://community.openmqttgateway.com)\n\nOpenMQTTGateway aims to unify various technologies and protocols into a single firmware. This reduces the need for multiple physical bridges and streamlines diverse technologies under the widely-used [MQTT](http://mqtt.org/) protocol.\n\n## Sponsors\n\n<a href = \"https://www.emqx.com/en?utm_source=github.com&utm_medium=referral&utm_campaign=OpenMQTTGateway-github-to-emqx-home\"><img src=\"https://github.com/1technophile/OpenMQTTGateway/blob/development/docs/img/EMQ.png\"  height=\"50\"/></a>\n\n## Documentation\n\nThe documentation is [here](https://docs.openmqttgateway.com)\n\nNew to OpenMQTTGateway? Follow the [Getting Started guide](https://docs.openmqttgateway.com/getting-started.html) to flash a board from your browser and see your first sensor data in about 15 minutes.\n\nThe reference sheet, with the list of all functions, pinouts is [here](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=0)\n\n## Upload\n\nUpload OpenMQTTGateway directly from the [upload page](https://docs.openmqttgateway.com/upload/web-install.html) (no additional software required) or [build your own configuration](https://docs.openmqttgateway.com/upload/builds.html) with [PlatformIO](https://platformio.org/).\n\n## Using OpenMQTTGateway ?\nSupport open-source development through sponsorship, it helps keep the project healthy and evolving.\n\n[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/1technophile)\n\n## Pro",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T09:17:00Z",
+    "homepage": "https://docs.openmqttgateway.com",
+    "defaultBranch": "development",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/1technophile/OpenMQTTGateway/91aed795a7a446d7960a582aa5302eaa0f166005/docs/img/OpenMQTTGateway.png",
+      "creditUrl": "https://github.com/1technophile/OpenMQTTGateway/blob/91aed795a7a446d7960a582aa5302eaa0f166005/README.md",
+      "creditLabel": "Project media · 1technophile/OpenMQTTGateway",
+      "kind": "media"
+    },
+    "platformHints": [
+      "Hardware"
+    ]
+  },
+  {
+    "id": "github:f4exb/sdrangel",
+    "name": "sdrangel",
+    "title": "Cross-platform SDR receive/transmit suite with spectrum tools and built-in decoders",
+    "description": "Cross-platform SDR receive/transmit suite with spectrum tools and built-in decoders for many radio modes and dongles.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "f4exb/sdrangel",
+    "source": "https://github.com/f4exb/sdrangel",
+    "origin": "github",
+    "keywords": [
+      "airspy",
+      "airspyhf",
+      "bladerf",
+      "d-star",
+      "dmr",
+      "dpmr",
+      "funcube",
+      "funcube-dongle",
+      "hackrf",
+      "limesdr",
+      "plutosdr",
+      "receiver",
+      "rtl-sdr",
+      "sdr",
+      "sdrplay",
+      "transmitter",
+      "ysf"
+    ],
+    "possibilities": [
+      "Cross-platform SDR receive/transmit suite with spectrum tools and built-in decoders for many radio modes and dongles."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e7117bd037e452d3d6253939956abab0a7d68bfb",
+      "checkedAt": "2026-12-30T22:42:41.558Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "Readme.md",
+      "readmeExcerpt": "![SDR Angel banner](doc/img/sdrangel_banner.png)\n\n**SDRangel** is an open-source Qt5 / OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.\n\nLicense : [![License](https://img.shields.io/github/license/f4exb/sdrangel)](https://github.com/f4exb/sdrangel/blob/master/LICENSE)\nLatest Release : [![GitHub release](https://img.shields.io/github/release/f4exb/sdrangel.svg)](https://github.com/f4exb/sdrangel/releases/latest)\nSource : [![Commits since last release](https://img.shields.io/github/commits-since/f4exb/sdrangel/latest)](https://github.com/f4exb/sdrangel/commits/master/) [![Size](https://img.shields.io/github/repo-size/f4exb/sdrangel)](https://github.com/f4exb/sdrangel)\nDownloads : [![Github All Releases](https://img.shields.io/github/downloads/f4exb/sdrangel/total.svg)](https://github.com/f4exb/sdrangel/releases/latest)\n\nAnalysis : [![Coverity Scan Build Status](https://img.shields.io/coverity/scan/33161.svg)](https://scan.coverity.com/projects/f4exb-sdrangel) [![Codacy grade](https://img.shields.io/codacy/grade/21c6814b9f4c4ce68419463e8a6ad57d)](https://app.codacy.com/gh/f4exb/sdrangel/dashboard)\n\nIssues : [![open issues](https://img.shields.io/github/issues/f4exb/sdrangel.svg)](https://github.com/f4exb/sdrangel/issues)\n[![closed issues](https://img.shields.io/github/issues-closed/f4exb/sdrangel.svg)](https://github.com/f4exb/sdrangel/issues?q=is%3Aissue+is%3Aclosed)\n\n**Wiki**: Most of the information and documentation related to SDRangel can be found in the [Wiki](https://github.com/f4exb/sdrangel/wiki). Please make sure to check it in case of questions or trouble and before you post issues on GitHub. You may also seek help from other users using the discussion group below. Before running the program, make sure you read at least the [Home](https://github",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:19:01Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/f4exb/sdrangel/e7117bd037e452d3d6253939956abab0a7d68bfb/doc/img/sdrangel_banner.png",
+      "creditUrl": "https://github.com/f4exb/sdrangel/blob/e7117bd037e452d3d6253939956abab0a7d68bfb/Readme.md",
+      "creditLabel": "Project header · f4exb/sdrangel",
+      "kind": "header"
+    }
+  },
+  {
+    "id": "github:merbanan/rtl_433",
+    "name": "rtl_433",
+    "title": "Decoder for ISM-band weather stations, remotes, TPMS, and other 433/868/915 MHz",
+    "description": "Decoder for ISM-band weather stations, remotes, TPMS, and other 433/868/915 MHz gadgets using RTL-SDR or similar radios.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "merbanan/rtl_433",
+    "source": "https://github.com/merbanan/rtl_433",
+    "origin": "github",
+    "keywords": [
+      "433mhz",
+      "rf",
+      "rtl-sdr",
+      "sdr",
+      "sensors",
+      "signal-processing"
+    ],
+    "possibilities": [
+      "Decoder for ISM-band weather stations, remotes, TPMS, and other 433/868/915 MHz gadgets using RTL-SDR or similar radios."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c0db48eb3ea6ee58c41a312520aeb40193ebb438",
+      "checkedAt": "2026-12-30T22:42:42.464Z",
+      "license": "GPL-2.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nLinux (Debian, Ubuntu): `sudo apt install rtl-433`. For other distributions see [repology](https://repology.org/project/rtl-433/versions) or [pkgs.org](https://pkgs.org/download/rtl-433).\n\nFreeBSD: `pkg install rtl-433`.\n\nMacOS: `brew install rtl_433`.\n\nDocker images with rtl_433 are available [on the github page of hertzg](https://github.com/hertzg/rtl_433_docker).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T12:10:04Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433/c0db48eb3ea6ee58c41a312520aeb40193ebb438/docs/screenshot.png",
+      "creditUrl": "https://github.com/merbanan/rtl_433/blob/c0db48eb3ea6ee58c41a312520aeb40193ebb438/README.md",
+      "creditLabel": "Screenshot · merbanan/rtl_433",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:evcc-io/evcc",
+    "name": "evcc",
+    "title": "Local smart-charging and home energy controller that ties wallboxes, solar, batteries,",
+    "description": "Local smart-charging and home energy controller that ties wallboxes, solar, batteries, meters, and tariffs together.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "evcc-io/evcc",
+    "source": "https://github.com/evcc-io/evcc",
+    "origin": "github",
+    "keywords": [
+      "battery",
+      "charger",
+      "eebus",
+      "emobility",
+      "golang",
+      "home-automation",
+      "modbus",
+      "mqtt",
+      "ocpp",
+      "pv",
+      "semp",
+      "solar",
+      "sunspec",
+      "wallbox"
+    ],
+    "possibilities": [
+      "Local smart-charging and home energy controller that ties wallboxes, solar, batteries, meters, and tariffs together."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ad4a1f1a306d8c566657f4c97a058a2cd09c4ec9",
+      "checkedAt": "2026-12-30T22:42:45.850Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) evcc.io (andig, naltatis, premultiply)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nYou'll find everything you need in our [documentation](https://docs.evcc.io/en/).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:22:42Z",
+    "homepage": "https://evcc.io",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/evcc-io/evcc/ad4a1f1a306d8c566657f4c97a058a2cd09c4ec9/assets/github/screenshot.webp",
+      "creditUrl": "https://github.com/evcc-io/evcc/blob/ad4a1f1a306d8c566657f4c97a058a2cd09c4ec9/README.md",
+      "creditLabel": "Screenshot · evcc-io/evcc",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:meshcore-dev/meshcore",
+    "name": "MeshCore",
+    "title": "Lightweight LoRa mesh firmware for off-grid multi-hop text on cheap packet radios,",
+    "description": "Lightweight LoRa mesh firmware for off-grid multi-hop text on cheap packet radios, with companion and repeater builds.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "meshcore-dev/MeshCore",
+    "source": "https://github.com/meshcore-dev/MeshCore",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Lightweight LoRa mesh firmware for off-grid multi-hop text on cheap packet radios, with companion and repeater builds."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0ec908371c9e3e6c9244edff323990cfcf794a88",
+      "checkedAt": "2026-12-30T22:42:46.758Z",
+      "license": "MIT",
+      "licensePath": "license.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2025 Scott Powell / rippleradios.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## About MeshCore\n\nMeshCore is a lightweight, portable C++ library that enables multi-hop packet routing for embedded projects using LoRa and other packet radios. It is designed for developers who want to create resilient, decentralized communication networks that work without the internet.\n\n## 🔍 What is MeshCore?\n\nMeshCore now supports a range of LoRa devices, allowing for easy flashing without the need to compile firmware manually. Users can flash a pre-built binary using tools like Adafruit ESPTool and interact with the network through a serial console.\nMeshCore provides the ability to create wireless mesh networks, similar to Meshtastic and Reticulum but with a focus on lightweight multi-hop packet routing for embedded projects. Unlike Meshtastic, which is tailored for casual LoRa communication, or Reticulum, which offers advanced networking, MeshCore balances simplicity with scalability, making it ideal for custom embedded solutions, where devices (nodes) can communicate over long distances by relaying messages through intermediate nodes. This is especially useful in off-grid, emergency, or tactical situations where traditional communication infrastructure is unavailable.\n\n## ⚡ Key Features\n\n* Multi-Hop Packet Routing\n  * Devices can forward messages across multiple nodes, extending range beyond a single radio's reach.\n  * Supports up to a configurable number of hops to balance network efficiency and prevent excessive traffic.\n  * Nodes use fixed roles where \"Companion\" nodes are not repeating messages at all to prevent adverse routing paths from being used.\n* Supports LoRa Radios – Works with Heltec, RAK Wireless, and other LoRa-based hardware.\n* Decentralized & Resilient – No central server or internet required; the network is self-healing.\n* Low Power Consumpti",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T13:13:54Z",
+    "homepage": "https://meshcore.io",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:gladysassistant/gladys",
+    "name": "Gladys",
+    "title": "Privacy-first local home assistant with one-click integrations, dashboards, and",
+    "description": "Privacy-first local home assistant with one-click integrations, dashboards, and Raspberry Pi / Docker installs.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "GladysAssistant/Gladys",
+    "source": "https://github.com/GladysAssistant/Gladys",
+    "origin": "github",
+    "keywords": [
+      "assistant",
+      "automation",
+      "gladys",
+      "home",
+      "home-automation",
+      "iot",
+      "nodejs",
+      "raspberry-pi",
+      "smarthome"
+    ],
+    "possibilities": [
+      "Privacy-first local home assistant with one-click integrations, dashboards, and Raspberry Pi / Docker installs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0dccd39600d80a2bff99d8c6a5e5220ad581d1f9",
+      "checkedAt": "2026-12-30T22:42:47.683Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License\" shall mean the terms and conditions for use, reproduction,\n    and distribution as defined by Section",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<h1 align=\"center\">\n  <br>\n  <img src=\"https://gladysassistant.com/en/img/external/github-gladys-logo.png\" width=\"200\" alt=\"Gladys Assistant Logo\" />\n  <br>\n  Gladys Assistant\n</h1>\n\n<h4 align=\"center\">Your privacy-first, open-source smart home assistant</h4>\n\n<p align=\"center\">\n  <a href=\"https://github.com/GladysAssistant/Gladys/actions/workflows/docker-master-test.yml\"><img src=\"https://github.com/GladysAssistant/Gladys/actions/workflows/docker-master-test.yml/badge.svg\" alt=\"CI status\" /></a>\n  <a href=\"https://codecov.io/gh/GladysAssistant/Gladys\"><img src=\"https://codecov.io/gh/GladysAssistant/Gladys/branch/master/graph/badge.svg\" alt=\"Codecov\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache%202.0-blue.svg\" alt=\"License: Apache 2.0\" /></a>\n  <a href=\"https://community.gladysassistant.com/\"><img src=\"https://img.shields.io/badge/community-forum-orange.svg\" alt=\"Community forum\" /></a>\n  <a href=\".github/CONTRIBUTING.md\"><img src=\"https://img.shields.io/badge/PRs-welcome-brightgreen.svg\" alt=\"PRs welcome\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#-try-gladys-assistant\">Try It</a> •\n  <a href=\"#-getting-started\">Getting Started</a> •\n  <a href=\"#-contribute-to-gladys\">Contribute</a> •\n  <a href=\"#-contributors\">Contributors</a> •\n  <a href=\"#-license\">License</a>\n</p>\n\n<p align=\"center\">\n  <img src=\".github/images/gladys-dashboard-en.webp\" alt=\"Gladys Assistant dashboard\" />\n</p>\n\n---\n\n## 🚀 Try Gladys Assistant\n\nSpin up a local Gladys Assistant instance in seconds using Docker:\n\n```bash\nsudo docker run -d \\\n  --log-driver json-file \\\n  --log-opt max-size=10m \\\n  --cgroupns=host \\\n  --restart=always \\\n  --privileged \\\n  --network=host \\\n  --name gladys \\\n  -e NODE_ENV=production \\\n  -e SERVER_PORT=80 \\\n  -e TZ=Europe/Paris \\\n  -e SQ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T07:29:44Z",
+    "homepage": "https://gladysassistant.com",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/GladysAssistant/Gladys/0dccd39600d80a2bff99d8c6a5e5220ad581d1f9/.github/images/gladys-dashboard-en.webp",
+      "creditUrl": "https://github.com/GladysAssistant/Gladys/blob/0dccd39600d80a2bff99d8c6a5e5220ad581d1f9/README.md",
+      "creditLabel": "Screenshot · GladysAssistant/Gladys",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:michaing/dietpi",
+    "name": "DietPi",
+    "title": "Lightweight Debian OS for Raspberry Pi and other SBCs with a software catalog for",
+    "description": "Lightweight Debian OS for Raspberry Pi and other SBCs with a software catalog for self-hosted home services.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "MichaIng/DietPi",
+    "source": "https://github.com/MichaIng/DietPi",
+    "origin": "github",
+    "keywords": [
+      "bash",
+      "debian",
+      "dietpi",
+      "lightweight",
+      "nanopi",
+      "odroid",
+      "optimization",
+      "orangepi",
+      "pine64",
+      "radxa",
+      "raspberrypi",
+      "risc-v",
+      "sbc",
+      "shell"
+    ],
+    "possibilities": [
+      "Lightweight Debian OS for Raspberry Pi and other SBCs with a software catalog for self-hosted home services."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "509a4481a563830a61231c2d41523a0ccb319bc8",
+      "checkedAt": "2026-12-30T22:42:48.593Z",
+      "license": "GPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<h1 align=\"center\"><img src=\"https://raw.githubusercontent.com/MichaIng/DietPi-Website/master/images/dietpi-logo_180x180.png\" alt=\"DietPi logo\" width=\"180\" height=\"180\" loading=\"lazy\"></h1>\n<p align=\"center\">\n\t<b>Lightweight justice for your single-board computer!</b>\n\t<br><br>\n\toptimised • simplified • for everyone\n\t<br><br>\n\t<a href=\"https://dietpi.com/\" target=\"_blank\" rel=\"noopener\">Website</a> • <a href=\"https://dietpi.com/#download\" target=\"_blank\" rel=\"noopener\">Downloads</a> • <a href=\"https://dietpi.com/docs/\" target=\"_blank\" rel=\"noopener\">Documentation</a> • <a href=\"https://dietpi.com/forum/\" target=\"_blank\" rel=\"noopener\">Forum</a> • <a href=\"https://dietpi.com/blog/\" target=\"_blank\" rel=\"noopener\">Blog</a>\n</p>\n<hr>\n<p align=\"center\">\n\t<strong>Ready to run</strong> optimised software choices with <a href=\"https://dietpi.com/dietpi-software.html\" target=\"_blank\" rel=\"noopener\"><strong>dietpi-software</strong></a>\n\t<br>Feature-rich configuration tool for your device with <strong>dietpi-config</strong>.\n</p>\n<hr>\n\n## Introduction\n\nDietPi is an extremely lightweight Debian-based OS. It is highly optimised for minimal CPU and RAM resource usage, ensuring your SBC always runs at its maximum potential.\n\nThe **dietpi programs** use lightweight whiptail menus. You'll spend more time enjoying DietPi and applications you need and less time staring at the command line.\n\nUse `dietpi-software` to quick and easy install **Ready to Run** & **Optimised** applications for your system. DietPi will do all the necessary configurations, including starting the services. Few highlights: [Desktop Environments](https://dietpi.com/docs/software/desktop/), [Remote Desktop Access](https://dietpi.com/docs/software/remote_desktop/), [Media Systems & Players](https://dietpi.com/docs/soft",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T04:44:04Z",
+    "homepage": "https://dietpi.com/",
+    "defaultBranch": "dev"
+  },
+  {
+    "id": "github:icewhaletech/casaos",
+    "name": "CasaOS",
+    "title": "Browser personal-cloud dashboard for Raspberry Pi and mini PCs: one-click Docker apps,",
+    "description": "Browser personal-cloud dashboard for Raspberry Pi and mini PCs: one-click Docker apps, files, and home widgets.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "IceWhaleTech/CasaOS",
+    "source": "https://github.com/IceWhaleTech/CasaOS",
+    "origin": "github",
+    "keywords": [
+      "casaos",
+      "docker",
+      "golang",
+      "home-automation",
+      "home-cloud",
+      "home-server",
+      "iot",
+      "raspberry",
+      "self-hosted",
+      "vuejs"
+    ],
+    "possibilities": [
+      "Browser personal-cloud dashboard for Raspberry Pi and mini PCs: one-click Docker apps, files, and home widgets."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e099dd6b4982a264663df2536a55bfea2ae5448a",
+      "checkedAt": "2026-12-30T22:42:49.478Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nCasaOS fully supports ZimaBoard, Intel NUC, and Raspberry Pi. Also, more computers and development boards and fully compatible with Ubuntu, Debian, Raspberry Pi OS, and CentOS with one-liner installation.\n\n### Hardware Compatibility\n\n- amd64 / x86-64\n- arm64\n- armv7\n\n### System Compatibility\n\nOfficial Support\n- Debian 12 (✅ Tested, Recommended)\n- Ubuntu Server 20.04 (✅ Tested)\n- Raspberry Pi OS (✅ Tested)\n\nCommunity Support\n- Elementary 6.1 (✅ Tested)\n- Armbian 22.04 (✅ Tested)\n- Alpine (🚧 Not Fully Tested Yet)\n- OpenWrt (🚧 Not Fully Tested Yet)\n- ArchLinux (🚧 Not Fully Tested Yet)\n\n### Quick Setup CasaOS\n\nFreshly install a system from the list above and run this command:\n\n```sh\nwget -qO- https://get.casaos.io | sudo bash\n```\n\nor\n\n```sh\ncurl -fsSL https://get.casaos.io | sudo bash\n```\n\n### Update CasaOS\n\nCasaOS can be updated from the User Interface (UI), via `Settings ... Update`.  \n\nAlternatively it can be updated from a terminal session.  To update from a terminal session, it must be done either from a secure shell (ssh) session to the device or from a directly attached terminal and keyboard to the device running CasaOS, this cannot be done from the terminal via the CasaOS User Interface (UI).  To update to the latest release of CasaOS from a terminal session run this command:\n\n```sh\nwget -qO- https://get.casaos.io/update | sudo bash\n```\n\nor\n\n```sh\ncurl -fsSL https://get.casaos.io/update | sudo bash\n```\n\nTo determine version of CasaOS from a terminal session run this command:\n\n```sh\ncasaos -v\n```\n\n\n\n### Uninstall CasaOS\n\n\nv0.3.3 or newer\n\n```sh\ncasaos-uninstall\n```\n\nBefore v0.3.3\n\n```sh\ncurl -fsSL https://get.icewhale.io/casaos-uninstall.sh | sudo bash\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-17T03:51:16Z",
+    "homepage": "https://casaos.zimaspace.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/IceWhaleTech/CasaOS/e099dd6b4982a264663df2536a55bfea2ae5448a/snapshot-dark.jpg",
+      "creditUrl": "https://github.com/IceWhaleTech/CasaOS/blob/e099dd6b4982a264663df2536a55bfea2ae5448a/README.md",
+      "creditLabel": "Screenshot · IceWhaleTech/CasaOS",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:pi-hole/pi-hole",
+    "name": "pi-hole",
+    "title": "Network-wide DNS sinkhole that blocks ads and trackers for every device on a home LAN,",
+    "description": "Network-wide DNS sinkhole that blocks ads and trackers for every device on a home LAN, classically on a Raspberry Pi.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "pi-hole/pi-hole",
+    "source": "https://github.com/pi-hole/pi-hole",
+    "origin": "github",
+    "keywords": [
+      "ad-blocker",
+      "blocker",
+      "cloud",
+      "dashboard",
+      "dhcp",
+      "dhcp-server",
+      "dns-server",
+      "dnsmasq",
+      "pi-hole",
+      "raspberry-pi",
+      "shell"
+    ],
+    "possibilities": [
+      "Network-wide DNS sinkhole that blocks ads and trackers for every device on a home LAN, classically on a Raspberry Pi."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f961c0b318cbfdb2e3e628e2f60c35952a915968",
+      "checkedAt": "2026-12-30T22:42:50.435Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright (C) 2017 Pi-hole, LLC (https://pi-hole.net)\nPi-hole Core\n\nThis software is licensed under the European Union Public License (EUPL)\nThe license is available in the 22 official languages of the EU. The English version is included here.\nPlease see https://joinup.ec.europa.eu/community/eupl/og_page/eupl for offic",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!-- markdownlint-configure-file { \"MD004\": { \"style\": \"consistent\" } } -->\n<!-- markdownlint-disable MD033 -->\n#\n\n<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/pi-hole/graphics/refs/heads/master/Vortex/vortex_with_text.svg\" alt=\"Pi-hole website\" width=\"168\" height=\"270\">\n  <br>\n  <strong>Network-wide ad blocking via your own Linux hardware</strong>\n</p>\n\n<!-- markdownlint-enable MD033 -->\n\nThe Pi-hole® is a [DNS sinkhole](https://en.wikipedia.org/wiki/DNS_Sinkhole) that protects your devices from unwanted content without installing any client-side software.\n\n- **Easy-to-install**: our dialogs walk you through the simple installation process in less than ten minutes\n- **Resolute**: content is blocked in _non-browser locations_, such as ad-laden mobile apps and smart TVs\n- **Responsive**: seamlessly speeds up the feel of everyday browsing by caching DNS queries\n- **Lightweight**: runs smoothly with [minimal hardware and software requirements](https://docs.pi-hole.net/main/prerequisites/)\n- **Robust**: a command-line interface that is quality assured for interoperability\n- **Insightful**: a beautiful responsive Web Interface dashboard to view and control your Pi-hole\n- **Versatile**: can optionally function as a [DHCP server](https://discourse.pi-hole.net/t/how-do-i-use-pi-holes-built-in-dhcp-server-and-why-would-i-want-to/3026), ensuring _all_ your devices are protected automatically\n- **Scalable**: [capable of handling hundreds of millions of queries](https://pi-hole.net/2017/05/24/how-much-traffic-can-pi-hole-handle/) when installed on server-grade hardware\n- **Modern**: blocks ads over both IPv4 and IPv6\n- **Free**: open source software that helps ensure _you_ are the sole person in control of your privacy\n\n-----\n\n## One-Step Automated Install\n\nThos",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:32:53Z",
+    "homepage": "https://pi-hole.net",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:magicmirrororg/magicmirror",
+    "name": "MagicMirror",
+    "title": "Modular smart-mirror platform for Raspberry Pi: calendar, weather, news, and community",
+    "description": "Modular smart-mirror platform for Raspberry Pi: calendar, weather, news, and community modules on a hallway display.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "MagicMirrorOrg/MagicMirror",
+    "source": "https://github.com/MagicMirrorOrg/MagicMirror",
+    "origin": "github",
+    "keywords": [
+      "domotics",
+      "javascript",
+      "magicmirror",
+      "mirror",
+      "raspberry-pi",
+      "smarthome"
+    ],
+    "possibilities": [
+      "Modular smart-mirror platform for Raspberry Pi: calendar, weather, news, and community modules on a hallway display."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f138f5b690ceab6450f55c852ac81d268363f563",
+      "checkedAt": "2026-12-30T22:42:51.373Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# The MIT License (MIT)\n\nCopyright © 2016-2026 Michael Teeuw\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the “Software”), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merg",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# ![MagicMirror²: The open source modular smart mirror platform.](.github/header.png)\n\n<p style=\"text-align: center\">\n  <a href=\"https://choosealicense.com/licenses/mit\">\n  <img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"License\">\n </a>\n <img src=\"https://img.shields.io/github/actions/workflow/status/magicmirrororg/magicmirror/automated-tests.yaml\" alt=\"GitHub Actions\">\n <img src=\"https://img.shields.io/github/check-runs/magicmirrororg/magicmirror/master\" alt=\"Build Status\">\n <a href=\"https://github.com/MagicMirrorOrg/MagicMirror\">\n  <img src=\"https://img.shields.io/github/stars/magicmirrororg/magicmirror?style=social\" alt=\"GitHub Stars\">\n </a>\n</p>\n\n**MagicMirror²** is an open source modular smart mirror platform. With a growing list of installable modules, the **MagicMirror²** allows you to convert your hallway or bathroom mirror into your personal assistant. **MagicMirror²** is built by the creator of [the original MagicMirror](https://michaelteeuw.nl/tagged/magicmirror) with the incredible help of a [growing community of contributors](https://github.com/MagicMirrorOrg/MagicMirror/graphs/contributors).\n\nMagicMirror² focuses on a modular plugin system and uses [Electron](https://www.electronjs.org/) as an application wrapper. So no more web server or browser installs necessary!\n\n![Animated demonstration of MagicMirror²](https://magicmirror.builders/img/demo.gif)\n\n## Documentation\n\nFor the full documentation including **[installation instructions](https://docs.magicmirror.builders/getting-started/installation.html)**, please visit our dedicated documentation website: [https://docs.magicmirror.builders](https://docs.magicmirror.builders).\n\n## Links\n\n- Website: [https://magicmirror.builders](https://magicmirror.builders)\n- Documentation: [https://docs.m",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:46:17Z",
+    "homepage": "https://magicmirror.builders",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:eudoxia0/hashcards",
+    "name": "hashcards",
+    "title": "Study from Markdown flashcards in a local browser session, with FSRS scheduling and",
+    "description": "Study from Markdown flashcards in a local browser session, with FSRS scheduling and Git-friendly decks.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "eudoxia0/hashcards",
+    "source": "https://github.com/eudoxia0/hashcards",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Study from Markdown flashcards in a local browser session, with FSRS scheduling and Git-friendly decks."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "987e06b737bb1ee3145c6f55796d15d270d5558c",
+      "checkedAt": "2026-12-30T22:42:52.228Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nYou can download a binary from the the [releases](https://github.com/eudoxia0/hashcards/releases) page.\n\nIf you have [cargo] installed, you can run:\n\n```\n$ cargo install hashcards\n```\n\nOn Arch Linux, you can install it from [AUR](https://aur.archlinux.org/packages/hashcards-bin).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T00:06:07Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/eudoxia0/hashcards/987e06b737bb1ee3145c6f55796d15d270d5558c/.github/screenshots/screenshot.webp",
+      "creditUrl": "https://github.com/eudoxia0/hashcards/blob/987e06b737bb1ee3145c6f55796d15d270d5558c/README.md",
+      "creditLabel": "Screenshot · eudoxia0/hashcards",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:raspap/raspap-webgui",
+    "name": "raspap-webgui",
+    "title": "Full-featured wireless router and AP web UI for Raspberry Pi and other Debian boards,",
+    "description": "Full-featured wireless router and AP web UI for Raspberry Pi and other Debian boards, including Pi-hole DNS handoff.",
+    "category": "Smart Home & Gadgets",
+    "categoryIds": [
+      "home"
+    ],
+    "art": "home",
+    "repo": "RaspAP/raspap-webgui",
+    "source": "https://github.com/RaspAP/raspap-webgui",
+    "origin": "github",
+    "keywords": [
+      "armbian",
+      "debian",
+      "dnsmasq",
+      "hostapd",
+      "iot",
+      "kali-linux",
+      "lighttpd",
+      "networking",
+      "orangepi",
+      "raspap",
+      "raspberry-pi",
+      "raspberrypi",
+      "router",
+      "rpi",
+      "wi-fi",
+      "wifi",
+      "wireless"
+    ],
+    "possibilities": [
+      "Full-featured wireless router and AP web UI for Raspberry Pi and other Debian boards, including Pi-hole DNS handoff."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "01d22edf8d22808d4f6ac95bc2149c421879da2c",
+      "checkedAt": "2026-12-30T22:42:53.236Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\nRaspAP gives you two different ways to get up and running quickly. The simplest and recommended approach is to use a custom Raspberry Pi OS image with RaspAP preinstalled. This option eliminates guesswork and gives you a base upon which to build. Alternatively, you may execute the Quick installer on an existing [compatible OS](https://docs.raspap.com/#compatible-operating-systems).\n\n### Pre-built image\nCustom Raspberry Pi OS Lite images with the latest RaspAP are available for [direct download](https://github.com/RaspAP/raspap-webgui/releases/latest). This includes both 32- and 64-bit builds for ARM architectures.\n\n| Operating system | Debian version | Kernel version | RaspAP version | Size |\n| ------------ | -------------- | -------------- | -------------- | ---- |\n| Raspberry Pi OS (64-bit) Lite | 13 (trixie) | 6.18 | Latest | 826 MB |\n| Raspberry Pi OS (32-bit) Lite | 13 (trixie) | 6.18 | Latest | 799 MB |\n\nThese images are automatically generated with each release of RaspAP. You may choose between an `arm64` or `armhf` (32-bit) based build. Refer to [this resource](https://www.raspberrypi.com/software/operating-systems/) to ensure compatibility with your hardware.\n\nAfter downloading your desired image from the [latest release page](https://github.com/RaspAP/raspap-webgui/releases/latest), use a utility such as the Raspberry Pi Imager or [balenaEtcher](https://www.balena.io/etcher) to flash the OS image onto a microSD card. Insert the card into your device and boot it up. The latest RaspAP release version with the most popular optional components will be active and ready for you to configure.\n\n### Quick installer\nAlternatively, start with a clean install of a [latest release of Raspberry Pi OS](https://www.raspberrypi.org/software/operating-systems/). ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-20T17:41:08Z",
+    "homepage": "https://raspap.com/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/81991ee7-b83d-4785-bcf7-33d15d16fae6",
+      "creditUrl": "https://github.com/RaspAP/raspap-webgui/blob/01d22edf8d22808d4f6ac95bc2149c421879da2c/README.md",
+      "creditLabel": "Screenshot · RaspAP/raspap-webgui",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:frappe/lms",
+    "name": "lms",
+    "title": "Self-host courses with chapters, live batches, quizzes, assignments, and certificates",
+    "description": "Self-host courses with chapters, live batches, quizzes, assignments, and certificates.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "frappe/lms",
+    "source": "https://github.com/frappe/lms",
+    "origin": "github",
+    "keywords": [
+      "courses-management-system",
+      "education",
+      "frappe",
+      "hacktoberfest",
+      "javascript",
+      "learning",
+      "learning-management-system",
+      "lms",
+      "online-course-platform",
+      "online-learning",
+      "open-source",
+      "python"
+    ],
+    "possibilities": [
+      "Self-host courses with chapters, live batches, quizzes, assignments, and certificates."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "88dd6c5d244a9810181d7e862a0e318c5b07e65d",
+      "checkedAt": "2026-12-30T22:42:54.319Z",
+      "license": "AGPL-3.0",
+      "licensePath": "license.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n   Version 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n        Preamble\n\nThe GNU Affero General Public License is a free,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\" markdown=\"1\">\n\n<img src=\".github/lms-logo.png\" alt=\"Frappe Learning logo\" width=\"80\" height=\"80\"/>\n<h1>Frappe Learning</h1>\n\n**Easy to use, open source, Learning Management System**\n\n</div>\n\n\n<div align=\"center\">\n\t<img src=\".github/hero.png?v=5\" alt=\"Hero Image\" width=\"72%\" />\n</div>\n<br />\n<div align=\"center\">\n\t<a href=\"https://frappe.io/learning\">Website</a>\n\t-\n\t<a href=\"https://docs.frappe.io/learning\">Documentation</a>\n</div>\n<br />\n<div align=\"center\">\n\t<a href=\"https://github.com/frappe/lms/actions?query=branch%3Adevelop+event%3Aworkflow_dispatch\"><img src=\"https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffrappe%2Flms%2Fbranch-test-badges%2Fdevelop.json\" alt=\"develop branch tests\" /></a>\n\t<a href=\"https://github.com/frappe/lms/actions?query=branch%3Aversion-16-hotfix+event%3Aworkflow_dispatch\"><img src=\"https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffrappe%2Flms%2Fbranch-test-badges%2Fversion-16-hotfix.json\" alt=\"version-16-hotfix branch tests\" /></a>\n\t<a href=\"https://github.com/frappe/lms/actions?query=branch%3Aversion-16+event%3Aworkflow_dispatch\"><img src=\"https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffrappe%2Flms%2Fbranch-test-badges%2Fversion-16.json\" alt=\"version-16 branch tests\" /></a>\n</div>\n\n## Frappe Learning\nFrappe Learning is an easy-to-use learning system that helps you bring structure to your content.\n\n### Motivation\nIn 2021, we were looking for a Learning Management System to launch Mon.School for FOSS United. We checked out Moodle, but it didn’t feel right. The forms were unnecessarily lengthy and the UI was confusing. It shouldn't be this hard to create a course right? So I started making a learning system for Mon.School which soon beca",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:28:07Z",
+    "homepage": "https://frappe.io/learning",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:classroomio/classroomio",
+    "name": "classroomio",
+    "title": "Host branded academies with cohorts, certifications, and an AI lesson tutor",
+    "description": "Host branded academies with cohorts, certifications, and an AI lesson tutor.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "classroomio/classroomio",
+    "source": "https://github.com/classroomio/classroomio",
+    "origin": "github",
+    "keywords": [
+      "assignments",
+      "blended-learning",
+      "classroom",
+      "classroom-app",
+      "classroom-management",
+      "classroom-tools",
+      "course",
+      "coursera",
+      "edtech",
+      "education",
+      "google-classroom",
+      "learning",
+      "lms",
+      "supabase",
+      "svelte",
+      "sveltekit",
+      "udemy",
+      "virtual-classroom",
+      "web"
+    ],
+    "possibilities": [
+      "Host branded academies with cohorts, certifications, and an AI lesson tutor."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d154f110445696d98de1f4fe470fa8112cd20575",
+      "checkedAt": "2026-12-30T22:42:55.368Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nTo get a local copy up and running, please follow these simple steps.\n\n### Prerequisites\n\nHere is what you need to be able to run ClassroomIO.com\n\n- **[Node.js](https://nodejs.org/)** (Version: 24.22.1, see `.nvmrc`) — _required_\n- **[pnpm](https://pnpm.io/installation)** (v10) — _required_; the package scripts call `pnpm` directly, so npm/yarn are not substitutes\n- **[Docker](https://docs.docker.com/engine/install/)** — _required_; runs Postgres + Redis (no local install of those needed)\n\n### Project Structure\n\nThis repo is a monorepo that consists of these primary apps:\n\n1. `website`: The landing page of ClassroomIO hosted [here](https://classroomio.com)\n2. `api`: The api service that handles PDF, video processing, Emailing and Notifications.\n3. `dashboard`: The web application that runs the learning management system hosted [here](https://app.classroomio.com).\n4. `zapier`: The Zapier integration app that connects ClassroomIO to thousands of apps through triggers and actions.\n5. `docs`: Official documentation of ClassroomIO hosted [here](https://classroomio.com/docs)\n\nThe repository also contains shared packages under `packages/` (for example `packages/db`, `packages/utils`, and `packages/ui`).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:38:31Z",
+    "homepage": "https://classroomio.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/classroomio/classroomio/d154f110445696d98de1f4fe470fa8112cd20575/apps/website/static/og/classroomio.png",
+      "creditUrl": "https://github.com/classroomio/classroomio/blob/d154f110445696d98de1f4fe470fa8112cd20575/README.md",
+      "creditLabel": "Project media · classroomio/classroomio",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:zibhelina/etude",
+    "name": "etude",
+    "title": "Local-first flashcards and Markdown notes with FSRS-6, Anki import, exam deadlines,",
+    "description": "Local-first flashcards and Markdown notes with FSRS-6, Anki import, exam deadlines, and a study web app.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "Zibhelina/etude",
+    "source": "https://github.com/Zibhelina/etude",
+    "origin": "github",
+    "keywords": [
+      "active-recall",
+      "ai-agents",
+      "ai-tutor",
+      "anki",
+      "anki-alternative",
+      "flashcards",
+      "fsrs",
+      "local-first",
+      "markdown",
+      "mcp",
+      "note-taking",
+      "notes",
+      "notion-alternative",
+      "obsidian-alternative",
+      "open-source",
+      "quizlet-alternative",
+      "remnote",
+      "self-hosted",
+      "spaced-repetition",
+      "study-app"
+    ],
+    "possibilities": [
+      "Local-first flashcards and Markdown notes with FSRS-6, Anki import, exam deadlines, and a study web app."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a69f6b96c9251a4f1d723ace442ca0fd56ed04eb",
+      "checkedAt": "2026-12-30T22:42:56.237Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick start\n\n**In the browser**, with nothing to install: open [etude.study/app](https://etude.study/app/). Your collection runs locally in WebAssembly, works offline, and Settings → Data downloads a backup of it. Etude Sync keeps it in step with your other devices.\n\n**The app**, with everything inside, from [etude.study/download](https://etude.study/download.html) or the [latest release](https://github.com/Zibhelina/etude/releases/latest): Mac ([Apple Silicon](https://github.com/Zibhelina/etude/releases/latest/download/Etude-mac-apple-silicon.dmg), [Intel](https://github.com/Zibhelina/etude/releases/latest/download/Etude-mac-intel.dmg)), [Windows](https://github.com/Zibhelina/etude/releases/latest/download/Etude-windows-setup.exe), Linux ([.deb](https://github.com/Zibhelina/etude/releases/latest/download/Etude-linux-amd64.deb), [.rpm](https://github.com/Zibhelina/etude/releases/latest/download/Etude-linux-x86_64.rpm), [AppImage](https://github.com/Zibhelina/etude/releases/latest/download/Etude-linux-x86_64.AppImage)). Windows and the AppImage update themselves.\n\n**From source**, Etude needs Node 24 or newer. Node runs the TypeScript sources directly, so the server has no compile step.\n\n```sh\ngit clone https://github.com/Zibhelina/etude.git\ncd etude\nnpm install\nnpm run build        # builds the web app into web/dist\nnpm start            # same as: node src/cli/main.ts serve\n```\n\nOpen http://127.0.0.1:4610. Your collection lives in `~/.etude/etude.db`.\n\nPaste an image, audio or video file into a card field or Notebook page and Etude copies it into its own media folder, normally `~/.etude/media`. Pasted local file paths and `file://` URLs are copied too; the card uses the copy even after the original is moved or deleted. Settings → Data shows the folder, and `etude med",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T14:56:12Z",
+    "homepage": "https://etude.study",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Zibhelina/etude/a69f6b96c9251a4f1d723ace442ca0fd56ed04eb/docs/screenshots/home.png",
+      "creditUrl": "https://github.com/Zibhelina/etude/blob/a69f6b96c9251a4f1d723ace442ca0fd56ed04eb/README.md",
+      "creditLabel": "Screenshot · Zibhelina/etude",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:instructure/canvas-lms",
+    "name": "canvas-lms",
+    "title": "Run a school or class on Instructure’s open Canvas LMS: courses, assignments, grading,",
+    "description": "Run a school or class on Instructure’s open Canvas LMS: courses, assignments, grading, and student portals.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "instructure/canvas-lms",
+    "source": "https://github.com/instructure/canvas-lms",
+    "origin": "github",
+    "keywords": [
+      "canvas-lms",
+      "gerrit-mirror",
+      "instructure"
+    ],
+    "possibilities": [
+      "Run a school or class on Instructure’s open Canvas LMS: courses, assignments, grading, and student portals."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1c9f0bb8013ed69c4f2efe11fd483025469b7e6c",
+      "checkedAt": "2026-12-30T22:42:57.354Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "COPYRIGHT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "Canvas LMS\n======\n\nCanvas is a modern, open-source [LMS](https://en.wikipedia.org/wiki/Learning_management_system)\ndeveloped and maintained by [Instructure Inc.](https://www.instructure.com/) It is released under the\nAGPLv3 license for use by anyone interested in learning more about or using\nlearning management systems.\n\n[Please see our main wiki page for more information](http://github.com/instructure/canvas-lms/wiki)\n\nInstallation\n=======\n\nDetailed instructions for installation and configuration of Canvas are provided\non our wiki.\n\n * [Quick Start](http://github.com/instructure/canvas-lms/wiki/Quick-Start)\n * [Production Start](http://github.com/instructure/canvas-lms/wiki/Production-Start)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-11-10T13:44:26Z",
+    "homepage": "https://github.com/instructure/canvas-lms/wiki",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:ankidroid/anki-android",
+    "name": "Anki-Android",
+    "title": "Review Anki decks on Android with FSRS, media, whiteboard, and AnkiWeb sync",
+    "description": "Review Anki decks on Android with FSRS, media, whiteboard, and AnkiWeb sync.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "ankidroid/Anki-Android",
+    "source": "https://github.com/ankidroid/Anki-Android",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "anki",
+      "ankidroid",
+      "education",
+      "flashcards",
+      "kotlin",
+      "learning",
+      "srs"
+    ],
+    "possibilities": [
+      "Review Anki decks on Android with FSRS, media, whiteboard, and AnkiWeb sync."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "123506485baea46992e1a8cdb143fc7dd7942254",
+      "checkedAt": "2026-12-30T22:42:58.296Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble\n\n  The GNU General Public License is a free, copylef",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n<img alt=\"\" src=\"docs/graphics/logos/banner_readme.png\"/>\n</p>\n\n<a href=\"https://github.com/ankidroid/Anki-Android/releases\"><img src=\"https://img.shields.io/github/v/release/ankidroid/Anki-Android\" alt=\"release\"/></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/actions\"><img src=\"https://img.shields.io/github/checks-status/ankidroid/Anki-Android/main?label=build\" alt=\"build\"/></a>\n<a href=\"https://opencollective.com/ankidroid\"><img src=\"https://img.shields.io/opencollective/all/ankidroid\" alt=\"Open Collective backers and sponsors\"/></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/issues\"><img src=\"https://img.shields.io/github/commit-activity/m/ankidroid/Anki-Android\" alt=\"commit-activity\"/></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/network/members\"><img src=\"https://img.shields.io/github/forks/ankidroid/Anki-Android\" alt=\"forks\"/></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/stargazers\"><img src=\"https://img.shields.io/github/stars/ankidroid/Anki-Android\" alt=\"stars\"/></a>\n<a href=\"https://crowdin.com/project/ankidroid\"><img src=\"https://badges.crowdin.net/ankidroid/localized.svg\"></img></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/graphs/contributors\"><img src=\"https://img.shields.io/github/contributors/ankidroid/Anki-Android\" alt=\"contributors\"/></a>\n<a href=\"https://discord.gg/qjzcRTx\"><img src=\"https://img.shields.io/discord/368267295601983490\"></img></a>\n<a href=\"https://github.com/ankidroid/Anki-Android/blob/main/COPYING\"><img src=\"https://img.shields.io/github/license/ankidroid/Anki-Android\" alt=\"license\"/></a>\n\n# AnkiDroid\nAn official port of the open source [Anki](https://apps.ankiweb.net/index.html) spaced repetition flashcard system to Android. Memorize anything with AnkiDroid!\n\n<img src=\"doc",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:25:14Z",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/ankidroid/Anki-Android/123506485baea46992e1a8cdb143fc7dd7942254/docs/graphics/logos/banner_readme.png",
+      "creditUrl": "https://github.com/ankidroid/Anki-Android/blob/123506485baea46992e1a8cdb143fc7dd7942254/README.md",
+      "creditLabel": "Project media · ankidroid/Anki-Android",
+      "kind": "media"
+    },
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:learnhouse/learnhouse",
+    "name": "learnhouse",
+    "title": "Build and run an academy with a block editor, quizzes, certificates, communities, and",
+    "description": "Build and run an academy with a block editor, quizzes, certificates, communities, and an in-lesson AI tutor.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "learnhouse/learnhouse",
+    "source": "https://github.com/learnhouse/learnhouse",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "ai-powered",
+      "api",
+      "cms",
+      "education",
+      "educational",
+      "headless",
+      "learning",
+      "lms",
+      "platforms",
+      "python",
+      "react"
+    ],
+    "possibilities": [
+      "Build and run an academy with a block editor, quizzes, certificates, communities, and an in-lesson AI tutor."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "04969d469d58dc8c14a64a70afeba1733671a2ba",
+      "checkedAt": "2026-12-30T22:42:59.317Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://learnhouse.app\">\n    <img src=\".github/images/learnhouse-github.png\" alt=\"LearnHouse\" width=\"680\" />\n  </a>\n</p>\n\n<p align=\"center\">\n  <b>The complete learning platform, built for how people learn now.</b><br />\n  A beautiful editor, real assessments, an AI tutor in every lesson, communities, podcasts and your own academy site.<br />\n  All in one place, open source, and yours to run.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://learnhouse.app\">Website</a> ·\n  <a href=\"https://docs.learnhouse.app\">Docs</a> ·\n  <a href=\"https://university.learnhouse.io\">Live academy</a> ·\n  <a href=\"https://discord.gg/CMyZjjYZ6x\">Discord</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/learnhouse/learnhouse/blob/dev/LICENSE\"><img src=\"https://img.shields.io/github/license/learnhouse/learnhouse?style=flat&color=4F46E5\" alt=\"License\" /></a>\n  <a href=\"https://www.npmjs.com/package/learnhouse\"><img src=\"https://img.shields.io/npm/v/learnhouse?style=flat&label=cli&color=4F46E5\" alt=\"CLI version\" /></a>\n  <a href=\"https://github.com/learnhouse/learnhouse/stargazers\"><img src=\"https://img.shields.io/github/stars/learnhouse/learnhouse?style=flat&color=4F46E5\" alt=\"Stars\" /></a>\n</p>\n\n<br />\n\n<p align=\"center\">\n  <img src=\".github/images/demo/overview.webp\" alt=\"The LearnHouse dashboard: courses, members and activity at a glance\" width=\"880\" />\n</p>\n\n## 🚀 Try it\n\nOne command sets up a full instance with Docker. The wizard asks for your domain, database and admin account, then starts everything.\n\n```bash\nnpx learnhouse@latest setup\n```\n\nWant to look around first? [university.learnhouse.io](https://university.learnhouse.io) is a real academy running on LearnHouse, and the [docs](https://docs.learnhouse.app) cover every feature.\n\n## 👀 A short tour\n\n##",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:51:47Z",
+    "homepage": "https://learnhouse.app",
+    "defaultBranch": "dev",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/learnhouse/learnhouse/04969d469d58dc8c14a64a70afeba1733671a2ba/.github/images/demo/overview.webp",
+      "creditUrl": "https://github.com/learnhouse/learnhouse/blob/04969d469d58dc8c14a64a70afeba1733671a2ba/README.md",
+      "creditLabel": "Screenshot · learnhouse/learnhouse",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:jmoenig/snap",
+    "name": "Snap",
+    "title": "Build programs by snapping blocks, including your own, in a Scratch-inspired visual",
+    "description": "Build programs by snapping blocks, including your own, in a Scratch-inspired visual language from Berkeley.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "jmoenig/Snap",
+    "source": "https://github.com/jmoenig/Snap",
+    "origin": "github",
+    "keywords": [
+      "apcsp",
+      "bjc",
+      "blocks",
+      "byob",
+      "cs10",
+      "programming-language",
+      "snap",
+      "visual"
+    ],
+    "possibilities": [
+      "Build programs by snapping blocks, including your own, in a Scratch-inspired visual language from Berkeley."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "unknown",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "fd850d3ac6d11f36f39bdadc00f3cd645825af25",
+      "checkedAt": "2026-12-30T22:43:00.150Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n   Version 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n        Preamble\n\nThe GNU Affero General Public License is a free",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Snap! Logo](src/snap_logo_sm.png)\n# Snap<em>!</em> Build Your Own Blocks\n\n[https://snap.berkeley.edu][snap]\n\n**[Try Snap<em>!</em> Now](https://snap.berkeley.edu/snap/)**\n\na visual, blocks based programming language\ninspired by Scratch\n\nwritten by Jens Mönig and Brian Harvey\njens@moenig.org, bh@cs.berkeley.edu\n\n## Snap<em>!</em> Community\n\nThis repository contains the source code for Snap<em>!</em> IDE. If you have\nquestions about using Snap<em>!</em>, please check out [the Snap! Forum][forum].\n\nWe also maintain an active community at [snap.berkeley.edu][snap],\nwhere you can save and share your own projects. You can also\n[check out the code][snapcloud], if you're curious.\n\n[snap]: https://snap.berkeley.edu\n[snapcloud]: https://github.com/snap-cloud/snapCloud\n[forum]: https://forum.snap.berkeley.edu\n\n## Security\n\nIf you have security concerns, please do not post them publicly.\nPlease reach out to us at [contact@snap.berkeley.edu](mailto:contact@snap.berkeley.edu).\n\n## Documentation\n\nThe definitive source of how to use Snap! is the [Snap! Manual][manual].\n\n* [API.md](docs/API.md) describes the API for modifying the Snap! interface.\n* [Extensions.md](docs/Extensions.md) describes the basic interface for building JavaScript extensions for Snap!\n* [Migrating.md](docs/Migrating.md) gives guidance for older extensions to migrate to Morphic 2 and Snap! v6.\n* [Offline.md](docs/Offline.md) has instructions for running Snap! as a progressive web application.\n\n[manual]: https://docs.snap.berkeley.edu/\n\n_Please read the [Contribution Guidelines](docs/CONTRIBUTING.md) before making an issue or pull request. Thanks!_\n\n## License\nCopyright (C) 2008-2026 by Jens Mönig and Brian Harvey\n\nSnap! is free software: you can redistribute it and/or modify\nit under the terms of the GNU Affero G",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-17T18:29:20Z",
+    "homepage": "http://snap.berkeley.edu",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:learningequality/kolibri",
+    "name": "kolibri",
+    "title": "Teach and study from a local library of courses and videos with no reliable internet",
+    "description": "Teach and study from a local library of courses and videos with no reliable internet.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "learningequality/kolibri",
+    "source": "https://github.com/learningequality/kolibri",
+    "origin": "github",
+    "keywords": [
+      "edtech",
+      "education",
+      "hacktoberfest",
+      "oer",
+      "offline-first",
+      "sdg-4"
+    ],
+    "possibilities": [
+      "Teach and study from a local library of courses and videos with no reliable internet."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2995987c48dd4aee2bb15b43061729757999ab3c",
+      "checkedAt": "2026-12-30T22:43:01.140Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2021 Learning Equality and other contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "\n# Kolibri\n\n[![Python test status](https://github.com/learningequality/kolibri/actions/workflows/tox.yml/badge.svg?branch=develop)](https://github.com/learningequality/kolibri/actions/workflows/tox.yml)\n[![JS test status](https://github.com/learningequality/kolibri/actions/workflows/frontend-tests.yml/badge.svg?branch=develop)](https://github.com/learningequality/kolibri/actions/workflows/frontend-tests.yml)\n[![Developer docs](https://img.shields.io/badge/docs-dev-blue.svg)](http://kolibri-dev.readthedocs.org/en/develop/)\n[![Developer chat](https://img.shields.io/badge/chat-dev-blue.svg)](http://webchat.freenode.net?channels=%23kolibri)\n[![PyPI](https://img.shields.io/pypi/v/kolibri.svg?color=blue)](https://pypi.org/project/kolibri/)\n[![Demo](https://img.shields.io/badge/demo-online-blue.svg)](http://kolibridemo.learningequality.org/)\n[![User docs](https://img.shields.io/badge/docs-user-blue.svg)](http://kolibri.readthedocs.org/en/latest/)\n[![Discourse topics](https://img.shields.io/discourse/https/community.learningequality.org/topics.svg?color=blue)](https://community.learningequality.org/)\n\nThis repository is for software developers wishing to contribute to Kolibri. If you are looking for help installing, configuring and using Kolibri, please refer to the [User Guide](https://kolibri.readthedocs.io/).\n\n\n## What is Kolibri?\n\n[Kolibri Learning Platform](https://learningequality.org/kolibri/): the offline-first platform for teaching and learning with technology without requiring the Internet.\n\nDeveloped with and for the community by [Learning Equality](https://learningequality.org/).\n\n## How can I use it?\n\nKolibri is [available for download](https://learningequality.org/download/) from our website.\n\n## How do I get help or give feedback?\n\nYou can ask questions, make sug",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T13:47:33Z",
+    "homepage": "https://learningequality.org/kolibri/",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:theodinproject/theodinproject",
+    "name": "theodinproject",
+    "title": "Follow a free, project-based full-stack path from zero to job-ready web development",
+    "description": "Follow a free, project-based full-stack path from zero to job-ready web development.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "TheOdinProject/theodinproject",
+    "source": "https://github.com/TheOdinProject/theodinproject",
+    "origin": "github",
+    "keywords": [
+      "curriculum",
+      "odin",
+      "ruby",
+      "ruby-on-rails",
+      "theodinproject"
+    ],
+    "possibilities": [
+      "Follow a free, project-based full-stack path from zero to job-ready web development."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "47a2cb663355e5f743932d0dff5b9c000c2f6277",
+      "checkedAt": "2026-12-30T22:43:02.267Z",
+      "license": "MIT",
+      "licensePath": "license.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 The Odin Project\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# The Odin Project\n\n[The Odin Project](https://www.theodinproject.com/) (TOP) is an open-source curriculum for learning full-stack web development. Our mission is to provide a comprehensive curriculum to learn web development for free. We help users learn the skills and build the impressive portfolio of projects they need to get hired as a web developer.\n\nSome of the topics we cover include:\n\n-   Ruby\n-   Ruby on Rails\n-   SQL\n-   HTML and CSS\n-   Javascript\n-   Node\n-   React\n-   How to go about getting a job in the industry\n\nThis repo contains the TOP app which pulls in lesson content as well as front-end and back-end code. To see the actual lesson content that gets pulled in, please go to the [TOP curriculum repo](https://github.com/TheOdinProject/curriculum).\n\nOur community can be found on the [TOP Discord server](https://discord.gg/fbFCkYabZB).\n\n## Contributing\n\n![Build status](https://github.com/TheOdinProject/theodinproject/actions/workflows/ci.yml/badge.svg)\n\nThe Odin Project depends on open-source contributions to improve, grow, and thrive. We welcome contributors of all experience levels and backgrounds to help maintain this awesome curriculum and community. If you would like to contribute to our curriculum, be sure to thoroughly read our [contributing guide](https://github.com/TheOdinProject/theodinproject/blob/main/CONTRIBUTING.md).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:06:31Z",
+    "homepage": "https://www.theodinproject.com",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:freecodecamp/freecodecamp",
+    "name": "freeCodeCamp",
+    "title": "Learn web development, Python, and CS through free interactive challenges, projects,",
+    "description": "Learn web development, Python, and CS through free interactive challenges, projects, and certifications.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "freeCodeCamp/freeCodeCamp",
+    "source": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "origin": "github",
+    "keywords": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3",
+      "education",
+      "freecodecamp",
+      "javascript",
+      "learn-to-code",
+      "math",
+      "nodejs",
+      "nonprofits",
+      "programming",
+      "react",
+      "teachers"
+    ],
+    "possibilities": [
+      "Learn web development, Python, and CS through free interactive challenges, projects, and certifications."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "08edc915ecdfca7dd56694a56c8800095f8b7b61",
+      "checkedAt": "2026-12-30T22:43:03.250Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "BSD 3-Clause License\n\nCopyright (c) 2014, freeCodeCamp.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n- Redistributions of source code must retain the above copyright notice, this\n  list of conditions",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/)\n\n[![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/)\n[![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay)\n[![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?project=freecodecamp&repos=https://github.com/freeCodeCamp/freeCodeCamp)](https://insights.linuxfoundation.org/project/freecodecamp/repository/freecodecamp-freecodecamp)\n\n## freeCodeCamp.org's open-source codebase and curriculum\n\n[freeCodeCamp.org](https://www.freecodecamp.org) is a friendly community where you can learn to code for free. It is run by a [donor-supported 501(c)(3) charity](https://www.freecodecamp.org/donate) to help millions of busy adults transition into tech. Our community has already helped more than 100,000 people get their first developer job.\n\nOur full-stack web development and machine learning curriculum is completely free and self-paced. We have thousands of interactive coding challenges to help you expand your skills.\n\n## Table of Contents\n\n- [Certifications](#certifications)\n- [The Learning Platform](#the-learning-platform)\n- [Reporting Bugs and Issues](#reporting-bugs-and-issues)\n- [Reporting Security Issues and Responsible Disclosure](#reporting-security-issues-and-responsible-disclosure)\n- [Contributing](#contributing)\n- [License](#license)\n\n### Certifications\n\nfreeCodeCamp.org offers several free developer certifications that make up the [Full-Stack Developer Curriculum](https://www.freecodecamp.org/learn/full-stack-developer-v9/):\n\n- [Responsive Web De",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:15:03Z",
+    "homepage": "https://contribute.freecodecamp.org",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/freeCodeCamp/freeCodeCamp/08edc915ecdfca7dd56694a56c8800095f8b7b61/.github/assets/vultr_logo__on-dark.png",
+      "creditUrl": "https://github.com/freeCodeCamp/freeCodeCamp/blob/08edc915ecdfca7dd56694a56c8800095f8b7b61/README.md",
+      "creditLabel": "Screenshot · freeCodeCamp/freeCodeCamp",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:kiwix/kiwix-js",
+    "name": "kiwix-js",
+    "title": "Open Wikipedia, Gutenberg, and other ZIM libraries offline in a browser extension or PWA",
+    "description": "Open Wikipedia, Gutenberg, and other ZIM libraries offline in a browser extension or PWA.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "kiwix/kiwix-js",
+    "source": "https://github.com/kiwix/kiwix-js",
+    "origin": "github",
+    "keywords": [
+      "chrome-extension",
+      "edge-extension",
+      "firefox-extension",
+      "kiwix",
+      "offline",
+      "pwa",
+      "ted",
+      "webextension",
+      "wikipedia",
+      "zim"
+    ],
+    "possibilities": [
+      "Open Wikipedia, Gutenberg, and other ZIM libraries offline in a browser extension or PWA."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1b121d01507d98c37aebca75ce5e1c909cead9ec",
+      "checkedAt": "2026-12-30T22:43:04.204Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE-GPLv3.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Installing signed or unsigned extension files in Chromium\n\nIf you need to install Chromium (Chrome or Edge) extension from a file instead of from a Store, e.g. if your browser doesn't support Manifest V3, then you will need to download a\nsigned or unsigned CRX or ZIP file from a relevant directory in https://download.kiwix.org/release/browsers/, or else a nightly version from https://download.kiwix.org/nightly/.\nFiles with `mv2` in their filename are in the legacy Manifest V2 format.\n\nTo install your CRX or ZIP, open the extension management page in your browser, e.g. chrome://extensions/ or edge://extensions/, and turn on Developer mode. Now, you should be\nable to drag and drop the ZIP file into this page. Verify the extension is showing in the management page.\n\nFiles that we deliver with a `.crx` file extension are files that have been validated by the Edge or Chrome Stores, and you should be able to install these as \"first-class\" apps.\nZIP files provided in https://download.kiwix.org/release/browsers/, or the ones labelled `signed` in nightly, are actually signed CRX files that have been renamed with a `.zip`\nextension to facilitate downloading and installing them in Chromium browsers. Although signed, you cannot install them as CRX files, because they have not been validated by the\nChrome or Edge Stores. **_For this reason, the browser will periodically ask you if you want to turn off developer-mode extensions. Just choose \"ask again in two weeks\"._**\n\nIf drag-and-drop is difficult, you can instead unzip the extension ZIP into a folder, and note the location. Then select \"Load unpacked\" and choose  the folder that contains the\nunzipped extension. To unzip the MV2 files with a utility like 7Zip, you will need to change the extension name to `.crx`. On Linux, `unz",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T12:10:15Z",
+    "homepage": "https://www.kiwix.org/",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Web"
+    ]
+  },
+  {
+    "id": "github:kiwix/kiwix-android",
+    "name": "kiwix-android",
+    "title": "Carry Wikipedia and other ZIM archives on a phone and read them fully offline",
+    "description": "Carry Wikipedia and other ZIM archives on a phone and read them fully offline.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "kiwix/kiwix-android",
+    "source": "https://github.com/kiwix/kiwix-android",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "kiwix",
+      "kotlin",
+      "offline",
+      "wikipedia",
+      "zim"
+    ],
+    "possibilities": [
+      "Carry Wikipedia and other ZIM archives on a phone and read them fully offline."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ce341f9a65a7317928ad216bd614d077c10d2647",
+      "checkedAt": "2026-12-30T22:43:05.218Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble\n\n  The GNU General Public License is a free, copylef",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<a href=\"https://play.google.com/store/apps/details?id=org.kiwix.kiwixmobile\" target=\"_blank\" align=\"left\"><img src=\"https://play.google.com/intl/en/badges/images/badge_new.png\" alt=\"Get it on Google Play\" height=\"30\" /></a>\n<a href=\"https://f-droid.org/packages/org.kiwix.kiwixmobile.standalone/\" target=\"_blank\" align=\"left\"><img src=\"https://f-droid.org/badge/get-it-on.svg\" alt=\"Get it on F-Droid\" height=\"29\" /></a>\n<a href=\"https://apt.izzysoft.de/fdroid/index/apk/org.kiwix.kiwixmobile.standalone\" target=\"_blank\" align=\"left\"><img src=\"https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid2.png\" alt=\"Get it on IzzyOnDroid\" height=\"29\" /></a>\n\n# Kiwix Android\n\nKiwix is an offline reader for Web content, primarily designed to make [Wikipedia](https://www.wikipedia.org/) available offline. It reads archives in the [ZIM](https://openzim.org) file format, a highly compressed open format with additional metadata.\nThis is the Android version of Kiwix, with [support versions ranging from 7.1 to 17](https://github.com/kiwix/kiwix-android/blob/main/buildSrc/src/main/kotlin/Config.kt). The app is written in [Kotlin](https://kotlinlang.org/).\n\n[![CI](https://github.com/kiwix/kiwix-android/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kiwix/kiwix-android/actions/workflows/ci.yml?query=branch%3Amain)\n[![CD](https://github.com/kiwix/kiwix-android/actions/workflows/cd.yml/badge.svg)](https://github.com/kiwix/kiwix-android/actions/workflows/cd.yml)\n[![codecov](https://codecov.io/gh/kiwix/kiwix-android/branch/main/graph/badge.svg)](https://codecov.io/gh/kiwix/kiwix-android)\n[![CodeFactor](https://www.codefactor.io/repository/github/kiwix/kiwix-android/badge)](https://www.codefactor.io/repository/github/kiwix/kiwix-android)\n[![License: GPL v3](https://",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T12:01:40Z",
+    "homepage": "https://android.kiwix.org",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:pcottle/learngitbranching",
+    "name": "learnGitBranching",
+    "title": "Practice Git in an in-browser visual sandbox with levels that teach commits, branches,",
+    "description": "Practice Git in an in-browser visual sandbox with levels that teach commits, branches, and remotes.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "pcottle/learnGitBranching",
+    "source": "https://github.com/pcottle/learnGitBranching",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Practice Git in an in-browser visual sandbox with levels that teach commits, branches, and remotes."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "04824f481defecfe11d9504d14ead6e15d32da72",
+      "checkedAt": "2026-12-30T22:43:06.186Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "## MIT License\n\nCopyright (c) 2012-2025 Peter Cottle\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publi",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# LearnGitBranching\n\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?)](https://github.com/pcottle/learnGitBranching/pulls)\n\nLearnGitBranching is a git repository visualizer, sandbox, and a series of educational tutorials and challenges. Its primary purpose is to help developers understand git through the power of visualization (something that's absent when working on the command line). This is achieved through a game with different levels to get acquainted with the different git commands.\n\nYou can input a variety of commands into LearnGitBranching (LGB) -- as commands are processed, the nearby commit tree will dynamically update to reflect the effects of each command:\n\n![demo-gif](https://user-images.githubusercontent.com/6324814/108740487-02c3c400-7536-11eb-9dd1-53275cdf76fb.gif)\n\nThis visualization combined with tutorials and \"levels\" can help both beginners and intermediate developers polish their version control skills. A quick demo is available here:\nhttps://pcottle.github.io/learnGitBranching/?demo\n\nOr, you can launch the application normally here:\nhttps://pcottle.github.io/learnGitBranching/\n\n### Sandbox Mode\n\nBy default the application launches in \"sandbox mode\" with a basic repository already created. Here you can enter commands and mess around with a repository as much as you like. Keep in mind you can\n\n* `undo` to undo the effects of the last command\n* `reset` to start over with a clean slate (works in levels too)\n* `git fakeCreateRemote` to simulate creating a remote repository!\n\nSandbox mode can be great for demonstrating something to a friend, but the real learning is with levels...\n\n## Levels\n\nType `levels` to see the available lessons / challenges (and which ones you have solved so far). Each level series aims to teach some high",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:51:21Z",
+    "homepage": "https://pcottle.github.io/learnGitBranching/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/6324814/108740487-02c3c400-7536-11eb-9dd1-53275cdf76fb.gif",
+      "creditUrl": "https://github.com/pcottle/learnGitBranching/blob/04824f481defecfe11d9504d14ead6e15d32da72/README.md",
+      "creditLabel": "Animated demo · pcottle/learnGitBranching",
+      "kind": "screenshot",
+      "animated": true
+    }
+  },
+  {
+    "id": "github:scratchfoundation/scratch-editor",
+    "name": "scratch-editor",
+    "title": "Create stories, games, and animations with blocks in the current Scratch editor monorepo",
+    "description": "Create stories, games, and animations with blocks in the current Scratch editor monorepo.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "scratchfoundation/scratch-editor",
+    "source": "https://github.com/scratchfoundation/scratch-editor",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Create stories, games, and animations with blocks in the current Scratch editor monorepo."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "24df19123c486be60996dbd7fd0f8d993fd34692",
+      "checkedAt": "2026-12-30T22:43:07.208Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# scratch-editor: The Scratch Editor Monorepo\n\nIf you'd like to use Scratch, please visit the [Scratch website](https://scratch.mit.edu/). You can build your own\nScratch project by pressing \"Create\" on that website or by visiting <https://scratch.mit.edu/projects/editor/>.\n\nThis is a source code repository for the packages that make up the Scratch editor and a few additional support\npackages. Use this if you'd like to learn about how the Scratch editor works or to contribute to its development.\n\n## What's in this repository?\n\nThe `packages` directory in this repository contains:\n\n- `scratch-blocks` provides the block palette and the code area where you drag blocks to build scripts. It's built on\n  [Blockly](https://github.com/RaspberryPiFoundation/blockly).\n- `scratch-gui` provides the buttons, menus, and other elements that you interact with when creating and editing a\n  project. It's also the \"glue\" that brings most of the other modules together at runtime.\n- `scratch-media-lib-scripts` builds (or rebuilds) media libraries for the editor.\n- `scratch-paint` provides a way to draw vector (SVG) or bitmap (PNG) images for costumes and backdrops.\n- `scratch-render` draws backdrops, sprites, and clones on the stage.\n- `scratch-storage` helps load project assets like images and sounds. It also provides `ScratchFetch`, a customized\n  wrapper around `fetch`.\n- `scratch-svg-renderer` processes SVG (vector) images for use with Scratch projects.\n- `scratch-vm` is the virtual machine that runs Scratch projects.\n- `task-herder` manages queues of tasks with throttling and concurrency limits.\n\n_Please add to this list as more packages are migrated to the monorepo._\n\nEach package has its own `README.md` file with more information about that package.\n\n## Licensing\n\nMost of this reposit",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T02:50:38Z",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:exercism/website",
+    "name": "website",
+    "title": "Practice 89 languages with free exercises, in-browser editors, automated feedback, and",
+    "description": "Practice 89 languages with free exercises, in-browser editors, automated feedback, and human mentoring.",
+    "category": "Learn & Teach",
+    "categoryIds": [
+      "learn"
+    ],
+    "art": "notes",
+    "repo": "exercism/website",
+    "source": "https://github.com/exercism/website",
+    "origin": "github",
+    "keywords": [
+      "community-contributions-paused"
+    ],
+    "possibilities": [
+      "Practice 89 languages with free exercises, in-browser editors, automated feedback, and human mentoring."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1e47d5f73194f1ba1b6ff383f8f899b99b3fc8f9",
+      "checkedAt": "2026-12-30T22:43:08.208Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENCE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# GNU Affero General Public License\n\n_Version 3, 19 November 2007_\n_Copyright © 2007 Free Software Foundation, Inc. &lt;<http://fsf.org/>&gt;_\n\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n## Preamble\n\nThe GNU Affero General Public License is a",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Setup\n\nThese are instructions to get things working locally.\nWhile you are welcome to try and follow these instructions and set up this repo on your local machine, we provide no guarantee of things working on your specific local setup.\n\n### Prerequistes\n\nYou need the following installed:\n\n- Ruby 3.3.0 (For other Ruby versions, change the version in the `Gemfile` and the `.ruby-version` files)\n- PostgreSQL 18\n- MongoDB\n- Redis\n- [AnyCable-Go](https://github.com/anycable/anycable-go#installation)\n- [Docker](https://www.docker.com/)\n\n#### Mac-specific\n\nThe main dependencies can be installed via homebrew\n\n- `brew install libgit2 cmake pkg-config anycable-go hivemind node pnpm postgresql@18 librsvg`\n\n#### Unix-specific\n\nWhat dependencies you need to install depends on your Unix distribution.\n\nFor example, for Ubuntu you'll need to install:\n\n`sudo apt-get install software-properties-common libpq-dev cmake ruby-dev ruby-bundler ruby-railties librsvg2-bin`\n\nYou'll also need to install [nodejs](https://nodejs.org/en/download/) and [pnpm](https://pnpm.io/installation) (version 12 or later). `package.json` pins the exact pnpm version the project uses.\n\n#### Windows-specific\n\nAs we recommend using WSL, see the Unix-specific instructions listed above.\n\nFor information on setting up WSL, check [the installation instructions](https://docs.microsoft.com/en-us/windows/wsl/install).\n\n### Configure the database\n\nRun this inside a `psql` console to create the `exercism` role:\n\n```sql\nCREATE ROLE exercism LOGIN CREATEDB PASSWORD 'exercism';\n```\n\nThen create the databases and load the schema:\n\n```bash\nbin/rails db:create db:schema:load\n```\n\n### Running local AWS\n\nTo run the app you must have a local version of AWS running.\nWe use localstack, and run it via Docker.\nDouble check versions in",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:25:26Z",
+    "homepage": "https://exercism.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:mixxxdj/mixxx",
+    "name": "mixxx",
+    "title": "Free DJ software for live mixing, beatmatching, stems, and controller-driven sets on",
+    "description": "Free DJ software for live mixing, beatmatching, stems, and controller-driven sets on Linux, Windows, and macOS.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "mixxxdj/mixxx",
+    "source": "https://github.com/mixxxdj/mixxx",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "dj",
+      "hid",
+      "linux",
+      "mac",
+      "midi",
+      "music",
+      "qt",
+      "windows"
+    ],
+    "possibilities": [
+      "Free DJ software for live mixing, beatmatching, stems, and controller-driven sets on Linux, Windows, and macOS."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c639375e5bfe3a642beda3ee8a7572a26c51b11f",
+      "checkedAt": "2026-12-30T22:43:09.427Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Mixxx 2.7-alpha, Digital DJ'ing software.\nCopyright (C) 2001-2026 Mixxx Development Team and contributors.\n\nMixxx is free software; you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation; either version 2 of the License, or\n(at your option",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Quick Start\n\nTo get started with Mixxx:\n\n1. For live use, [download the latest stable version][download-stable].\n2. For experimentation and testing, [download a development release][download-testing].\n3. To live on the bleeding edge, clone the repo: `git clone https://github.com/mixxxdj/mixxx.git`\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T18:43:20Z",
+    "homepage": "http://mixxx.org",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:zrythm/zrythm",
+    "name": "zrythm",
+    "title": "Highly automated digital audio workstation with piano roll, clip looping, mixing, and",
+    "description": "Highly automated digital audio workstation with piano roll, clip looping, mixing, and VST3/CLAP/LV2 plugin support.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "zrythm/zrythm",
+    "source": "https://github.com/zrythm/zrythm",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "computer-music",
+      "cpp",
+      "cpp23",
+      "daw",
+      "juce",
+      "midi",
+      "music",
+      "music-composition",
+      "music-production",
+      "qml",
+      "qt6"
+    ],
+    "possibilities": [
+      "Highly automated digital audio workstation with piano roll, clip looping, mixing, and VST3/CLAP/LV2 plugin support."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e77ff11b024128bb4c69b74abd94a334c9f43687",
+      "checkedAt": "2026-12-30T22:43:10.477Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Zrythm is provided under:\n\n    LICENSES/LicenseRef-ZrythmLicense.txt.\n\nIn addition, other licenses may also apply.\nZrythm follows version 3.0 of the REUSE Specification to communicate which\nlicense(s) apply to each file.\nFor details, see:\n\n    https://reuse.software/spec/",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!---\nSPDX-FileCopyrightText: © 2018-2026 Alexandros Theodotou <alex@zrythm.org>\nSPDX-License-Identifier: FSFAP\n-->\n\nZrythm\n======\n\n[![translated](https://hosted.weblate.org/widgets/zrythm/-/svg-badge.svg \"Translation Status\")](https://hosted.weblate.org/engage/zrythm/?utm_source=widget)\n\n*a highly automated and intuitive digital audio workstation*\n\n![screenshot](https://www.zrythm.org/static/images/screenshots/screenshot-20260729.png)\n\nZrythm is a digital audio workstation tailored for both professionals and beginners, offering an intuitive interface and robust functionality.\n\nKey features include:\n* Streamlined editing workflows\n* Flexible tools for creative expression\n* Limitless automation capabilities\n* Powerful mixing features\n* Chord assistance for musical composition\n* Support for various plugin and file formats\n\nZrythm is [free software](https://www.gnu.org/philosophy/free-sw.html) written\nin C++23 using Qt/QML and JUCE.\n\n## Features\n\n- Clip looping and cloning\n- Adaptive snapping\n- Editing tools: pencil, eraser, cut, ramp and audition\n- Multiple lanes per track\n- Piano roll (MIDI editor) with velocity editor\n- Chord pad, chord editor and chord suggestions\n- Audio editor with adjustable gain/fades\n- Musical mode with offline time-stretching\n- Audio/MIDI recording with takes\n- Wide variety of track types for every purpose\n- Support for VST3, CLAP, LV2, LADSPA and AudioUnit plugins\n- Type 0 and 1 MIDI file support\n- WAV audio file import\n- Built-in plugin browser\n- Undoable user actions with undo history\n- Hardware-accelerated UI\n- SIMD-optimized DSP\n- Cross-platform, cross-audio/MIDI backend and cross-architecture\n- Available in multiple languages including Chinese, Japanese, Russian, Portuguese, French and German\n\n<details>\n<summary>Not yet ported from v1 (clic",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T13:18:11Z",
+    "homepage": "https://www.zrythm.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:helio-fm/helio-sequencer",
+    "name": "helio-sequencer",
+    "title": "Libre music sequencer with a clean linear/pattern UI, version control, and microtonal",
+    "description": "Libre music sequencer with a clean linear/pattern UI, version control, and microtonal support on desktop and mobile.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "helio-fm/helio-sequencer",
+    "source": "https://github.com/helio-fm/helio-sequencer",
+    "origin": "github",
+    "keywords": [
+      "audio-applications",
+      "composition",
+      "cross-platform",
+      "juce",
+      "microtonal",
+      "midi",
+      "music-composition",
+      "music-sequencer",
+      "music-tools",
+      "pre-ai",
+      "sequencer",
+      "vst"
+    ],
+    "possibilities": [
+      "Libre music sequencer with a clean linear/pattern UI, version control, and microtonal support on desktop and mobile."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1afdf5a57ec004887e2f107ef270513e3d0d6ee2",
+      "checkedAt": "2026-12-30T22:43:11.469Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started\n\nThe latest builds can be found at [helio.fm](https://helio.fm).\n\nCheck out [the documentation](https://docs.helio.fm) to get started, or see this [YouTube channel](https://www.youtube.com/channel/UCO3K8iCd1k2FTqSocoE-WXw/) for some showcases.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-24T13:09:26Z",
+    "homepage": "https://helio.fm",
+    "defaultBranch": "develop",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/helio-fm/helio-sequencer/1afdf5a57ec004887e2f107ef270513e3d0d6ee2/Docs/images/screen-v3.png",
+      "creditUrl": "https://github.com/helio-fm/helio-sequencer/blob/1afdf5a57ec004887e2f107ef270513e3d0d6ee2/README.md",
+      "creditLabel": "Screenshot · helio-fm/helio-sequencer",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:andremichelle/opendaw",
+    "name": "openDAW",
+    "title": "Browser DAW with piano roll, stock synths and effects, and no signup; source under",
+    "description": "Browser DAW with piano roll, stock synths and effects, and no signup; source under AGPL v3.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "andremichelle/openDAW",
+    "source": "https://github.com/andremichelle/openDAW",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "daw",
+      "dsp",
+      "music",
+      "online",
+      "production",
+      "studio",
+      "webapp"
+    ],
+    "possibilities": [
+      "Browser DAW with piano roll, stock synths and effects, and no signup; source under AGPL v3."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "41853030f64f151013328af0161b1fe6375637a2",
+      "checkedAt": "2026-12-30T22:43:12.582Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Installation\n\n* `npm run cert` (only for the very first time)\n* `npm run clean` (to revert to clean slate, removes all `node_modules` and `dist` folders)\n* `npm install` (for the first time and after `npm run clean`)\n* `npm run build` (for the first time and after `npm run clean`)\n* `npm run dev:studio` | `npm run dev:headless` (start dev server)\n* Navigate to https://localhost:8080 (port is important > cors sample api)\n\n[![Custom Caption: Watch the Demo](https://img.youtube.com/vi/VPTXeJY6Eaw/0.jpg)](https://www.youtube.com/watch?v=VPTXeJY6Eaw)\n\nWatch Polarity's Video *\"there's a new FREE DAW in town\"*\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:06:36Z",
+    "homepage": "https://opendaw.studio",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/andremichelle/openDAW/41853030f64f151013328af0161b1fe6375637a2/assets/studio-teaser.png",
+      "creditUrl": "https://github.com/andremichelle/openDAW/blob/41853030f64f151013328af0161b1fe6375637a2/README.md",
+      "creditLabel": "Screenshot · andremichelle/openDAW",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:distrho/cardinal",
+    "name": "Cardinal",
+    "title": "Self-contained virtual modular synthesizer (AU/CLAP/LV2/VST plus standalone and web)",
+    "description": "Self-contained virtual modular synthesizer (AU/CLAP/LV2/VST plus standalone and web) based on VCV Rack, fully free/open.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "DISTRHO/Cardinal",
+    "source": "https://github.com/DISTRHO/Cardinal",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "eurorack",
+      "lv2-plugin",
+      "plugin",
+      "vcvrack",
+      "vst-plugin"
+    ],
+    "possibilities": [
+      "Self-contained virtual modular synthesizer (AU/CLAP/LV2/VST plus standalone and web) based on VCV Rack, fully free/open."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "6bd694f86be93d599da4b3c6d6a18dceee38a201",
+      "checkedAt": "2026-12-30T22:43:13.441Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "#### Installing & Updating releases\nSee our Wiki on installing official builds [Wiki/Install](https://github.com/DISTRHO/Cardinal/wiki/Install).\nThere are additional notes in [BUILDING.md#installing](docs/BUILDING.md#installing)\n\nThere are Linux builds for various architectures (armhf, arm64, i686, riscv64 and x86_64), macOS \"universal\" (arm64 + intel) and Windows 32 and 64bit builds.\nBoth macOS and Windows builds have an installer.  \n\nNote: Neither the macOS or Windows builds are signed, so expect warnings saying they are from an \"untrusted developer\".\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-26T09:41:53Z",
+    "homepage": "https://cardinal.kx.studio/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/DISTRHO/Cardinal/6bd694f86be93d599da4b3c6d6a18dceee38a201/docs/Screenshot_Module-Browser.png",
+      "creditUrl": "https://github.com/DISTRHO/Cardinal/blob/6bd694f86be93d599da4b3c6d6a18dceee38a201/README.md",
+      "creditLabel": "Screenshot · DISTRHO/Cardinal",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:zynaddsubfx/zynaddsubfx",
+    "name": "zynaddsubfx",
+    "title": "Feature-rich software synthesizer (additive, subtractive, pad) for Linux, macOS, BSD,",
+    "description": "Feature-rich software synthesizer (additive, subtractive, pad) for Linux, macOS, BSD, and Windows.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "zynaddsubfx/zynaddsubfx",
+    "source": "https://github.com/zynaddsubfx/zynaddsubfx",
+    "origin": "github",
+    "keywords": [
+      "alsa",
+      "hacktoberfest",
+      "jackaudio",
+      "music",
+      "osc",
+      "oss",
+      "synth",
+      "synthesizer"
+    ],
+    "possibilities": [
+      "Feature-rich software synthesizer (additive, subtractive, pad) for Linux, macOS, BSD, and Windows."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1904dfe6ae1bcdd87b3e529fea4db486f0f20d14",
+      "checkedAt": "2026-12-30T22:43:14.486Z",
+      "license": "GPL-2.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n                       51 Franklin Street, Fifth Floor, Boston, MA 02110-1301  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.adoc",
+      "readmeExcerpt": "image::https://travis-ci.org/zynaddsubfx/zynaddsubfx.svg?branch=master[alt=\"Build status\", link=\"https://travis-ci.org/zynaddsubfx/zynaddsubfx\"]\n\nZynAddSubFX\n-----------\n\nZynAddSubFX is a fully featured musical software synthesizer for Linux, MacOS, BSD, and Windows.\nZynAddSubFX exposes a wide array of synthesis parameters to make it flexible tool for sound design and a fun experience for playing instruments.\n\nimage::doc/zyn-fusion-add.png[Zyn-Fusion Add Synth Editor]\n\nFeatures\n~~~~~~~~\n\n*   Polyphonic with support for legato and mono playing modes.\n*   Three synthesizer engines:\n**      Additive Synthesis for classic synth sounds composed of a variety of voices with powerful modulation. This exposes modulators ranging from LFOs and envelopes to oscillator modulators for FM, PM, and AM.\n**      Subtractive Synthesis for creating variable bandwidth harmonics from filtered white noise.\n**      PAD synthesis for creating beautiful pads and other instruments.\n*   Powerful waveform generator with up to 128 sine/non-sine harmonics.\n*   A variety of filters including analogue modeled filters, formant filters, and state variable filters.\n*   Envelopes can have ADSR (or ASR, etc..) modes or can be free modes (with any shape).\n*   Effects for Reverb, Echo, Chorus/Flange, Phasing, Wave-shaping, Equalizing, Dynamic Filtering with flexible signal routing.\n*   Instruments can be organized in kits, which allows you to make drum kits or layered instruments; this makes possible to use more than one instrument for a single part. It is possible to choose what items from the kit should be processed by the Part's effects.\n*   Randomness settings to create subtle differences in each sound to help create that familiar analogue warmth.\n*   Microtonal capabilities with any scale, up to 128 note",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T20:20:56Z",
+    "homepage": "http://zynaddsubfx.sf.net",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:hydrogen-music/hydrogen",
+    "name": "hydrogen",
+    "title": "Advanced drum machine and pattern sequencer with MIDI, kits, time-stretch, and live",
+    "description": "Advanced drum machine and pattern sequencer with MIDI, kits, time-stretch, and live looping on Linux, macOS, and Windows.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "hydrogen-music/hydrogen",
+    "source": "https://github.com/hydrogen-music/hydrogen",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "drum-machine",
+      "jack",
+      "midi",
+      "music",
+      "qt"
+    ],
+    "possibilities": [
+      "Advanced drum machine and pattern sequencer with MIDI, kits, time-stretch, and live looping on Linux, macOS, and Windows."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "37f04a83c27ea17f66bb5fbede012acb3dc74ba1",
+      "checkedAt": "2026-12-30T22:43:15.814Z",
+      "license": "GPL-2.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n                       59 Temple Place, Suite 330, Boston, MA  02111-1307  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# ![icon](http://hydrogen-music.org/images/favicon.png) Hydrogen\n[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/32r7s2skrgm9ubva?svg=true)](https://ci.appveyor.com/api/projects/status/32r7s2skrgm9ubva?svg=true)\n[![Packaging status](https://repology.org/badge/tiny-repos/hydrogen-drum-machine.svg)](https://repology.org/project/hydrogen-drum-machine/versions)\n\nThe advanced drum machine for Linux, macOS, and Windows.\n\n![screenshot](http://hydrogen-music.org/images/screenshots/main-window.png)\n\n## Features\n* First-class MIDI support\n* Highly customizable\n* Stable and performant\n* Loads of drumkits to choose from\n* In-depth control of instrument, sample, and note properties\n* High quality time-stretching and pitch shifting\n* Automate it using MIDI or OSC API\n\nHydrogen is both a drum sequencer for pattern-based programming and a drum synth. Its simple yet feature-rich design makes it a versatile companion, be it for quick practice at home, professional usage as fully-fledged drum machine in your studio, or drum looper on steroids for your live performance.\n\n## Download\n\n* **[Windows (64bit) (>=Vista)](https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-win64.exe)**\n* **[macOS (>=10.14)](https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7.dmg)**\n* **[Linux](https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-x86_64.AppImage)** <details>\n   <summary>or check you distribution's repo</summary>\n  \n   [![Packaging status](https://repology.org/badge/vertical-allrepos/hydrogen-drum-machine.svg?header=Hydrogen)](https://repology.org/project/hydrogen-drum-machine/versions)\n\n </details>\n\nBinaries for older OS versions can be found in the [Download section of our homepage](http",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-22T06:44:58Z",
+    "homepage": "http://www.hydrogen-music.org",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:frescobaldi/frescobaldi",
+    "name": "frescobaldi",
+    "title": "LilyPond sheet-music editor with point-and-click score view, MIDI playback, score",
+    "description": "LilyPond sheet-music editor with point-and-click score view, MIDI playback, score wizard, and MusicXML/ABC import.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "frescobaldi/frescobaldi",
+    "source": "https://github.com/frescobaldi/frescobaldi",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "LilyPond sheet-music editor with point-and-click score view, MIDI playback, score wizard, and MusicXML/ABC import."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "cefbc4edb28f43aec148a2a1d9f278cbf8fa140e",
+      "checkedAt": "2026-12-30T22:43:16.618Z",
+      "license": "GPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n               51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# About Frescobaldi\n\nHomepage: <http://www.frescobaldi.org/> \\\nMain author: Wilbert Berendsen\n\nFrescobaldi is a LilyPond sheet music text editor. It aims to be powerful, yet\nlightweight and easy to use. Frescobaldi is Free Software, freely available\nunder the General Public License.\n\n## Features\n\n- Powerful text editor with syntax highlighting, automatic completion, auto-indent, and code formatting\n- Music view with advanced two-way Point & Click\n- Midi player to proof-listen LilyPond-generated MIDI files\n- Midi capturing to enter music\n- Powerful Score Wizard to quickly setup a music score\n- Snippet Manager to store and apply text snippets, templates or scripts\n- Use multiple versions of LilyPond, automatically selects the correct version\n- Built-in LilyPond documentation browser and built-in help\n- Configurable document outline view to navigate large LilyPond scores easily\n- Smart layout-control functions like coloring specific objects in the PDF\n- Import ABC, Midi and MusicXML using the LilyPond-provided tools\n- Experimental export to MusicXML\n- Modern user interface with configurable colors, fonts and keyboard shortcuts\n- Translated into: Dutch, English, French, German, Italian, Swedish, Czech,\n  Russian, Spanish, Galician, Turkish, Polish, Brazilian, Ukrainian,\n  Traditional Chinese, Simplified Chinese, Japanese and Korean.\n\n## Music functions\n\n- Transpose music\n- Change music from relative to absolute and vice versa\n- Change the language used for note names\n- Change the rhythm (double, halve, add/remove dots, copy, paste) etc\n- Hyphenate lyrics using word-processor hyphenation dictionaries\n- Add spanners, dynamics, articulation easily using the Quick Insert panel\n- Update LilyPond syntax using convert-ly, with display of differences\n\nFrescobaldi is designed to run",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T14:49:49Z",
+    "homepage": "http://www.frescobaldi.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:chaosprint/glicol",
+    "name": "glicol",
+    "title": "Graph-oriented live-coding language and Rust DSP engine that runs in the browser, as",
+    "description": "Graph-oriented live-coding language and Rust DSP engine that runs in the browser, as plugins, and on embedded boards.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "chaosprint/glicol",
+    "source": "https://github.com/chaosprint/glicol",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "audio-programming",
+      "audioworklet",
+      "computer-music",
+      "dsp",
+      "instrument",
+      "javascript",
+      "live-coding",
+      "livecoding",
+      "music",
+      "rust",
+      "sound",
+      "synthesizer",
+      "wasm",
+      "web-audio",
+      "webassembly",
+      "webaudio"
+    ],
+    "possibilities": [
+      "Graph-oriented live-coding language and Rust DSP engine that runs in the browser, as plugins, and on embedded boards."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "browser",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "36873c2bd4493b3a74bec4daece991c7e2376e9f",
+      "checkedAt": "2026-12-30T22:43:19.884Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2020-present Qichao Lan (chaopsrint)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n  <br />\n  <p>\n    <a href=\"https://glicol.org\"><img src=\"https://github.com/glicol/glicol-logo/raw/main/logo.png\" width=\"200\" /></a>\n  </p>\n</div>\n\n<div align=\"center\">\n  <a href=\"https://glicol.org\" target=\"_blank\"><img alt=\"website\" src=\"https://img.shields.io/badge/website-glicol.org-blue\"></a>\n  <a href=\"https://glicol.js.org\" target=\"_blank\"><img alt=\"website\" src=\"https://img.shields.io/badge/npm%20docs-glicol.js.org-yellow\"></a>\n  <a href=\"https://npmjs.com/glicol\" target=\"_blank\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/glicol\"></a>\n  <a href=\"https://discord.gg/8tmK2bHcwa\" target=\"_blank\"><img alt=\"Discord\" src=\"https://img.shields.io/discord/963514061528662046\"></a>\n  <a href=\"https://github.com/chaosprint/glicol/blob/main/LICENSE\"><img alt=\"GitHub\" src=\"https://img.shields.io/github/license/chaosprint/glicol\"></a>\n</div>\n\nGlicol (an acronym for \"graph-oriented live coding language\") is a computer music language with both its language and audio engine written in [Rust programming language](https://www.rust-lang.org/), a modern alternative to C/C++. Given this low-level nature, Glicol can run on many different platforms such as browsers, VST plugins and Bela board. Glicol's synth-like syntax and powerful audio engine also make it possible to combine high-level synth or sequencer control with low-level sample-accurate audio synthesis, all in real-time.\n\n<!-- Glicol can be used for:\n- live coding performance, either in browsers with your friends or in a VST plugin(experimental)\n- education of electronic music, DSP and coding\n- audio/music app development in browsers, [either CDN or NPM](https://github.com/chaosprint/glicol/tree/main/js)\n- Rust audio library, running on Web, Desktop, [DAW](https://github.com/chaosprint/glicol/tree/mai",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-08T20:19:57Z",
+    "homepage": "https://glicol.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:sonosaurus/sonobus",
+    "name": "sonobus",
+    "title": "Peer-to-peer low-latency audio app for remote sessions and podcasts, with group mix,",
+    "description": "Peer-to-peer low-latency audio app for remote sessions and podcasts, with group mix, effects, and multitrack recording.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "sonosaurus/sonobus",
+    "source": "https://github.com/sonosaurus/sonobus",
+    "origin": "github",
+    "keywords": [
+      "aax",
+      "audio",
+      "audiounit",
+      "linux",
+      "low-latency",
+      "macos",
+      "music",
+      "network",
+      "peer-to-peer",
+      "plugin",
+      "podcasting",
+      "vst",
+      "windows"
+    ],
+    "possibilities": [
+      "Peer-to-peer low-latency audio app for remote sessions and podcasts, with group mix, effects, and multitrack recording."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "35f1062dab196b9838a4bb529c4bf6592b7f5987",
+      "checkedAt": "2026-12-30T22:43:20.849Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE_EXCEPTION"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Installing\n\n## Windows and Mac\nThere are binary releases for macOS and Windows available at [sonobus.net](https://sonobus.net) or in the releases of this repository on GitHub.\n\n## Linux\n\nThere are packages available for Debian-based Linux distributions as well as a Snap package. See installation instructions at [sonobus.net/linux.html](https://sonobus.net/linux.html).\n\nOr if you prefer, you can build it yourself following the [build instructions](#on-linux) below.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-09-04T21:37:12Z",
+    "homepage": "https://sonobus.net",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:milkytracker/milkytracker",
+    "name": "MilkyTracker",
+    "title": "Fasttracker II–compatible music tracker for composing chiptune and module tracks on",
+    "description": "Fasttracker II–compatible music tracker for composing chiptune and module tracks on many platforms.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "milkytracker/MilkyTracker",
+    "source": "https://github.com/milkytracker/MilkyTracker",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "chiptune-tracker",
+      "multiplatform",
+      "music",
+      "tracker-music"
+    ],
+    "possibilities": [
+      "Fasttracker II–compatible music tracker for composing chiptune and module tracks on many platforms."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e3ceb05105e8c5bdc907d6451245bf5a1926b1f9",
+      "checkedAt": "2026-12-30T22:43:21.677Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Note: Since the 0.90.85 release, Milkyplay (the player library used by\nMilkyTracker) is now licensed under the New-BSD license.  The rest of\nMilkyTracker remains covered by the GPL:\n\n\n                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundat",
+      "readmePath": "README.md",
+      "readmeExcerpt": "MilkyTracker - Cross-Platform XM Tracker\n========================================\n\n[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/milkytracker/MilkyTracker?branch=master&svg=true)](https://ci.appveyor.com/project/Deltafire/milkytracker)\n\n<img src=\"https://milkytracker.org/img/milkytracker.gif\" style=\"max-width:600px\"/>\n\nMilkyTracker is an multi-platform music application for creating .MOD\nand .XM module files. It attempts to recreate the module replay and\nuser experience of the popular DOS program Fasttracker II, with\nspecial playback modes available for improved Amiga ProTracker 2/3\ncompatibility.\n\n## [⬇ DOWNLOAD](https://milkytracker.org/downloads)\n\n## [CHAT COMMUNITY](https://milkytracker.org/community/)\n\nRefer to http://milkytracker.org/about for further details.\n\nPlease read the file [INSTALL.md][] for installation instructions.\n\nThe [docs/readme_unix][] file contains notes specific to the SDL port\nof MilkyTracker.\n\n[INSTALL.md]:INSTALL.md\n[docs/readme_unix]:docs/readme_unix\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-09-10T08:26:43Z",
+    "homepage": "https://milkytracker.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:monocasual/giada",
+    "name": "giada",
+    "title": "Minimal loop machine for live performance: sample player, sequencer, live recorder,",
+    "description": "Minimal loop machine for live performance: sample player, sequencer, live recorder, and VST/MIDI control.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "monocasual/giada",
+    "source": "https://github.com/monocasual/giada",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "audio-processing",
+      "audio-production",
+      "beatmaking",
+      "cpp23",
+      "daw",
+      "drum-machine",
+      "giada",
+      "giadaloopmachine",
+      "hardcore-loopmachine",
+      "juce",
+      "linux",
+      "loop-machine",
+      "macos",
+      "midi",
+      "midi-device",
+      "music",
+      "music-composition",
+      "vst3",
+      "windows"
+    ],
+    "possibilities": [
+      "Minimal loop machine for live performance: sample player, sequencer, live recorder, and VST/MIDI control."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d7bcf0eb64deee0628c60567fcc60446a89159a0",
+      "checkedAt": "2026-12-30T22:43:22.806Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n\t<img src=\"https://raw.githubusercontent.com/monocasual/giada/master/extras/giada-logotype.png\" alt=\"Giada - Your Hardcore Loop Machine\">\n</p>\n\n<p align=\"center\">\n<strong>Giada - Your Hardcore Loop Machine</strong> | Official website: <a href=\"https://www.giadamusic.com\">giadamusic.com</a> | <a href=\"https://github.com/monocasual/giada/actions?query=workflow%3A%22Continuous+integration%22\"><img src=\"https://github.com/monocasual/giada/workflows/Continuous%20integration/badge.svg\" alt=\"Build status\"></a>\n</p>\n\n## What is Giada?\n\nGiada is an open source, minimalistic and hardcore music production tool. Designed for DJs, live performers and electronic musicians.\n\n<p align=\"center\">\n✦✦✦ <a href=\"http://www.youtube.com/user/GiadaLoopMachine\">See Giada in action!</a> ✦✦✦\n</p>\n\n![Giada Loop Machine screenshot](https://giadamusic.com/images/giada-canvas.png)\n\n## Main features\n\n* Giada is a loop machine — build your performance in real time by layering audio tracks or MIDI events, driven by the main sequencer;\n* Giada is a sample player — load samples from your crates and play them with a computer keyboard or a MIDI controller;\n* Giada is a song editor — write songs from scratch or edit existing live recordings with the powerful Action Editor, for a fine-tuned control;\n* Giada is a live recorder — record sounds from the real world and MIDI events coming from external devices or other apps;\n* Giada is an FX processor — process samples or audio/MIDI input signals with VST instruments from your plug-ins collection;\n* Giada is a MIDI controller — control other software or synchronize physical MIDI devices by using Giada as a MIDI master sequencer.\n\n### And more:\n\n* Ultra-lightweight internal design;\n* multi-thread/multi-core support;\n* 32-bit floating point audio ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T09:21:04Z",
+    "homepage": "https://www.giadamusic.com",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:supercollider/supercollider",
+    "name": "supercollider",
+    "title": "Audio server, language, and IDE for synthesis and algorithmic composition, including",
+    "description": "Audio server, language, and IDE for synthesis and algorithmic composition, including live coding and SuperDirt backends.",
+    "category": "Make Music & Audio",
+    "categoryIds": [
+      "music"
+    ],
+    "art": "audio",
+    "repo": "supercollider/supercollider",
+    "source": "https://github.com/supercollider/supercollider",
+    "origin": "github",
+    "keywords": [
+      "algorithmic-composition",
+      "audio",
+      "c-plus-plus",
+      "computer-music",
+      "electronic-music",
+      "hacktoberfest",
+      "livecoding",
+      "music",
+      "programming-language",
+      "sclang",
+      "scsynth",
+      "sonification",
+      "sound",
+      "supercollider",
+      "synthesis"
+    ],
+    "possibilities": [
+      "Audio server, language, and IDE for synthesis and algorithmic composition, including live coding and SuperDirt backends."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "browser",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "9311a66ebeb36a9db20ac22c2a973710e89eb0ca",
+      "checkedAt": "2026-12-30T22:43:23.670Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[SuperCollider](https://supercollider.github.io/) [![Build Status](https://github.com/supercollider/supercollider/actions/workflows/actions.yml/badge.svg?branch=develop)](https://github.com/supercollider/supercollider/actions/workflows/actions.yml)\n=========================\n\n**SuperCollider** is a platform for audio synthesis and algorithmic composition, used by musicians, artists, and researchers working with sound. It consists of:\n\n- **scsynth**, a real-time audio server with hundreds of unit generators (\"UGens\") for audio analysis, synthesis, and processing\n- **supernova**, an alternative server to scsynth with support for parallel DSP on multi-core processors\n- **sclang**, an interpreted programming language that controls the servers\n- **scide**, an editing environment for sclang with an integrated help system\n\nsclang comes with its own package manager, called Quarks. scsynth and supernova both support third-party plugins via C and C++ APIs.\n\nSuperCollider is written in C++17 using several third-party libraries, including Qt and Boost. It can be used on Windows, macOS, a variety of Linux and BSD distributions, Raspberry Pi, the Bela platform and the browser via WebAssembly.\n\nThe online documentation of the development version is available via [dev.docs.supercollider.online](https://dev.docs.supercollider.online).\n\nInstall\n-------\n\nmacOS and Windows builds for stable releases are provided at our [downloads page][downloads page]. See the [macOS README](README_MACOS.md) and [Windows README](README_WINDOWS.md) for instructions on usage, and how to build SC yourself.\n\nTo get the latest stable version, Linux users will need to build SuperCollider themselves or use the Flatpak build. See the [Linux README](README_LINUX.md) for instructions.\n\nSee the [Raspberry Pi](README_R",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T23:27:30Z",
+    "homepage": "http://supercollider.github.io",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:artraweditor/art",
+    "name": "ART",
+    "title": "Develop RAW photos with a simpler RawTherapee-derived toolbox, local masks, XMP",
+    "description": "Develop RAW photos with a simpler RawTherapee-derived toolbox, local masks, XMP sidecars, and optional Vulkan acceleration.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "artraweditor/ART",
+    "source": "https://github.com/artraweditor/ART",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Develop RAW photos with a simpler RawTherapee-derived toolbox, local masks, XMP sidecars, and optional Vulkan acceleration."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d888098132d2d44499b36e77ac3f2e441639b559",
+      "checkedAt": "2026-12-30T22:43:24.495Z",
+      "license": null,
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "ART - A powerful, cross-platform raw image processing program.\n    Copyright (C) 2004-2012 Gabor Horvath <hgabor@rawtherapee.com>\n    Copyright (C) 2010-2018 RawTherapee development team.\n    Copyright (C) 2018-2026 Alberto Griggio\n\n    ART is free software: you can redistribute it and/or modify\n    it under the terms",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## ART - a raw toolbox\n\nThis is the repository of ART, a [free, open-source](https://www.gnu.org/philosophy/philosophy.html), cross-platform \nraw image processing program. \nART is a derivative of the popular [RawTherapee](http://rawtherapee.com),\ntrading a bit of customization and control over various processing parameters for a simpler and (hopefully) easier to use interface,\nwhile still maintaining the power and quality of RawTherapee.\n\nFor more information about ART, please visit [its webpage](https://artraweditor.github.io).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T09:43:31Z",
+    "homepage": "https://artraweditor.github.io",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:zidage/altraw",
+    "name": "AltRaw",
+    "title": "Import a shoot into a local catalog and develop RAWs in a 32-bit Vulkan node graph",
+    "description": "Import a shoot into a local catalog and develop RAWs in a 32-bit Vulkan node graph with spectral film simulation.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "zidage/AltRaw",
+    "source": "https://github.com/zidage/AltRaw",
+    "origin": "github",
+    "keywords": [
+      "ai-tools",
+      "cpp",
+      "cuda",
+      "image-management",
+      "image-processing",
+      "photo-editor",
+      "photography",
+      "raw-image"
+    ],
+    "possibilities": [
+      "Import a shoot into a local catalog and develop RAWs in a 32-bit Vulkan node graph with spectral film simulation."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "df0553cacc0761b7fa4ab3a74f09cb5925d6fd21",
+      "checkedAt": "2026-12-30T22:43:25.351Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <img src=\"docs/header.png\" alt=\"AltRaw — An alternative approach to RAW image processing and management\" width=\"100%\"/>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://aoraw.org/\">Project website</a> | <a href=\"https://aoraw.org/zh-cn/\">项目网页</a> | <a href=\"https://zidage.github.io/AlcedoStudio_docs/docs/intro\">Documentation</a> | <a href=\"https://github.com/zidage/AltRaw/releases/tag/v0.3.9\">Download v0.3.9</a>\n</p>\n\n<p align=\"right\"><a href=\"./README.md\"><strong>English</strong></a> | <a href=\"./README.zh-CN.md\">简体中文</a></p>\n\n![License](https://img.shields.io/badge/License-Apache--2.0-blue)\n![C++](https://img.shields.io/badge/C++-20-blue)\n![Platforms](https://img.shields.io/badge/Windows%20%7C%20macOS%20(Apple%20Silicon)%20%7C%20Linux%20(x86__64)-lightgrey)\n\n**AltRaw** is a free and open-source RAW editor and photo library.\n\nImport your photos to browse, rate, and search them in one project, then develop the RAW files in a 32-bit floating-point GPU pipeline that stays responsive on large medium-format files. The albums and the full edit history of every photo live in one project file, so a backup is a copy of that file.\n\nIt runs on Windows 10/11 (x64), on Macs with Apple Silicon, and, starting with 0.3.8, on x86_64 Linux as an experimental AppImage. All three render on the GPU with Vulkan.\n\n<p align=\"center\">\n  <img src=\"docs/images/editor.jpg\" alt=\"The AltRaw editor: a grassland photo with sheep, Inspect cards on the left, the Tone and Tone Curve panels on the right\" width=\"100%\"/>\n  <br/><sub>Photo: zidage</sub>\n</p>\n\n<details>\n<summary><strong>Demo Video</strong> (two short videos)</summary>\n\nEditor\n\nhttps://github.com/user-attachments/assets/d70cd10d-2045-42f3-a67d-97ab3ef9874b\n\nLibrary\n\nhttps://github.com/user-attachments/assets/ae0d9773-220e-4901",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T12:31:24Z",
+    "homepage": "https://aoraw.org",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/zidage/AltRaw/df0553cacc0761b7fa4ab3a74f09cb5925d6fd21/docs/images/editor.jpg",
+      "creditUrl": "https://github.com/zidage/AltRaw/blob/df0553cacc0761b7fa4ab3a74f09cb5925d6fd21/README.md",
+      "creditLabel": "Screenshot · zidage/AltRaw",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:bitpainter75/ferrumpix",
+    "name": "FerrumPix",
+    "title": "Browse folders, rate photos, develop RAW, then merge brackets to HDR or stitch",
+    "description": "Browse folders, rate photos, develop RAW, then merge brackets to HDR or stitch overlapping shots into a panorama DNG or TIFF.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "Bitpainter75/FerrumPix",
+    "source": "https://github.com/Bitpainter75/FerrumPix",
+    "origin": "github",
+    "keywords": [
+      "appimage",
+      "avaloniaui",
+      "browser",
+      "docker",
+      "editor",
+      "gallery",
+      "image",
+      "immich",
+      "linux",
+      "photo",
+      "photo-editing",
+      "photo-editor",
+      "photo-gallery",
+      "photo-management",
+      "photo-organizer",
+      "raw",
+      "raw-editor",
+      "raw-image",
+      "raw-processing",
+      "viewer"
+    ],
+    "possibilities": [
+      "Browse folders, rate photos, develop RAW, then merge brackets to HDR or stitch overlapping shots into a panorama DNG or TIFF."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "708b6f5d16ed97a2c5566f8b73987fd81d73d0ce",
+      "checkedAt": "2026-12-30T22:43:26.184Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nAll packages are in the [latest release](https://github.com/Bitpainter75/FerrumPix/releases/tag/latest). Every file name carries the build number, for example FerrumPix-0.9.50-2-x86_64.AppImage; the tables say which ending belongs to which package.\n\n### Linux\n\n| Package | For | File ends in |\n|---|---|---|\n| Flathub | Any distribution, installs and updates through Flatpak (x64, ARM64) | [FerrumPix on Flathub](https://flathub.org/apps/io.github.bitpainter75.ferrumpix) |\n| AppImage | Any distribution, runs without installing | -x86_64.AppImage |\n| DEB | Debian, Ubuntu, Mint (amd64) | -amd64.deb |\n| RPM | Fedora, openSUSE (x86_64) | -x86_64.rpm |\n| ZIP | Portable, unpack and run (x64) | -linux-x64.zip |\n| ZIP | Portable, unpack and run (ARM64) | -linux-arm64.zip |\n\nOn Arch and its derivatives there is [ferrumpix-bin](https://aur.archlinux.org/packages/ferrumpix-bin) in the AUR.\n\nThe AppImage carries update information, so tools that manage AppImages find new versions on their own.\n\n### Windows\n\n| Package | For | File ends in |\n|---|---|---|\n| Microsoft Store | Installs and updates through Windows (x64) | [FerrumPix in the Microsoft Store](https://apps.microsoft.com/detail/9phllcbtmdfg) |\n| Setup | Installs with start menu entry and file types (x64) | -win-x64-Setup.exe |\n| ZIP | Portable, unpack and run (x64) | -win-x64.zip |\n| ZIP | Portable, unpack and run (ARM64) | -win-arm64.zip |\n\nSetup and ZIP update themselves: click the update notice in FerrumPix, and the new version is put in place when you quit.\n\n### macOS\n\n| Package | For | File ends in |\n|---|---|---|\n| App bundle | Intel Macs | -osx-x64-unsigned.app.zip |\n| App bundle | Apple Silicon | -osx-arm64-unsigned.app.zip |\n\nThe macOS builds are unsigned, so macOS blocks them the first time with \"Ferru",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:42:14Z",
+    "homepage": "https://ferrumpix.app",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Bitpainter75/FerrumPix/708b6f5d16ed97a2c5566f8b73987fd81d73d0ce/Screenshots/macOS_Privacy_Security.png",
+      "creditUrl": "https://github.com/Bitpainter75/FerrumPix/blob/708b6f5d16ed97a2c5566f8b73987fd81d73d0ce/README.md",
+      "creditLabel": "Screenshot · Bitpainter75/FerrumPix",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:carvac/filmulator-gui",
+    "name": "filmulator-gui",
+    "title": "Develop RAW files with a film-like pipeline that highlights roll off like analog",
+    "description": "Develop RAW files with a film-like pipeline that highlights roll off like analog negative, then browse the resulting library.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "CarVac/filmulator-gui",
+    "source": "https://github.com/CarVac/filmulator-gui",
+    "origin": "github",
+    "keywords": [
+      "photography",
+      "photos",
+      "raw-image"
+    ],
+    "possibilities": [
+      "Develop RAW files with a film-like pipeline that highlights roll off like analog negative, then browse the resulting library."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "57fbaec57555432d86d3aa632990cd8fa09114ad",
+      "checkedAt": "2026-12-30T22:43:27.008Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Filmulator\n\n\nCopyright ©2014 Omer Mano and Carlo Vaccari\n\nFilmulator is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nFilmulator is distribut",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Prerequisites\n\n1. Install vcpkg:\n```bash\ngit clone https://github.com/microsoft/vcpkg.git\ncd vcpkg && ./bootstrap-vcpkg.sh  # or bootstrap-vcpkg.bat on Windows\n```\n\n2. Install system dependencies (for building some packages in vcpkg):\n- **macOS**: `brew install pkg-config ninja libomp autoconf autoconf-archive automake libtool`\n- **Linux**: `sudo apt install pkg-config ninja-build`\n\n3. Set the `VCPKG_ROOT` environment variable:\n```bash\nexport VCPKG_ROOT=/path/to/vcpkg  # Add to your shell profile\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-05T04:17:15Z",
+    "homepage": "https://filmulator.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:librephotos/librephotos",
+    "name": "librephotos",
+    "title": "Self-host a Google Photos-style library with face grouping and search by scene so you",
+    "description": "Self-host a Google Photos-style library with face grouping and search by scene so you can find people and places again.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "LibrePhotos/librephotos",
+    "source": "https://github.com/LibrePhotos/librephotos",
+    "origin": "github",
+    "keywords": [
+      "django",
+      "machine-learning",
+      "photo-gallery",
+      "photos",
+      "python",
+      "selfhosted"
+    ],
+    "possibilities": [
+      "Self-host a Google Photos-style library with face grouping and search by scene so you can find people and places again."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c7a6a9e3a3ffb9bc637478d37263d6d00c1ad377",
+      "checkedAt": "2026-12-30T22:43:27.946Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2017 Hooram Nam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distri",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nNot sure what to install? [Which program do I need?](https://docs.librephotos.com/download) asks two or three short questions and gives you the right download. Step-by-step guides are in the [documentation](https://docs.librephotos.com/docs/installation/).\n\n- [Windows](https://docs.librephotos.com/docs/installation/windows-standalone): an installer, no Docker or Python\n- [Mac with Apple silicon](https://docs.librephotos.com/docs/installation/macos): the app LibrePhotos Server, no Docker or Python\n- [Single container](https://docs.librephotos.com/docs/installation/unified-deployment): one image serves the API and the web app, the simplest way with Docker\n- [Docker Compose](https://docs.librephotos.com/docs/installation/standard-install): separate backend, frontend and proxy containers\n- [Kubernetes](deploy/k8s/): Kustomize manifests in `deploy/k8s`\n- [Unraid](https://docs.librephotos.com/docs/installation/unraid)\n\n### System Requirements\n\n| Resource | Minimum | Recommended |\n|----------|---------|-------------|\n| RAM      | 4 GB    | 8 GB+       |\n| Storage  | 10 GB (plus your photo library) | SSD recommended |\n| CPU      | 2 cores | 4+ cores    |\n| OS       | Any Docker-compatible OS, Windows, macOS on Apple silicon, or a Linux desktop | Linux |\n\n> **Note:** Machine learning features (face recognition, scene classification, image captioning) are memory-intensive. 8 GB+ RAM is strongly recommended for smooth operation.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:07:26Z",
+    "homepage": "https://docs.librephotos.com/",
+    "defaultBranch": "dev",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/LibrePhotos/librephotos/c7a6a9e3a3ffb9bc637478d37263d6d00c1ad377/apps/docs/static/img/shots/timeline-light.webp",
+      "creditUrl": "https://github.com/LibrePhotos/librephotos/blob/c7a6a9e3a3ffb9bc637478d37263d6d00c1ad377/README.md",
+      "creditLabel": "Screenshot · LibrePhotos/librephotos",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:ente/ente",
+    "name": "ente",
+    "title": "End-to-end encrypted photo and file cloud you can self-host: backup, share, and browse",
+    "description": "End-to-end encrypted photo and file cloud you can self-host: backup, share, and browse media without giving a host the keys.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "ente/ente",
+    "source": "https://github.com/ente/ente",
+    "origin": "github",
+    "keywords": [
+      "2fa",
+      "android",
+      "authy",
+      "e2ee",
+      "encryption",
+      "end-to-end-encryption",
+      "flutter",
+      "golang",
+      "google-photos",
+      "google-photos-alternative",
+      "ios",
+      "opensource",
+      "photos",
+      "privacy",
+      "privacy-tools",
+      "typescript",
+      "zero-knowledge"
+    ],
+    "possibilities": [
+      "End-to-end encrypted photo and file cloud you can self-host: backup, share, and browse media without giving a host the keys."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e0784a12be65a43a672cfc3cd3476e8b53d108a8",
+      "checkedAt": "2026-12-30T22:43:28.769Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n\n<img src=\".github/assets/ente-rocketship.png\" width=\"400\"/>\n\nFully open source end-to-end encrypted photos, authenticators and more.\n\n</div>\n\n# Ente\n\nEnte is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider. On top of this platform, we have built three apps so far: Ente Photos (an alternative to Apple and Google Photos), Ente Locker (a safe space for your most important documents and credentials), and Ente Auth (a 2FA alternative to the deprecated Authy).\n\nThis monorepo contains all our source code - the client apps (iOS / Android / F-Droid / Web / Linux / macOS / Windows) for both the products (and more planned future ones!), and the server that powers them.\n\nOur source code and cryptography have been externally audited by Cure53 (a German cybersecurity firm, arguably the world's best), Symbolic Software (French cryptography experts) and Fallible (an Indian penetration testing firm).\n\nLearn more at [ente.com](https://ente.com).\n\n<br />\n\n## Ente Photos\n\n![Screenshots of Ente Photos](.github/assets/photos.png)\n\nOur flagship product. Face detection. Semantic search. Private sharing. Collaborative albums. Family plans. Easy import, easier export. Background uploads. 2x data replication. The list goes on. And of course, all of this, while being fully end-to-end encrypted across platforms.\n\nEnte Photos is a paid service, but we offer 10GB of free storage. You can also clone this repository and choose to self-host.\n\n<br />\n\n<div align=\"center\">\n\n[<img height=\"40\" src=\".github/assets/app-store-badge.svg\">](https://apps.apple.com/app/id1542026904)\n[<img height=\"40\" src=\".github/assets/play-store-badge.png\">](https://play.google.com/store/apps/det",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:54:12Z",
+    "homepage": "https://ente.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/ente/ente/e0784a12be65a43a672cfc3cd3476e8b53d108a8/.github/assets/photos.png",
+      "creditUrl": "https://github.com/ente/ente/blob/e0784a12be65a43a672cfc3cd3476e8b53d108a8/README.md",
+      "creditLabel": "Screenshot · ente/ente",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:photoprism/photoprism",
+    "name": "photoprism",
+    "title": "Self-host a photo library that indexes folders in place, with faces, maps, cameras,",
+    "description": "Self-host a photo library that indexes folders in place, with faces, maps, cameras, and search so you can rediscover shoots.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "photoprism/photoprism",
+    "source": "https://github.com/photoprism/photoprism",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "golang",
+      "google-photos",
+      "machine-learning",
+      "photography",
+      "private-cloud",
+      "self-hosted",
+      "tensorflow"
+    ],
+    "possibilities": [
+      "Self-host a photo library that indexes folders in place, with faces, maps, cameras, and search so you can rediscover shoots."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "389b36fa66ef09c481666a80d900902e9cb207ef",
+      "checkedAt": "2026-12-30T22:43:29.851Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started ##\n\nStep-by-step [installation instructions](https://docs.photoprism.app/getting-started/) for our self-hosted [community edition](https://link.photoprism.app/personal-editions) can be found on [docs.photoprism.app](https://docs.photoprism.app/getting-started/) - all you need is a Web browser and [Docker](https://docs.docker.com/get-docker/) to run the server. It is available for Mac, Linux, and Windows.\n\nThe [stable releases](https://docs.photoprism.app/release-notes/) and [development preview](https://docs.photoprism.app/getting-started/updates/#development-preview) are available as a [multi-arch image](https://link.photoprism.app/docker-hub) for 64-bit AMD, Intel, and ARM processors.\nThat means, [Raspberry Pi](https://docs.photoprism.app/getting-started/raspberry-pi/) and Apple Silicon users enjoy the exact same functionality and can follow the same [installation steps](https://docs.photoprism.app/getting-started/docker-compose/).\n\nSee our [Getting Started FAQ](https://docs.photoprism.app/getting-started/faq/#how-can-i-install-photoprism-without-docker) for alternative installation methods, for example using the [*tar.gz* packages](https://dl.photoprism.app/pkg/linux/README.html) we provide.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:20:37Z",
+    "homepage": "https://www.photoprism.app",
+    "defaultBranch": "develop"
+  },
+  {
+    "id": "github:hoshinosuzumi/chronoframe",
+    "name": "chronoframe",
+    "title": "Self-host a personal gallery with albums, Live Photos, EXIF, geocoding, and a map of",
+    "description": "Self-host a personal gallery with albums, Live Photos, EXIF, geocoding, and a map of where you shot.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "HoshinoSuzumi/chronoframe",
+    "source": "https://github.com/HoshinoSuzumi/chronoframe",
+    "origin": "github",
+    "keywords": [
+      "albums",
+      "exif-extraction",
+      "geocoding",
+      "live-photo",
+      "motion-photo",
+      "photo-gallery",
+      "photo-sharing",
+      "webgl-viewer"
+    ],
+    "possibilities": [
+      "Self-host a personal gallery with albums, Live Photos, EXIF, geocoding, and a map of where you shot."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "832ff760c93eef422badab3de968566fbbb317b5",
+      "checkedAt": "2026-12-30T22:43:30.829Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\nVersion 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n\nEveryone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.\n\n                            Preamble\n\nThe GNU Affero General Public",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# ChronoFrame\n\n<p align=\"center\">\n  <img src=\"./apps/self-hosted/public/chronoframe-banner.png\" alt=\"ChronoFrame\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/HoshinoSuzumi/chronoframe/releases/latest\">\n    <img src=\"https://badgen.net/github/release/HoshinoSuzumi/chronoframe/stable?icon=docker&label=stable\" alt=\"Latest Release\">\n  </a>\n  <a href=\"https://github.com/HoshinoSuzumi/chronoframe/releases\">\n    <img src=\"https://badgen.net/github/release/HoshinoSuzumi/chronoframe?icon=docker&label=prerelease\" alt=\"Latest Prerelease\">\n  </a>\n  <img src=\"https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg\" alt=\"License\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://discord.gg/MM4ZK4Ed7s\">\n    <img src=\"https://dcbadge.limes.pink/api/server/https://discord.gg/MM4ZK4Ed7s\" alt=\"Discord Server\" />\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/19368?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-19368\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/19368/daily?language=Vue\" alt=\"HoshinoSuzumi%2Fchronoframe | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://hellogithub.com/repository/HoshinoSuzumi/chronoframe\" target=\"_blank\"><img src=\"https://api.hellogithub.com/v1/widgets/recommend.svg?rid=947d47ffe8404985908b266e187dec99&claim_uid=kLVoiAFPJaBtr1D&theme=neutral\" alt=\"Featured｜HelloGitHub\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n  <a href=\"https://www.producthunt.com/products/chronoframe?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-chronoframe\" target=\"_blank\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1029556&theme=neutral&t=1761159",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:09:57Z",
+    "homepage": "https://docs.chronoframe.art/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/832ff760c93eef422badab3de968566fbbb317b5/docs/images/screenshot4.png",
+      "creditUrl": "https://github.com/HoshinoSuzumi/chronoframe/blob/832ff760c93eef422badab3de968566fbbb317b5/README.md",
+      "creditLabel": "Screenshot · HoshinoSuzumi/chronoframe",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:webreaper/damselfly",
+    "name": "Damselfly",
+    "title": "Index a large photograph collection on a server and find shots by keywords, folders,",
+    "description": "Index a large photograph collection on a server and find shots by keywords, folders, objects, and faces.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "Webreaper/Damselfly",
+    "source": "https://github.com/Webreaper/Damselfly",
+    "origin": "github",
+    "keywords": [
+      "blazor",
+      "docker",
+      "efcore",
+      "exif",
+      "face-detection",
+      "image",
+      "image-processing",
+      "iptc-metadata",
+      "photography"
+    ],
+    "possibilities": [
+      "Index a large photograph collection on a server and find shots by keywords, folders, objects, and faces."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e110926104cc93d3c87a9617ba7ab4ae70dbb216",
+      "checkedAt": "2026-12-30T22:43:31.820Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Damselfly Screenshot](docs/cropped-Damselfly-Logo.webp)\n\n# Damselfly - A Photo Management System\n\nDamselfly is a server-based Digital Photograph Management system. Damselfly is designed to manage a large, folder-based \ncollection of photographs, with a particular focus on fast search and keyword-tagging workflow.\n\nDamselfly includes powerful Machine Learning functions which can help you identify photographs and their subjects, including\nface detection, face recognition and object detection - allowing you to tag people once, and have Damselfly identify other \nphotos in which they appear.\n\nThe user-interface and workflow is loosely based on the much-loved Google Picasa app, with a basket to select images for \nexport and other types of processing. Damselfly also provides a desktop/client app which gives closer integraton with your \nlaptop or PC, allowing you to quickly sync a selection of images from the Damselfly basket to a local folder, for \nediting etc.\n\n## Features\n\n* Support for most image formats including JPG, PNG, HEIC, TIFF, Webp, BMP and DNG/CR2/ORF/NEF (RAW) files.\n* AI / Computer vision image recognition:\n    * Facial detection\n    * Facial Recognition\n    * Object detection and recognition\n    * Image Colour Classification\n* Full-text search with multi-phrase partial-word searches\n* Image re-organisation - move/copy images between folders, and delete images (via a trashcan folder)\n* Advanced search - filter by:\n  * Find visually similar images\n  * Date ranges\n  * Objects/Faces/Identified faces\n  * Camera/Lens Make/Model\n  * File Size\n  * Orientation\n  * Images with no keyword tags\n  \n<div>\n<img style=\"margin: 5px;\" src=\"docs/Damselfly-search.jpg\" alt=\"Advanced Search in Damselfly\" width=\"800\"/>\n<div>\n\n* Focus on extremely fast performance - searching a 500,",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-09-29T11:54:04Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Webreaper/Damselfly/e110926104cc93d3c87a9617ba7ab4ae70dbb216/docs/Damselfly-search.jpg",
+      "creditUrl": "https://github.com/Webreaper/Damselfly/blob/e110926104cc93d3c87a9617ba7ab4ae70dbb216/README.md",
+      "creditLabel": "Project media · Webreaper/Damselfly",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:lycheeorg/lychee",
+    "name": "Lychee",
+    "title": "Run a self-hosted gallery to organize albums and share photographs from your own server",
+    "description": "Run a self-hosted gallery to organize albums and share photographs from your own server.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "LycheeOrg/Lychee",
+    "source": "https://github.com/LycheeOrg/Lychee",
+    "origin": "github",
+    "keywords": [
+      "gallery",
+      "hacktoberfest",
+      "photo-gallery",
+      "photo-gallery-application",
+      "photo-management",
+      "photos",
+      "php",
+      "typescript",
+      "vuejs"
+    ],
+    "possibilities": [
+      "Run a self-hosted gallery to organize albums and share photographs from your own server."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "be0179dd78120d2d19a75075fbc5b5155cc6e2dd",
+      "checkedAt": "2026-12-30T22:43:32.819Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2017-2018 Tobias Reich\nCopyright (c) 2018-2026 LycheeOrg\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n### Quick Try (Docker)\n\nWant to quickly test Lychee? Use the minimal docker-compose template:\n\n```bash\ncurl -O https://raw.githubusercontent.com/LycheeOrg/Lychee/master/docker-compose.minimal.yaml\ndocker compose -f docker-compose.minimal.yaml up -d\n```\n\nThen open http://localhost:8000 in your browser. This setup includes a separate worker container for background jobs.\n\n### Docker (Recommended)\n\nThe easiest way to deploy Lychee with all dependencies configured:\n\n```yaml\nservices:\n  lychee:\n    image: ghcr.io/lycheeorg/lychee:latest\n    container_name: lychee\n    ports:\n      - \"8000:8000\"\n    volumes:\n      - ./lychee/uploads:/app/public/uploads\n      - ./lychee/logs:/app/storage/logs\n      - ./lychee/tmp:/app/storage/tmp\n    environment:\n      APP_URL: http://localhost:8000\n      DB_CONNECTION: mysql\n      DB_HOST: lychee_db\n      DB_PORT: 3306\n      DB_DATABASE: lychee\n      DB_USERNAME: lychee\n      DB_PASSWORD: lychee_password\n      # Generate the APP_KEY with `echo \"base64:$(openssl rand -base64 32)\"` and set it here (without the < >)\n      # APP_KEY: base64:<result of 'openssl rand -base64 32'>\n    depends_on:\n      lychee_db:\n        condition: service_healthy\n    restart: unless-stopped\n\n  lychee_db:\n    image: mariadb:11\n    container_name: lychee_db\n    environment:\n      MYSQL_DATABASE: lychee\n      MYSQL_USER: lychee\n      MYSQL_PASSWORD: lychee_password\n      MYSQL_ROOT_PASSWORD: root_password\n    volumes:\n      - lychee_db:/var/lib/mysql\n    healthcheck:\n      test: [\"CMD\", \"healthcheck.sh\", \"--connect\", \"--innodb_initialized\"]\n      interval: 5s\n      timeout: 3s\n      retries: 10\n    restart: unless-stopped\n\nvolumes:\n  lychee_db:\n```\n\n**Images:** [GitHub Container Registry](https://github.com/LycheeOrg/Lychee/pkgs/container/lychee) | [Do",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:16:35Z",
+    "homepage": "https://lycheeorg.dev",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/LycheeOrg/Lychee/be0179dd78120d2d19a75075fbc5b5155cc6e2dd/Banner.png",
+      "creditUrl": "https://github.com/LycheeOrg/Lychee/blob/be0179dd78120d2d19a75075fbc5b5155cc6e2dd/README.md",
+      "creditLabel": "Project header · LycheeOrg/Lychee",
+      "kind": "header"
+    }
+  },
+  {
+    "id": "github:photoview/photoview",
+    "name": "photoview",
+    "title": "Point a self-hosted gallery at folders you already keep; it indexes in place,",
+    "description": "Point a self-hosted gallery at folders you already keep; it indexes in place, including RAW, without moving files.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "photoview/photoview",
+    "source": "https://github.com/photoview/photoview",
+    "origin": "github",
+    "keywords": [
+      "docker",
+      "exif",
+      "gallery",
+      "hacktoberfest",
+      "nas",
+      "photo",
+      "photo-gallery",
+      "photographers",
+      "photography",
+      "raw",
+      "selfhosted"
+    ],
+    "possibilities": [
+      "Point a self-hosted gallery at folders you already keep; it indexes in place, including RAW, without moving files."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "96f239b024a1318c1173066582b67497fe9763a7",
+      "checkedAt": "2026-12-30T22:43:33.591Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started — Setup with Docker\n\n> This section describes how to get Photoview up and running on your server with Docker.\n> Make sure you have Docker and docker-compose installed and running on your server.\n> `make` should be installed as well if you'd like to use provided `Makefile`, which is optional (see step 4 for more details).\n> `7zz` should be installed in case, you'd like to use it in scope of the backup scenario instead of the default .tar.xz format. Read the comment in the `Makefile`, located on top of the `backup` section for more details.\n\n1. Download the content of the `docker-compose example` folder to the folder on your server, where you expect to host the Photoview internal data (database and cache files).\n\n   Please note that this folder contains 2 versions of the docker-compose file:\n   - `docker-compose.example.yml` - the fully-functional and recommended for the most cases config\n   - `docker-compose.minimal.example.yml` - the minimal and simple config for those, who find the previous one too complex and difficult to understand and manage\n\n   When downloading files, you need to choose only one of them.\n\n2. Rename downloaded files and remove the `example` from their names (so, you need to have `.env`, `docker-compose.yml`, and `Makefile` files). If you choose the `docker-compose.minimal.example.yml` on previous step, make sure to rename it to the `docker-compose.yml`.\n3. Open these files in a text editor and read them. Modify where needed according to the documentation comments to properly match your setup. There are comments of 2 types: those, starting with `##`, are explanations and examples, which should not be uncommented; those, starting with `#`, are optional or alternative configuration parts, which might be uncommented in certain circums",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-25T19:10:29Z",
+    "homepage": "https://photoview.github.io/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/photoview/photoview/96f239b024a1318c1173066582b67497fe9763a7/screenshots/timeline.png",
+      "creditUrl": "https://github.com/photoview/photoview/blob/96f239b024a1318c1173066582b67497fe9763a7/README.md",
+      "creditLabel": "Screenshot · photoview/photoview",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:piwigo/piwigo",
+    "name": "Piwigo",
+    "title": "Publish and manage a web photo gallery with albums, tags, permissions, and a large",
+    "description": "Publish and manage a web photo gallery with albums, tags, permissions, and a large plugin catalog.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "Piwigo/Piwigo",
+    "source": "https://github.com/Piwigo/Piwigo",
+    "origin": "github",
+    "keywords": [
+      "cms",
+      "image-gallery",
+      "open-source",
+      "photo-gallery",
+      "photography",
+      "php",
+      "piwigo",
+      "privacy",
+      "self-hosting",
+      "web-application"
+    ],
+    "possibilities": [
+      "Publish and manage a web photo gallery with albums, tags, permissions, and a large plugin catalog."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c3b282889ba3a2680ad06578d4545951deecce00",
+      "checkedAt": "2026-12-30T22:43:34.642Z",
+      "license": null,
+      "licensePath": "LICENSE.txt",
+      "additionalLicensePaths": [
+        "COPYING.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Requirements\n\n * A webserver (Apache or nginx recommended)\n * PHP 7.4+. Piwigo can run with PHP 7.0+ but these end-of-life versions are no longer maintained and may expose your site to security vulnerabilities.\n * MySQL 5 or greater or MariaDB equivalent\n * ImageMagick (recommended) or PHP GD\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:55:41Z",
+    "homepage": "https://piwigo.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:luminancehdr/luminancehdr",
+    "name": "LuminanceHDR",
+    "title": "Merge exposure brackets (including RAW) into an HDR file, then tonemap it for a",
+    "description": "Merge exposure brackets (including RAW) into an HDR file, then tonemap it for a displayable photograph.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "LuminanceHDR/LuminanceHDR",
+    "source": "https://github.com/LuminanceHDR/LuminanceHDR",
+    "origin": "github",
+    "keywords": [
+      "c-plus-plus",
+      "desktop-application",
+      "graphics",
+      "hdr-imaging",
+      "qt5-gui",
+      "tone-mapping"
+    ],
+    "possibilities": [
+      "Merge exposure brackets (including RAW) into an HDR file, then tonemap it for a displayable photograph."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "4ceaed924651e0be946257d11ef162c671b3b28a",
+      "checkedAt": "2026-12-30T22:43:35.727Z",
+      "license": "GPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The lice",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Logo](images/luminance.svg)\n# Luminance HDR\n---------------\n[![Release](https://img.shields.io/github/release/LuminanceHDR/LuminanceHDR.svg)](https://github.com/LuminanceHDR/LuminanceHDR/releases/tag/v3.0.0-rc1)\n[![License](https://img.shields.io/github/license/LuminanceHDR/LuminanceHDR.svg)](https://github.com/LuminanceHDR/LuminanceHDR/blob/master/LICENSE)\n[![Issue Stats](https://img.shields.io/github/issues/LuminanceHDR/LuminanceHDR.svg)](https://github.com/LuminanceHDR/LuminanceHDR/issues)\n[![Pull Request Stats](https://img.shields.io/github/issues-pr/LuminanceHDR/LuminanceHDR.svg)](https://github.com/LuminanceHDR/LuminanceHDR/pulls)\n[![Packaging status](https://repology.org/badge/tiny-repos/luminance-hdr.svg)](https://repology.org/project/luminance-hdr/badges)\n\nCopyright (C) 2010-2019\n\n - Davide Anastasia <davideanastasia@users.sourceforge.net>\n - Franco Comida <fcomida@users.sourceforge.net>\n - Daniel Kaneider <danielkaneider@users.sourceforge.net>\n\n  and many contributors and translators\n\nCopyright (C) 2006-2010 - Giuseppe Rota <grota@users.sourceforge.net>\n\nCopyright (C) 2026 Luminance HDR contributors\n\n- Webpage: http://qtpfsgui.sourceforge.net\n- Sourceforge: http://sourceforge.net/projects/qtpfsgui\n- Github: https://github.com/LuminanceHDR/LuminanceHDR\n\nWhat it is\n----------\nLuminance HDR is a graphical user interface (based on the Qt6 toolkit) that provides a complete workflow for HDR imaging.\n\nSupported HDR formats:\n* OpenEXR (extension: exr)\n* Radiance RGBE (extension: hdr)\n* Tiff formats: 16bit, 32bit (float) and LogLuv (extension: tiff)\n* Raw image formats (extension: various)\n* PFS native format (extension: pfs)\n\nSupported LDR formats:\n* JPEG, PNG, PPM, PBM, TIFF, FITS\n\nSupported features:\n* Create an HDR file from a set of images (JPEG, TIFF 8bit and 1",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-06T08:52:46Z",
+    "homepage": "http://qtpfsgui.sourceforge.net/",
+    "defaultBranch": "release/3.0.0"
+  },
+  {
+    "id": "github:jcelaya/hdrmerge",
+    "name": "hdrmerge",
+    "title": "Combine bracketed RAW exposures into one floating-point DNG, then finish it in a RAW",
+    "description": "Combine bracketed RAW exposures into one floating-point DNG, then finish it in a RAW processor.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "jcelaya/hdrmerge",
+    "source": "https://github.com/jcelaya/hdrmerge",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Combine bracketed RAW exposures into one floating-point DNG, then finish it in a RAW processor."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "2dbfd7d1e7d9060cff160663292b169f374010e1",
+      "checkedAt": "2026-12-30T22:43:36.700Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE_icons"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# HDRMerge\n\nHDRMerge combines two or more raw images into a single raw with an extended dynamic range. It can import any raw image supported by LibRaw, and outputs a DNG 1.4 image with floating point data. The output raw is built from the less noisy pixels of the input, so that shadows maintain as much detail as possible. This tool also offers a GUI to remove ghosts from the resulting image.\n\n## Download & Installation\n\nFind the latest builds on our [releases page](https://github.com/jcelaya/hdrmerge/releases).\n\nLinux users can get HDRMerge from their package manager. If your package manager does not ship the latest version of HDRMerge, file a bug report using your distribution's bug tracker asking them to ship the latest version.\n\n## Binaries are provided by some distributions\n\nhttps://repology.org/project/hdrmerge/versions\n\n## Compilation\n\nIf you would like to compile HDRMerge yourself, follow the instructions in the `INSTALL.md` file.\n\n## Usage\n\nSource images can be loaded from the Open option in the File menu, or passed as arguments in the command line. They must be made with the same camera. After loading them, HDRMerge will correct small misalignments by translation. So, if your camera allows it, you can take the shots with bracketing in burst mode. I have successfully done this just holding the camera with my hands, but using a tripod is highly recommended to obtain the best results.\n\nOnce the input images are loaded, the interface presents you with a 100% preview of the result. The selected pixels from each input image are painted with a different color. You can then pan the result to inspect it.\n\nWhen some objects were moving while you took the shots, there will appear \"ghosts\". You can use the toolbar to add or remove pixels from each image but the last one, u",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-07-24T10:53:31Z",
+    "homepage": "http://jcelaya.github.io/hdrmerge/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:solvespace/solvespace",
+    "name": "solvespace",
+    "title": "Lightweight parametric 2D/3D CAD with constraint-based sketches, suitable for",
+    "description": "Lightweight parametric 2D/3D CAD with constraint-based sketches, suitable for mechanical parts you export to STL or CAM.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "solvespace/solvespace",
+    "source": "https://github.com/solvespace/solvespace",
+    "origin": "github",
+    "keywords": [
+      "cad",
+      "parametric"
+    ],
+    "possibilities": [
+      "Lightweight parametric 2D/3D CAD with constraint-based sketches, suitable for mechanical parts you export to STL or CAM."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e1a445a3d1642c8877557434779f9ba7a9337dc6",
+      "checkedAt": "2026-12-30T22:43:37.533Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Installation\n\n### Via Official Packages\n\n_Official_ release packages for macOS (>=10.6 64-bit) and Windows\n(>=Vista 32-bit) are available via [GitHub releases][rel]. These packages are\nautomatically built by the SolveSpace maintainers for each stable release.\n\n[rel]: https://github.com/solvespace/solvespace/releases\n\n### Via Flathub\n\nOfficial releases can be installed as a Flatpak from Flathub.\n\n[Get SolveSpace from Flathub](https://flathub.org/apps/details/com.solvespace.SolveSpace)\n\nThese should work on any Linux distribution that supports Flatpak.\n\n### Via Snap Store\n\nOfficial releases can be installed from the `stable` channel.\n\nBuilds from master are automatically released to the `edge` channel in the Snap\nStore. Those packages contain the latest improvements, but receive less testing\nthan release builds.\n\n[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/solvespace)\n\nOr install from a terminal:\n\n```sh\n# for the latest stable release:\nsnap install solvespace\n\n# for the bleeding edge builds from master:\nsnap install solvespace --edge\n```\n\n### Via automated edge builds\n\n> :warning: **Edge builds might be unstable or contain severe bugs!**\n> They are intended for experienced users to test new features or verify bugfixes.\n\nCutting edge builds from the latest master commit are available as zip archives\nfrom the following links:\n\n- [macOS](https://nightly.link/solvespace/solvespace/workflows/cd/master/macos.zip)\n- [Windows with OpenMP enabled 32bit](https://nightly.link/solvespace/solvespace/workflows/cd/master/windows_x86.zip)\n- [Windows 32bit](https://nightly.link/solvespace/solvespace/workflows/cd/master/windows_single_core_x86.zip)\n- [Windows with OpenMP enabled 64bit](https://nightly.link/solves",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:36:01Z",
+    "homepage": "http://solvespace.com/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:openstitching/stitching",
+    "name": "stitching",
+    "title": "Stitch overlapping photographs into a panorama from the command line (`stitch *.jpg`)",
+    "description": "Stitch overlapping photographs into a panorama from the command line (`stitch *.jpg`) or a short Python script.",
+    "category": "Photography",
+    "categoryIds": [
+      "photography"
+    ],
+    "art": "photos",
+    "repo": "OpenStitching/stitching",
+    "source": "https://github.com/OpenStitching/stitching",
+    "origin": "github",
+    "keywords": [
+      "computer-vision",
+      "image-stitching",
+      "opencv-python",
+      "panorama",
+      "python"
+    ],
+    "possibilities": [
+      "Stitch overlapping photographs into a panorama from the command line (`stitch *.jpg`) or a short Python script."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "be1919b85c5b3935d16dcde0cdfa8ac7d7c7e03e",
+      "checkedAt": "2026-12-30T22:43:38.444Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nuse the [docker image](#docker-cli)\n\nor `pip` to install `stitching` from\n[PyPI](https://pypi.org/project/stitching/).\n\n```bash\npip install stitching\n```\n\nfor server (headless) environments (such as Docker, cloud environments etc.)\nuse `stitching-headless`\n\n```bash\npip install stitching-headless\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T22:11:22Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:klipper3d/klipper",
+    "name": "klipper",
+    "title": "3D-printer firmware that runs motion planning on a host computer so printers can print",
+    "description": "3D-printer firmware that runs motion planning on a host computer so printers can print faster and more precisely than board-only firmware.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "Klipper3d/klipper",
+    "source": "https://github.com/Klipper3d/klipper",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "3D-printer firmware that runs motion planning on a host computer so printers can print faster and more precisely than board-only firmware."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "57330fa0a5b9e7d8ea73984a616f0a9f91470476",
+      "checkedAt": "2026-12-30T22:43:39.391Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "Welcome to the Klipper project!\n\n[![Klipper](docs/img/klipper-logo-small.png)](https://www.klipper3d.org/)\n\nhttps://www.klipper3d.org/\n\nThe Klipper firmware controls 3d-Printers. It combines the power of a\ngeneral purpose computer with one or more micro-controllers. See the\n[features document](https://www.klipper3d.org/Features.html) for more\ninformation on why you should use the Klipper software.\n\nStart by [installing Klipper software](https://www.klipper3d.org/Installation.html).\n\nKlipper software is Free Software. See the [license](COPYING) or read\nthe [documentation](https://www.klipper3d.org/Overview.html). We\ndepend on the generous support from our\n[sponsors](https://www.klipper3d.org/Sponsors.html).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T02:50:31Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:ultimaker/cura",
+    "name": "Cura",
+    "title": "Desktop FDM slicer that turns STL/3MF models into printer G-code with a large library",
+    "description": "Desktop FDM slicer that turns STL/3MF models into printer G-code with a large library of machine profiles.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "Ultimaker/Cura",
+    "source": "https://github.com/Ultimaker/Cura",
+    "origin": "github",
+    "keywords": [
+      "3d-printing",
+      "cura",
+      "gcode",
+      "gui",
+      "pyqt6",
+      "python",
+      "qml",
+      "slicer",
+      "uranium"
+    ],
+    "possibilities": [
+      "Desktop FDM slicer that turns STL/3MF models into printer G-code with a large library of machine profiles."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "LGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c08abd532e83567e2a5c530bbf418e8e020a43af",
+      "checkedAt": "2026-12-30T22:43:40.292Z",
+      "license": "LGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Publi",
+      "readmePath": "README.md",
+      "readmeExcerpt": "\n> [!IMPORTANT]\n> Due to recent malicious activity on public GitHub repositories, where attackers have posted malware and harmful instructions in issues:\n>\n> **Warning:** Do not execute random code snippets provided by unknown parties.\n>\n> The posted command uses:\n> - `irm` — an alias for `Invoke-RestMethod`, which downloads content from a URL.\n> - `iex` — an alias for `Invoke-Expression`, which executes the downloaded content as PowerShell code.\n>\n> Together, these commands download content from `wininit.sbs` and immediately execute it. **Do not run this command.** This pattern is commonly used to distribute malware.\n>\n> If you have already run it, disconnect the device from the network and contact your IT or security team. Do not enter any passwords or credentials until the device has been inspected.\n<br>\n\n> [!IMPORTANT]  \n> We switched to a 🔴NEW🔴, new remote server for our Conan Artifacts (again; **16 December 2026**).\n> \n> Please update your Conan Configuration:\n> ```\n> conan config install https://github.com/ultimaker/conan-config.git\n> ```\n\n<br>\n\n<div align = center>\n\n[![Badge Issues]][Issues]   \n[![Badge PullRequests]][PullRequests]   \n[![Badge Closed]][Closed]\n\n[![Badge Size]][#]   \n[![Badge License]][License]   \n[![Badge Contributors]][Contributors]\n\n[![Badge Test]][Test]   \n[![Badge Conan]][Conan]   \n[![Badge Downloads]][Downloads]\n<br>\n<br>\n\n![Logo]\n\n# Ultimaker Cura\n\n*State-of-the-art slicer app to prepare* <br>\n*your 3D models for your 3D printer.*\n\n*With hundreds of settings & community-managed print profiles,* <br>\n*Ultimaker Cura is sure to lead your next project to a success.*\n\n**Contribute Printer Profiles?** -- Please [look here](https://github.com/Ultimaker/Cura/wiki/Adding-new-machine-profiles-to-Cura) first. <br>\n**Contribute Translations?** -- P",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-27T01:39:13Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:octoprint/octoprint",
+    "name": "OctoPrint",
+    "title": "Web interface for driving a 3D printer from a browser: send G-code, watch the camera,",
+    "description": "Web interface for driving a 3D printer from a browser: send G-code, watch the camera, and manage jobs.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "OctoPrint/OctoPrint",
+    "source": "https://github.com/OctoPrint/OctoPrint",
+    "origin": "github",
+    "keywords": [
+      "3d-printer",
+      "octoprint",
+      "python",
+      "raspberry-pi"
+    ],
+    "possibilities": [
+      "Web interface for driving a 3D printer from a browser: send G-code, watch the camera, and manage jobs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "7ec56f4b563c3d410651f188ddf71403fae34764",
+      "checkedAt": "2026-12-30T22:43:41.321Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\"><img src=\"https://octoprint.org/img/logo.png\" alt=\"OctoPrint's logo\" /></p>\n\n<h1 align=\"center\">OctoPrint</h1>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/v/release/OctoPrint/OctoPrint?logo=github&logoColor=white\" alt=\"GitHub release\"/>\n  <img src=\"https://img.shields.io/pypi/v/OctoPrint?logo=python&logoColor=white\" alt=\"PyPI\"/>\n  <img src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpypi.org%2Fpypi%2Foctoprint%2Fjson&query=%24.info.requires_python&prefix=Python&label=supports\" alt=\"Supported Python versions\">\n\n  <img src=\"https://img.shields.io/github/actions/workflow/status/OctoPrint/OctoPrint/build.yml?branch=dev\" alt=\"Build status\"/>\n  <a href=\"https://community.octoprint.org\"><img src=\"https://img.shields.io/discourse/users?label=forum&logo=discourse&logoColor=white&server=https%3A%2F%2Fcommunity.octoprint.org\" alt=\"Community Forum\"/></a>\n  <a href=\"https://discord.octoprint.org\"><img src=\"https://img.shields.io/discord/704958479194128507?label=discord&logo=discord&logoColor=white\" alt=\"Discord\"/></a>\n  <a href=\"https://octoprint.org/conduct/\"><img src=\"https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg\" alt=\"Contributor Covenant\"/></a>\n  <a href=\"https://github.com/astral-sh/ruff\"><img src=\"https://img.shields.io/badge/code%20style-ruff-261230\" alt=\"Linting & formatting python: ruff\"/></a>\n  <a href=\"https://github.com/djlint/djlint\"><img src=\"https://img.shields.io/badge/html%20style-djLint-blue.svg\" alt=\"Linting & formatting html/jinja: djLint\"/></a>\n  <a href=\"https://github.com/prettier/prettier\"><img src=\"https://img.shields.io/badge/code_style-prettier-ff69b4.svg\" alt=\"Formatting js/css/less/yaml: prettier\"/></a>\n  <a href=\"https://github.com/pre-commit/pre-commit\"><img src=\"https",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-16T12:22:30Z",
+    "homepage": "https://octoprint.org",
+    "defaultBranch": "dev"
+  },
+  {
+    "id": "github:xiangechen/chili3d",
+    "name": "chili3d",
+    "title": "Browser 3D CAD on OpenCascade/WASM with sketches, parametric features, and STEP/IGES",
+    "description": "Browser 3D CAD on OpenCascade/WASM with sketches, parametric features, and STEP/IGES export, no install required.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "xiangechen/chili3d",
+    "source": "https://github.com/xiangechen/chili3d",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "browser-based",
+      "cad",
+      "geometry",
+      "occ",
+      "occt",
+      "opencascade",
+      "three",
+      "threejs",
+      "wasm",
+      "webassembly",
+      "webcad"
+    ],
+    "possibilities": [
+      "Browser 3D CAD on OpenCascade/WASM with sketches, parametric features, and STEP/IGES export, no install required."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8719c3c693ec7b5e862414b0ca336e72ae8f0406",
+      "checkedAt": "2026-12-30T22:43:42.527Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\n### Prerequisites\n\n- Node.js and npm — CI builds with Node 24, so that is the safest version to use\n- To run the app: a modern browser with WebAssembly and WebGL 2 support\n\n### Installation\n\n1. Clone the repository\n\n    ```bash\n    git clone https://github.com/xiangechen/chili3d.git\n    cd chili3d\n    ```\n\n2. Install dependencies\n\n    ```bash\n    npm install\n    ```\n\n### Development\n\nStart the development server:\n\n```bash\nnpm run dev   # Launches at http://localhost:8080\n```\n\n### Building\n\nBuild the application:\n\n```bash\nnpm run build\n```\n\n### WASM Build (Optional)\n\nThe prebuilt WASM module is included in the repository. If you want to build it from source:\n\n1. Set up WebAssembly dependencies (one-time setup):\n\n    ```bash\n    npm run setup:wasm\n    ```\n\n2. Build the WebAssembly module:\n\n    ```bash\n    npm run build:wasm\n    ```\n\n### Testing & Linting\n\n```bash\nnpm run test             # Run all tests (Rstest + Happy-DOM)\nnpm run testc            # Tests with coverage\nnpm run test:scenarios   # Drive the real app in headless Chrome (needs `npm run dev` running)\nnpm run check            # Biome lint + auto-fix\nnpm run format           # Biome + clang-format across all files\n```\n\n### Docker\n\nYou can also deploy with Docker:\n\n```bash\ndocker compose up -d   # Builds and serves the app at http://localhost:8080\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T09:47:15Z",
+    "homepage": "https://chili3d.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/xiangechen/chili3d/8719c3c693ec7b5e862414b0ca336e72ae8f0406/screenshots/screenshot.png",
+      "creditUrl": "https://github.com/xiangechen/chili3d/blob/8719c3c693ec7b5e862414b0ca336e72ae8f0406/README.md",
+      "creditLabel": "Screenshot · xiangechen/chili3d",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Web"
+    ]
+  },
+  {
+    "id": "github:hridaya423/kelvin",
+    "name": "kelvin",
+    "title": "Rust PCB editor that opens and saves KiCad 10 projects, with routing, Gerbers,",
+    "description": "Rust PCB editor that opens and saves KiCad 10 projects, with routing, Gerbers, assembly view, and an MCP server.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "hridaya423/kelvin",
+    "source": "https://github.com/hridaya423/kelvin",
+    "origin": "github",
+    "keywords": [
+      "ai-agents",
+      "autorouter",
+      "claude-code",
+      "eda",
+      "electronics",
+      "kicad",
+      "mcp",
+      "mcp-server",
+      "pcb",
+      "pcb-design",
+      "rust",
+      "wgpu"
+    ],
+    "possibilities": [
+      "Rust PCB editor that opens and saves KiCad 10 projects, with routing, Gerbers, assembly view, and an MCP server."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1354d1e42a7aebf1055a91034b1cc73737a14e29",
+      "checkedAt": "2026-12-30T22:43:43.439Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://trykelvin.app/\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/banner-dark.svg\">\n      <img alt=\"Kelvin\" src=\".github/assets/banner-light.svg\" width=\"52%\">\n    </picture>\n  </a>\n</p>\n\n<h3 align=\"center\">PCB design, reimagined.</h3>\n\n<p align=\"center\">An open-source editor for KiCad 10 projects.<br>Six views, one window. Built in Rust.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/hridaya423/kelvin/releases/latest\"><img alt=\"Download the latest beta\" src=\"https://img.shields.io/github/v/release/hridaya423/kelvin?style=flat-square&amp;label=beta&amp;labelColor=252525&amp;color=b05420\"></a>\n  <a href=\"LICENSE\"><img alt=\"GPL-3.0-or-later\" src=\"https://img.shields.io/badge/license-GPL--3.0--or--later-6b665f?style=flat-square&amp;labelColor=252525\"></a>\n</p>\n\n<p align=\"center\">\n  <strong><a href=\"#download\">Download</a></strong> · <a href=\"#from-schematic-to-assembly\">Tour</a> · <a href=\"#agents\">Agents</a> · <a href=\"#speed\">Benchmarks</a>\n</p>\n\n<p align=\"center\">\n  Sponsored by<br>\n  <a href=\"https://neon.com\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/neon-dark.svg\"><img alt=\"Neon\" src=\".github/assets/neon-light.svg\" height=\"52\"></picture></a>\n</p>\n\n<a href=\".github/assets/board-and-3d.png\">\n  <picture>\n    <source media=\"(prefers-reduced-motion: reduce)\" srcset=\".github/assets/board-and-3d.png\">\n    <img src=\".github/assets/board-and-3d.webp\" width=\"100%\" alt=\"U3, a 7805 voltage regulator, appears first in the schematic and then on the PCB. The view pulls back to show the layout beside the rotating 3D board.\">\n  </picture>\n</a>\n\n<p align=\"center\"><sub>Follow U3 from schematic to board. <a href=\"https://raw.githubusercontent.com/hridaya423/kelvin/main/.",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:40:08Z",
+    "homepage": "https://trykelvin.app/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/hridaya423/kelvin/1354d1e42a7aebf1055a91034b1cc73737a14e29/.github/assets/board-and-3d.png",
+      "creditUrl": "https://github.com/hridaya423/kelvin/blob/1354d1e42a7aebf1055a91034b1cc73737a14e29/README.md",
+      "creditLabel": "Screenshot · hridaya423/kelvin",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Hardware"
+    ]
+  },
+  {
+    "id": "github:librepcb/librepcb",
+    "name": "LibrePCB",
+    "title": "Cross-platform EDA suite for schematics, footprints, and PCB layout, with an MCP path",
+    "description": "Cross-platform EDA suite for schematics, footprints, and PCB layout, with an MCP path so agents can drive the app.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "LibrePCB/LibrePCB",
+    "source": "https://github.com/LibrePCB/LibrePCB",
+    "origin": "github",
+    "keywords": [
+      "cad",
+      "eda",
+      "electronics",
+      "hacktoberfest",
+      "linux",
+      "macos",
+      "pcb",
+      "qt",
+      "schematic",
+      "unix",
+      "windows"
+    ],
+    "possibilities": [
+      "Cross-platform EDA suite for schematics, footprints, and PCB layout, with an MCP path so agents can drive the app."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c78372060b88e89dbb85d5e4f002aacb6beb955f",
+      "checkedAt": "2026-12-30T22:43:44.470Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation & Usage\n\n**Official stable releases are provided at our\n[download page](https://librepcb.org/download/).**\n\n**Please read our [user manual](https://librepcb.org/docs/) to see how you can\ninstall and use LibrePCB.** The\n[quickstart tutorial](https://librepcb.org/docs/quickstart/) provides a\nstep-by-step guide through the whole process of designing a PCB.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:12:00Z",
+    "homepage": "https://librepcb.org",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:cadquery/cq-editor",
+    "name": "CQ-editor",
+    "title": "PyQt desktop editor for CadQuery: write Python, preview the solid, and export STEP/STL",
+    "description": "PyQt desktop editor for CadQuery: write Python, preview the solid, and export STEP/STL for printing or machining.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "CadQuery/CQ-editor",
+    "source": "https://github.com/CadQuery/CQ-editor",
+    "origin": "github",
+    "keywords": [
+      "3d",
+      "b-rep",
+      "cad",
+      "cadquery",
+      "occt",
+      "ocp",
+      "opencascade",
+      "parametric",
+      "pyqt",
+      "pyqt5",
+      "python",
+      "step",
+      "stl"
+    ],
+    "possibilities": [
+      "PyQt desktop editor for CadQuery: write Python, preview the solid, and export STEP/STL for printing or machining."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "f06fd84d0021ef4b227232f559a1ab7df6c8e61f",
+      "checkedAt": "2026-12-30T22:43:45.659Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# CQ-editor\n\n[![Build status](https://ci.appveyor.com/api/projects/status/g98rs7la393mgy91/branch/master?svg=true)](https://ci.appveyor.com/project/adam-urbanczyk/cq-editor/branch/master)\n[![codecov](https://codecov.io/gh/CadQuery/CQ-editor/branch/master/graph/badge.svg)](https://codecov.io/gh/CadQuery/CQ-editor)\n[![Build Status](https://dev.azure.com/cadquery/CQ-editor/_apis/build/status/CadQuery.CQ-editor?branchName=master)](https://dev.azure.com/cadquery/CQ-editor/_build/latest?definitionId=3&branchName=master)\n[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.3955112-blue.svg)](https://doi.org/10.5281/zenodo.3955112)\n[![Patreon](https://badgen.net/badge/icon/patreon?icon=patreon&label)](https://www.patreon.com/jmwright)\n[![Liberapay](https://badgen.net/badge/icon/liberapay?icon=liberapay&label)](https://liberapay.com/jmwright)\n\nCadQuery GUI editor based on PyQT that supports Linux, Windows and Mac.\n\n![CQ-editor screenshot](https://github.com/CadQuery/CQ-editor/raw/master/screenshots/screenshot4.png)\nAdditional screenshots are available in [the wiki](https://github.com/CadQuery/CQ-editor/wiki#screenshots).\n\n## Notable features\n\n* Automatic code reloading - you can use your favourite editor\n* OCCT based\n* Navigation cube with rotation arrows\n  * Always shows the current camera orientation\n  * Click faces, edges or corners for one-click animated reorientation\n* Graphical debugger for CadQuery scripts\n  * Step through script and watch how your model changes\n* CadQuery object stack inspector\n  * Visual inspection of current workplane and selected items\n  * Insight into evolution of the model\n* Per-object display modes\n  * Show each object as shaded, transparent or wireframe, or hide it\n  * Assembly parts have their own mode; setting one on the assembly applies it",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-07T21:25:05Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/CadQuery/CQ-editor/f06fd84d0021ef4b227232f559a1ab7df6c8e61f/screenshots/screenshot4.png",
+      "creditUrl": "https://github.com/CadQuery/CQ-editor/blob/f06fd84d0021ef4b227232f559a1ab7df6c8e61f/README.md",
+      "creditLabel": "Screenshot · CadQuery/CQ-editor",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:linuxcnc/linuxcnc",
+    "name": "linuxcnc",
+    "title": "Realtime CNC controller for mills, lathes, plasma and laser cutters, and other",
+    "description": "Realtime CNC controller for mills, lathes, plasma and laser cutters, and other machines that speak G-code.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "LinuxCNC/linuxcnc",
+    "source": "https://github.com/LinuxCNC/linuxcnc",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Realtime CNC controller for mills, lathes, plasma and laser cutters, and other machines that speak G-code."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bd30057e33f4d981143dfbaa083364e02a8aafb9",
+      "checkedAt": "2026-12-30T22:43:48.305Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "additionalLicensePaths": [
+        "COPYING.more"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "\n[![Badge GPL2]][License]\n[![Badge LGPL]][License]\n\n<div align = center>\n\n<br>\n  \n# LinuxCNC\n  \n*Controlling CNC Machines*\n\n<br>\n  \n[![Badge Translation]][Translation]\n  \n<br>\n  \n---\n\n[<kbd> <br> Ｗｅｂｓｉｔｅ <br> </kbd>][Website] \n[<kbd> <br> Ｉｎｓｔａｌｌ <br> </kbd>][Ｉｎｓｔａｌｌ] \n[<kbd> <br> Ｂｕｉｌｄ <br> </kbd>][Ｂｕｉｌｄ] \n[<kbd> <br> Ｄｏｃｕｍｅｎｔａｔｉｏｎ <br> </kbd>][Ｄｏｃｕｍｅｎｔａｔｉｏｎ]  \n  \n---\n\n<br>\n  \nIt can drive milling machines, lathes, 3D printers, laser <br>\ncutters, plasma cutters, robot arms, hexapods, and more.\n\nLinuxCNC was initiated 25 years ago and evolved into a very <br>\ninternational project with contributions from all over the globe.\n  \nWith release 2.9 of LinuxCNC we also transitioned the <br>\ndocumentation to the use of the public crowd translation <br>\nservices [Weblate] and invite all our users to contribute.\n  \nThe translations we expect to help attract practitioners <br>\nto the project and also helps educating enthusiasts of <br>\nall age groups on automated machining.\n\n<br>\n\n## DISCLAIMER\n  \n<br>\n\n```\n  \nＴｈｅ ａｕｔｈｏｒｓ ｏｆ ｔｈｉｓ ｓｏｆｔｗａｒｅ ａｃｃｅｐｔ\nａｂｓｏｌｕｔｅｌｙ ｎｏ ｌｉａｂｉｌｉｔｙ ｆｏｒ ａｎｙ\nｈａｒｍ　ｏｒ ｌｏｓｓ ｒｅｓｕｌｔｉｎｇ ｆｒｏｍ ｉｔｓ ｕｓｅ．\n\nＩｔ ｉｓ ＥＸＴＲＥＭＥＬＹ ｕｎｗｉｓｅ ｔｏ　ｒｅｌｙ\nｏｎ ｓｏｆｔｗａｒｅ ａｌｏｎｅ ｆｏｒ ｓａｆｅｔｙ．\n\nAny machinery capable of harming persons must have\nprovisions for completely removing power from all\nmotors, etc., before persons enter any danger area.\n\nAll machinery must be designed to comply with local \nand national safety codes, and the authors of this \nsoftware cannot and do not, take any responsibility \nfor such compliance.\n  \n```\n\n<br>\n  \n</div>\n\n<!----------------------------------------------------------------------------->\n\n[Badge Translation]: https://hosted.weblate.org/widgets/linuxcnc/-/svg-badge.svg\n[Badge GPL2]: https://img.shields.io/badge/Most-LGPL_3-blue.svg?style=for-the-badge 'The licens",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:22:29Z",
+    "homepage": "http://linuxcnc.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:atopile/atopile",
+    "name": "atopile",
+    "title": "Hardware-as-code compiler that describes circuits in text, reuses modules, and targets",
+    "description": "Hardware-as-code compiler that describes circuits in text, reuses modules, and targets KiCad/fabrication outputs.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "atopile/atopile",
+    "source": "https://github.com/atopile/atopile",
+    "origin": "github",
+    "keywords": [
+      "agent",
+      "ai",
+      "cad",
+      "eda",
+      "electronics"
+    ],
+    "possibilities": [
+      "Hardware-as-code compiler that describes circuits in text, reuses modules, and targets KiCad/fabrication outputs."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "619eda7f777558a3e500dbad9cc2941712881495",
+      "checkedAt": "2026-12-30T22:43:49.900Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2024 atopile\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribut",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install\n\nThe easiest way is via the editor extension—it installs and manages `ato` for you:\n\n- VS Code/Cursor extension: https://marketplace.visualstudio.com/items?itemName=atopile.atopile\n\nAdvanced setups and CLI installs: https://docs.atopile.io/atopile/guides/install\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-10-14T21:01:52Z",
+    "homepage": "https://atopile.io",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/atopile/atopile/619eda7f777558a3e500dbad9cc2941712881495/assets/tool.jpeg",
+      "creditUrl": "https://github.com/atopile/atopile/blob/619eda7f777558a3e500dbad9cc2941712881495/README.md",
+      "creditLabel": "Screenshot · atopile/atopile",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:simpsoka/zigzag",
+    "name": "zigzag",
+    "title": "Desktop embroidery studio: digitize SVG into stitches, preview density, and export",
+    "description": "Desktop embroidery studio: digitize SVG into stitches, preview density, and export PES/DST/EXP/JEF/VP3 for machines.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "simpsoka/zigzag",
+    "source": "https://github.com/simpsoka/zigzag",
+    "origin": "github",
+    "keywords": [
+      "brother-skitch",
+      "embroidery",
+      "embroidery-digitizing",
+      "embroidery-software",
+      "machine-embroidery",
+      "macos",
+      "mcp",
+      "model-context-protocol",
+      "rust",
+      "svg",
+      "vector-editor",
+      "windows"
+    ],
+    "possibilities": [
+      "Desktop embroidery studio: digitize SVG into stitches, preview density, and export PES/DST/EXP/JEF/VP3 for machines."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "292e0cdb91d9d870ffc56ea9c535070735967df4",
+      "checkedAt": "2026-12-30T22:43:50.953Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<img src=\"packaging/macos/AppIcon-dark.png\" alt=\"ZigZag dark mode app icon\" width=\"160\" height=\"160\">\n\n# ZigZag\n\n**[Visit zigzag.diy](https://zigzag.diy/)** · Download for\n[Mac](https://github.com/simpsoka/zigzag/releases/latest/download/ZigZag.dmg),\n[Windows](https://github.com/simpsoka/zigzag/releases/latest),\n[Linux](https://github.com/simpsoka/zigzag/releases/latest),\n[iPad](https://apps.apple.com/us/app/zigzag-embroidery/id6841150393) or\n[Android](https://play.google.com/store/apps/details?id=dev.zigzag.studio)\n\nZigZag is a visual embroidery editor. Turn SVG artwork into stitches,\nfine-tune it in the editor, and export it for your machine, or send it there\ndirectly. Draw in Illustrator, draw in ZigZag, or let an AI agent draw: it has\n**MCP (Model Context Protocol)** support built in, so agents work on the design\nalongside you. It's written in Rust, and the same engine runs the `zigzag`\ncommand-line tool.\n\n## What it does\n\n- **Draws like Illustrator:** Pen, Curvature, Brush, Shape Builder, Pathfinder,\n  smart guides, groups and layers.\n- **Digitizes:** tatami and gradient fills, satin, running stitch, appliqué,\n  motifs, cross-stitch and more, with underlay, pull compensation and presets\n  for eight kinds of fabric.\n- **Sets lettering:** in system fonts, fonts you add or Embrilliance BX fonts,\n  straight, on an arc or along a path.\n- **Traces images:** logos and photos become flat shapes in real thread colors.\n- **Keeps thread out of sight:** travel is routed under later stitches, and\n  trims are kept to where nothing else works.\n- **Checks before you sew:** design issues are shown on the canvas, with a\n  stitch player that steps one stitch at a time, a density map and a worksheet.\n  Export a test area to try part of a design first.\n- **Opens** PES, PEC, DST, EXP, J",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:25:12Z",
+    "homepage": "https://zigzag.diy/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/simpsoka/zigzag/292e0cdb91d9d870ffc56ea9c535070735967df4/packaging/media/skitch-pp1-demo.jpg",
+      "creditUrl": "https://github.com/simpsoka/zigzag/blob/292e0cdb91d9d870ffc56ea9c535070735967df4/README.md",
+      "creditLabel": "Screenshot · simpsoka/zigzag",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows",
+      "Mac"
+    ]
+  },
+  {
+    "id": "github:zmkfirmware/zmk",
+    "name": "zmk",
+    "title": "Wireless mechanical-keyboard firmware on Zephyr, widely used for split and wearable",
+    "description": "Wireless mechanical-keyboard firmware on Zephyr, widely used for split and wearable keyboards.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "zmkfirmware/zmk",
+    "source": "https://github.com/zmkfirmware/zmk",
+    "origin": "github",
+    "keywords": [
+      "bluetooth",
+      "hacktoberfest",
+      "keyboard",
+      "keyboard-firmware",
+      "mechanical-keyboard",
+      "wireless",
+      "zephyr",
+      "zmk"
+    ],
+    "possibilities": [
+      "Wireless mechanical-keyboard firmware on Zephyr, widely used for split and wearable keyboards."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "603bc3c75759ae59ead26d7e772f91157833a2e8",
+      "checkedAt": "2026-12-30T22:43:52.053Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020 The ZMK Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publi",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Zephyr™ Mechanical Keyboard (ZMK) Firmware\n\n[![Discord](https://img.shields.io/discord/719497620560543766)](https://zmk.dev/community/discord/invite)\n[![Build](https://github.com/zmkfirmware/zmk/workflows/Build/badge.svg)](https://github.com/zmkfirmware/zmk/actions)\n[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md)\n\n[ZMK Firmware](https://zmk.dev/) is an open source ([MIT](LICENSE)) keyboard firmware built on the [Zephyr™ Project](https://www.zephyrproject.org/) Real Time Operating System (RTOS). ZMK's goal is to provide a modern, wireless, and powerful firmware free of licensing issues.\n\nCheck out the website to learn more: https://zmk.dev/.\n\nYou can also come join our [ZMK Discord Server](https://zmk.dev/community/discord/invite).\n\nTo review features, check out the [feature overview](https://zmk.dev/docs/). ZMK is under active development, and new features are listed with the [enhancement label](https://github.com/zmkfirmware/zmk/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) in GitHub. Please feel free to add 👍 to the issue description of any requests to upvote the feature.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T20:10:18Z",
+    "homepage": "https://zmk.dev/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:infinitimeorg/infinitime",
+    "name": "InfiniTime",
+    "title": "Open firmware for the PineTime smartwatch: watch faces, apps, BLE, and companion-app",
+    "description": "Open firmware for the PineTime smartwatch: watch faces, apps, BLE, and companion-app pairing.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "InfiniTimeOrg/InfiniTime",
+    "source": "https://github.com/InfiniTimeOrg/InfiniTime",
+    "origin": "github",
+    "keywords": [
+      "bluetooth-low-energy",
+      "cpp",
+      "embedded",
+      "foss",
+      "freertos",
+      "hacktoberfest",
+      "nrf52",
+      "pinetime",
+      "smartwatch"
+    ],
+    "possibilities": [
+      "Open firmware for the PineTime smartwatch: watch faces, apps, BLE, and companion-app pairing."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "cb8682cfa56360f605b7f34f82a9667c1db98a04",
+      "checkedAt": "2026-12-30T22:43:52.985Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n\n![Header Image](doc/logo/watchface_collage.png)\n\n<br>\n\n[![GitHub tag](https://img.shields.io/github/tag/InfiniTimeOrg/InfiniTime?include_prereleases=&sort=semver&color=blue)](https://github.com/InfiniTimeOrg/InfiniTime/releases)\n[![GitHub License](https://img.shields.io/github/license/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniLink/blob/main/LICENSE)\n[![Issues - InfiniTime](https://img.shields.io/github/issues/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniTime/issues)\n[![Pull Requests - InfiniTime](https://img.shields.io/github/issues-pr/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniTime/pulls)\n[![Downloads - InfiniTime](https://img.shields.io/github/downloads/InfiniTimeOrg/InfiniTime/total)](https://github.com/InfiniTimeOrg/InfiniTime)\n[![Stars - InfiniTime](https://img.shields.io/github/stars/InfiniTimeOrg/InfiniTime?style=social)](https://github.com/InfiniTimeOrg/InfiniTime/stargazers)\n[![Forks - InfiniTime](https://img.shields.io/github/forks/InfiniTimeOrg/InfiniTime?style=social)](https://github.com/InfiniTimeOrg/InfiniTime/network/members)\n\n# InfiniTime\n\n*Fast open-source firmware for the [PineTime smartwatch](https://pine64.org/devices/pinetime/) with many features, written in modern C++.*\n\n<br>\n\n</div>\n\n## New to InfiniTime?\n\n- [Getting started with InfiniTime](doc/gettingStarted/gettingStarted-1.0.md)\n- [Updating the software](doc/gettingStarted/updating-software.md)\n- [About the firmware and bootloader](doc/gettingStarted/about-software.md)\n- [Available apps](doc/gettingStarted/Applications.md)\n- [Available watch faces](/doc/gettingStarted/Watchfaces.md)\n- [PineTimeStyle Watch face](https://pine64.org/documentation/PineTime/Watchfaces/PineTimeStyle)\n  - [Weather integration](h",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T18:15:57Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:open-smartwatch/open-smartwatch-os",
+    "name": "open-smartwatch-os",
+    "title": "Operating system and apps for the fully open Open-Smartwatch hardware (KiCad boards",
+    "description": "Operating system and apps for the fully open Open-Smartwatch hardware (KiCad boards plus firmware).",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "Open-Smartwatch/open-smartwatch-os",
+    "source": "https://github.com/Open-Smartwatch/open-smartwatch-os",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Operating system and apps for the fully open Open-Smartwatch hardware (KiCad boards plus firmware)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "cf10dd635b41b03c30aa21ddd2492ccc07142e63",
+      "checkedAt": "2026-12-30T22:43:54.022Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# HowTo Run\n\n**Please read the documentation on the [website](https://open-smartwatch.github.io/)!**\n\n## Prerequirements\n\n1. Install [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation.html) or [PlatformIO IDE](https://docs.platformio.org/en/latest/integration/ide/vscode.html#ide-vscode) (which installs PlatformIO core automatically), as well as the packages specified in `scripts/requirements.txt` (e.g. `pip install -r scripts/requirements.txt`).\n2. **For LUA-scripting support (see env:LIGHT_EDITION_DEV_LUA)**: Install [SWIG](http://www.swig.org/Doc4.0/SWIGDocumentation.html#Preface_installation) (also available in most package managers, e.g. `brew install swig` or `apt install swig`)\n3. **As this repository contains binary data (e.g. schematics or images), make sure to have `git-lfs` installed!** Cloning this repository without `git-lfs` will result in missing or broken files.\n4. Then clone this repository:\n    ```bash\n    $ git clone --recurse-submodules https://github.com/Open-Smartwatch/open-smartwatch-os.git\n    ```\n5. To update the sources / packages later on, run:\n    ```bash\n    # pull new changes and update submodules\n    $ git pull\n    $ git submodule sync # make sure to propagate origin-changes\n    $ git submodule update --init --recursive # update / create theis commits\n    # update the PlatformIO packages\n    $ pio pkg update # use the small terminal-icon in the bottom left corner of VSCode\n    ```\n\n## Build\n<p align=\"center\">\n  <a href=\"https://github.com/Open-Smartwatch/open-smartwatch-os/actions/workflows/test-OSW.yml\"><img alt=\"OSW-OS\" src=\"https://github.com/Open-Smartwatch/open-smartwatch-os/actions/workflows/test-OSW.yml/badge.svg\"></a>\n  <a href=\"https://github.com/Open-Smartwatch/open-smartwatch-os/actions/workflows/test-EMULA",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-09-27T14:05:21Z",
+    "homepage": "https://open-smartwatch.github.io",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Open-Smartwatch/open-smartwatch-os/cf10dd635b41b03c30aa21ddd2492ccc07142e63/screenshots/emulator_demo.png",
+      "creditUrl": "https://github.com/Open-Smartwatch/open-smartwatch-os/blob/cf10dd635b41b03c30aa21ddd2492ccc07142e63/README.md",
+      "creditLabel": "Screenshot · Open-Smartwatch/open-smartwatch-os",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:laserweb/laserweb4",
+    "name": "LaserWeb4",
+    "title": "Browser LaserWeb/CNCWeb for previewing and sending jobs to GRBL, Smoothieware, and",
+    "description": "Browser LaserWeb/CNCWeb for previewing and sending jobs to GRBL, Smoothieware, and Marlin laser/CNC machines.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "LaserWeb/LaserWeb4",
+    "source": "https://github.com/LaserWeb/LaserWeb4",
+    "origin": "github",
+    "keywords": [
+      "cam",
+      "cnc",
+      "cnc-controller",
+      "gcode",
+      "grbl",
+      "laser",
+      "smoothieware",
+      "tinyg",
+      "webgl"
+    ],
+    "possibilities": [
+      "Browser LaserWeb/CNCWeb for previewing and sending jobs to GRBL, Smoothieware, and Marlin laser/CNC machines."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "002a754c04d87e192db7ac74ffac2f81bbe7b372",
+      "checkedAt": "2026-12-30T22:43:55.129Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# LaserWeb (4.0.x)\n\nThis repository is a \"development environment\" - and no regular user would have to touch this at all (dont download the repo from here, use the Download links below)\n\n## Download\nReleases are made available on https://github.com/LaserWeb/LaserWeb4-Binaries/\n\n## Documentation\nFor more documentation, go to the [Wiki](https://github.com/LaserWeb/LaserWeb4/wiki) or our website https://laserweb.yurl.ch\n\n## Docker\n\n- run image:\n```sh\ndocker run -device=/dev/ttyUSB0 -p 8000:8000 joesantos/laserweb:latest\n```\n- connect to app: http://localhost:8000\n\n### Development\n\nDocker user targets:\n- dev\n- test\n\nYou can run the `dev` version of the app in Docker using the commands below.\n- build `dev` image:\n```sh\ndocker build --target dev -t laserweb:dev .\n```\n- run image:\n```sh\ndocker run -it -device=/dev/ttyUSB0 --rm -p 8000:8000 laserweb:dev\n```\n- connect to app: http://localhost:8000\n\nTo build the release version:\n```sh\ndocker build -f Dockerfile.release -t laserweb:release .\n```\n\n## Community\nPlease use the community forum on https://forum.makerforums.info/c/cad-cam/laserweb-cncweb/78 for questions and support.\nPlease only report confirmed bugs on the git [Issues tab](https://github.com/LaserWeb/LaserWeb4/issues).\n\n## Supported firmwares\n\nNote: Ever changing. See the Issues tab above for details.\nState of 2021.\n\n| Firmware                  | Supported  | Raster Performance  | CNC Support  |Pull Requests Accepted             |\n| ------------------------- |------------|:-------------------:|:------------:|:---------------------------------:|\n| Grbl > v1.1f (ATmega328)  | Yes        | Good                |   Great      | Yes - improvements                |\n| Grbl-Mega (ATmega2560)    | Yes        | Good                |   Great      | Yes - improvements              ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-08T09:56:19Z",
+    "defaultBranch": "dev-es6"
+  },
+  {
+    "id": "github:gridspace/grid-apps",
+    "name": "grid-apps",
+    "title": "Browser slicer and CAM for FDM 3D printing, CNC milling, and laser cutting, plus a",
+    "description": "Browser slicer and CAM for FDM 3D printing, CNC milling, and laser cutting, plus a mesh editor.",
+    "category": "Make Physical Things",
+    "categoryIds": [
+      "physical"
+    ],
+    "art": "world",
+    "repo": "GridSpace/grid-apps",
+    "source": "https://github.com/GridSpace/grid-apps",
+    "origin": "github",
+    "keywords": [
+      "3d-printing",
+      "cam",
+      "cnc",
+      "fdm",
+      "laser",
+      "slicer",
+      "slicing"
+    ],
+    "possibilities": [
+      "Browser slicer and CAM for FDM 3D printing, CNC milling, and laser cutting, plus a mesh editor."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d138275bbe9d4e4030d8cb8b2dcf66607da9295a",
+      "checkedAt": "2026-12-30T22:43:55.968Z",
+      "license": "MIT",
+      "licensePath": "license.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright 2014-2018 Stewart Allen <sa@grid.space>\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish,",
+      "readmePath": "readme.md",
+      "readmeExcerpt": "# Grid.Space Applications\n\n![GitHub commit activity](https://img.shields.io/github/commit-activity/w/GridSpace/grid-apps)\n![GitHub package.json version (branch)](https://img.shields.io/github/package-json/v/GridSpace/grid-apps/rel-3.9)\n![GitHub package.json version (branch)](https://img.shields.io/github/package-json/v/GridSpace/grid-apps/rel-4.0)\n![GitHub package.json version (branch)](https://img.shields.io/github/package-json/v/GridSpace/grid-apps/rel-4.1)\n\n![GitHub contributors](https://img.shields.io/github/contributors/GridSpace/grid-apps)\n![GitHub last commit](https://img.shields.io/github/last-commit/GridSpace/grid-apps)\n![GitHub](https://img.shields.io/github/license/GridSpace/grid-apps)\n\n# Community\n\n[Discord](https://discord.com/invite/suyCCgr) -- Live Chat\n[Forums](https://forum.grid.space/) -- Long Form and Archival Discussion\n[YouTube](https://www.youtube.com/c/gridspace) -- Content when I have time\n\n# Free and Open Source\n\nKiri:Moto and Mesh:Tool are completely open source and free for use without restriction. Over 13 years in development, this passion project has grown well beyond its original scope. It has consumed most of my free time for many years. Please consider donating to support continued development GitHub sponsorship or PayPal.\n\n[![GitHub Sponsors](https://img.shields.io/github/sponsors/GridSpace)](https://github.com/sponsors/GridSpace)\n[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/gridspace3d?locale.x=en_US)\n\n# Documentation\n\n[Documentation](https://docs.grid.space/) -- Could really use help with this\n\nDocs are build with [Docusaurus](https://docusaurus.io/) and served using [GitHub Pages](https://pages.github.com/).\n\nYou can build and view the docs locally with:\n\n```\ngit clone git@github.com:GridSpace/gr",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T14:25:45Z",
+    "homepage": "https://grid.space/",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Web"
+    ]
+  },
+  {
+    "id": "github:janeczku/calibre-web",
+    "name": "calibre-web",
+    "title": "Web front end for a Calibre ebook library: browse, read, and send books to devices",
+    "description": "Web front end for a Calibre ebook library: browse, read, and send books to devices from a browser you host.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "janeczku/calibre-web",
+    "source": "https://github.com/janeczku/calibre-web",
+    "origin": "github",
+    "keywords": [
+      "calibre",
+      "ebook",
+      "ebook-manager",
+      "epub",
+      "mobi"
+    ],
+    "possibilities": [
+      "Web front end for a Calibre ebook library: browse, read, and send books to devices from a browser you host."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c9b2e581bca0dc0825241fdfc46221fd941d9d35",
+      "checkedAt": "2026-12-30T22:43:56.762Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\n### Installation via pip (recommended)\n\n1. **Create a virtual environment**: It’s essential to isolate your Calibre-Web installation to avoid dependency conflicts. You can create a virtual environment by running:\n   ```\n   python3 -m venv calibre-web-env\n   ```\n2. **Activate the virtual environment**:\n   ```\n   source calibre-web-env/bin/activate\n   ```\n3. **Install Calibre-Web**: Use pip to install the application:\n   ```\n   pip install calibreweb\n   ```\n4. **Install optional features**: For additional functionality, you may need to install optional features. Refer to [this page](https://github.com/janeczku/calibre-web/wiki/Dependencies-in-Calibre-Web-Linux-and-Windows) for details on what can be installed.\n5. **Start Calibre-Web**: After installation, you can start the application with:\n   ```\n   cps\n   ```\n\n*Note: Users of Raspberry Pi OS may encounter installation issues. If you do, try upgrading pip and/or installing cargo as follows:*\n   ```\n   ./venv/bin/python3 -m pip install --upgrade pip\n   sudo apt install cargo\n   ```\n\n### Important Links\n- For additional installation examples, check the following:\n   - [Manual installation](https://github.com/janeczku/calibre-web/wiki/Manual-installation)\n   - [Linux Mint installation](https://github.com/janeczku/calibre-web/wiki/How-To:-Install-Calibre-Web-in-Linux-Mint-19-or-20)\n   - [Cloud Provider setup](https://github.com/janeczku/calibre-web/wiki/How-To:-Install-Calibre-Web-on-a-Cloud-Provider)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-13T05:58:52Z",
+    "defaultBranch": "master",
+    "platformHints": [
+      "Web"
+    ]
+  },
+  {
+    "id": "github:gotson/komga",
+    "name": "komga",
+    "title": "Self-hosted comics, manga, and ebook server with a web reader, OPDS, Kobo, and",
+    "description": "Self-hosted comics, manga, and ebook server with a web reader, OPDS, Kobo, and KOReader sync for libraries you already own.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "gotson/komga",
+    "source": "https://github.com/gotson/komga",
+    "origin": "github",
+    "keywords": [
+      "api",
+      "comics",
+      "ddd",
+      "docker",
+      "domain-driven-design",
+      "kobo",
+      "koreader-sync",
+      "kotlin",
+      "manga",
+      "opds",
+      "opds-feed",
+      "spring-boot"
+    ],
+    "possibilities": [
+      "Self-hosted comics, manga, and ebook server with a web reader, OPDS, Kobo, and KOReader sync for libraries you already own."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "83356fe962fa6f238ffd1291a963471cfb823ee9",
+      "checkedAt": "2026-12-30T22:43:57.421Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2019 Gauthier Roebroeck\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nRefer to the [website](https://komga.org/docs/category/installation) for instructions.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T23:21:00Z",
+    "homepage": "https://komga.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:aliasvault/aliasvault",
+    "name": "aliasvault",
+    "title": "Self-hostable password manager with built-in email aliases and zero-knowledge",
+    "description": "Self-hostable password manager with built-in email aliases and zero-knowledge encryption so each site gets a unique identity.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "aliasvault/aliasvault",
+    "source": "https://github.com/aliasvault/aliasvault",
+    "origin": "github",
+    "keywords": [
+      "alias",
+      "argon2id",
+      "blazor",
+      "browser-extension",
+      "docker",
+      "dotnet",
+      "email-server",
+      "password-manager",
+      "react",
+      "srp",
+      "wasm"
+    ],
+    "possibilities": [
+      "Self-hostable password manager with built-in email aliases and zero-knowledge encryption so each site gets a unique identity."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "4be56e234d61b78fae5ea12bca216a1b5f2be2cc",
+      "checkedAt": "2026-12-30T22:43:58.328Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "# GNU AFFERO GENERAL PUBLIC LICENSE\n\nVersion 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc.\n<https://fsf.org/>\n\nEveryone is permitted to copy and distribute verbatim copies of this\nlicense document, but changing it is not allowed.\n\n## Preamble\n\nThe GNU Affero General Public License is a free, co",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Quick Start (Install Script)\n```bash\n# Download and run install script\ncurl -L -o install.sh https://github.com/aliasvault/aliasvault/releases/latest/download/install.sh\n\n# Make install script executable and run it. This will create the .env file, pull the Docker images, and start the AliasVault containers.\nchmod +x install.sh\n\n./install.sh install\n```\n\nFor other installation methods and more detailed steps, please read the [full installation guide](https://docs.aliasvault.com/installation) in the official docs.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:20:40Z",
+    "homepage": "https://www.aliasvault.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/aliasvault/aliasvault/4be56e234d61b78fae5ea12bca216a1b5f2be2cc/docs/static/assets/img/screenshot.png",
+      "creditUrl": "https://github.com/aliasvault/aliasvault/blob/4be56e234d61b78fae5ea12bca216a1b5f2be2cc/README.md",
+      "creditLabel": "Screenshot · aliasvault/aliasvault",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:opencloud-eu/opencloud",
+    "name": "opencloud",
+    "title": "Self-hosted file sync, share, and collaboration server (Go) with a web UI, desktop",
+    "description": "Self-hosted file sync, share, and collaboration server (Go) with a web UI, desktop clients, and no required vendor cloud.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "opencloud-eu/opencloud",
+    "source": "https://github.com/opencloud-eu/opencloud",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Self-hosted file sync, share, and collaboration server (Go) with a web UI, desktop clients, and no required vendor cloud."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "b2a65cb1329bc17c5d15a1a3930f75aa77806d6c",
+      "checkedAt": "2026-12-30T22:43:59.333Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![OpenCloud logo](https://raw.githubusercontent.com/opencloud-eu/opencloud/refs/heads/main/opencloud_logo.png)\n\n[![status-badge](https://ci.opencloud.rocks/api/badges/3/status.svg)](https://ci.opencloud.rocks/repos/3)\n [![Matrix](https://img.shields.io/matrix/opencloud%3Amatrix.org?logo=matrix)](https://app.element.io/#/room/#opencloud:matrix.org)\n [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n\n# Server Backend\n\n\n> [!TIP]\n> For general information about OpenCloud and how to install please visit [OpenCloud on Github](https://github.com/opencloud-eu/) and [OpenCloud GmbH](https://opencloud.eu).\n\nThis is the main repository of the OpenCloud server.\nIt contains the golang codebase for the backend services.\n\n## Getting Involved\n\nThe OpenCloud server is released under [Apache 2.0](https://github.com/opencloud-eu/opencloud/blob/main/LICENSE).\nThe project is thrilled to receive contributions in all forms.\nStart hacking now, there are many ways to get involved such as:\n\n- Reporting [issues or bugs](https://github.com/opencloud-eu/opencloud/issues)\n- Requesting [features](https://github.com/opencloud-eu/opencloud/issues)\n- [Writing documentation](https://github.com/opencloud-eu/docs)\n- [Writing code or extend our tests](https://github.com/opencloud-eu/opencloud/pulls)\n- [Reviewing code](https://github.com/opencloud-eu/opencloud/pulls)\n- Helping others in the [community](https://app.element.io/#/room/#opencloud:matrix.org)\n\nEvery contribution is meaningful and appreciated!\nPlease refer to our [Contribution Guidelines](https://github.com/opencloud-eu/opencloud/blob/main/CONTRIBUTING.md) if you want to get started.\n\n## Build OpenCloud\n\nTo build the backend, follow these instructions:\n\nGenerate the assets needed b",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T18:44:24Z",
+    "homepage": "https://opencloud.eu",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:9001/copyparty",
+    "name": "copyparty",
+    "title": "Portable file server (often one Python file) with resumable uploads, WebDAV/SFTP/FTP,",
+    "description": "Portable file server (often one Python file) with resumable uploads, WebDAV/SFTP/FTP, dedup, and a browser UI for sharing files on a LAN or NAS.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "9001/copyparty",
+    "source": "https://github.com/9001/copyparty",
+    "origin": "github",
+    "keywords": [
+      "copyparty",
+      "file-server",
+      "file-sharing",
+      "file-upload-server",
+      "ftp-server",
+      "nas-frontend",
+      "tftp-server",
+      "webdav-server"
+    ],
+    "possibilities": [
+      "Portable file server (often one Python file) with resumable uploads, WebDAV/SFTP/FTP, dedup, and a browser UI for sharing files on a LAN or NAS."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c61965396b3f61c284fc90c49bd22672e2b91a00",
+      "checkedAt": "2026-12-30T22:44:00.194Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2019 ed <oss@ocv.me>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, d",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## quickstart\n\njust run **[copyparty-sfx.py](https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py)** -- that's it! 🎉\n\n> ℹ️ the sfx is a [self-extractor](https://github.com/9001/copyparty/issues/270) which unpacks an embedded `tar.gz` into `$TEMP` -- if this looks too scary, you can use the [zipapp](#zipapp) which has slightly worse performance\n\n* or install through [pypi](https://pypi.org/project/copyparty/): `python3 -m pip install --user -U copyparty`\n* or if you cannot install python, you can use [copyparty.exe](#copypartyexe) instead\n* or install [on arch](#arch-package) / [homebrew](#homebrew-formulae) ╱ [on NixOS](#nixos-module) ╱ [through nix](#nix-package)\n* or if you are on android, [install copyparty in termux](#install-on-android)\n* or maybe an iPhone or iPad? [install in a-Shell on iOS](#install-on-iOS)\n* or maybe you have a [synology nas / dsm](./docs/synology-dsm.md)\n* or if you have [uv](https://docs.astral.sh/uv/) installed, run `uv tool run copyparty`\n* or if your computer is messed up and nothing else works, [try the pyz](#zipapp)\n* or if your OS is dead, give the [bootable flashdrive / cd-rom](https://a.ocv.me/pub/stuff/edcd001/enterprise-edition/) a spin\n* or if you don't trust copyparty yet and want to isolate it a little, then...\n  * ...maybe [prisonparty](./bin/prisonparty.sh) to create a tiny [chroot](https://wiki.archlinux.org/title/Chroot) (very portable),\n  * ...or [bubbleparty](./bin/bubbleparty.sh) to wrap it in [bubblewrap](https://github.com/containers/bubblewrap) (much better)\n* or if you prefer to [use docker](./scripts/docker/) 🐋 you can do that too\n  * docker has all deps built-in, so skip this step:\n\nenable thumbnails (images/audio/video), media indexing, and audio transcoding by installing some recommended de",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-06T14:14:35Z",
+    "homepage": "https://copyparty.eu/",
+    "defaultBranch": "hovudstraum",
+    "thumbnail": {
+      "url": "https://github.com/user-attachments/assets/fd275ffa-698c-4fca-a307-4d2181269a6a",
+      "creditUrl": "https://github.com/9001/copyparty/blob/c61965396b3f61c284fc90c49bd22672e2b91a00/README.md",
+      "creditLabel": "Project media · 9001/copyparty",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:cryptomator/cryptomator",
+    "name": "cryptomator",
+    "title": "Client-side AES vault that encrypts files and names on your machine before they sync",
+    "description": "Client-side AES vault that encrypts files and names on your machine before they sync to Drive, Dropbox, Nextcloud, or any folder cloud.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "cryptomator/cryptomator",
+    "source": "https://github.com/cryptomator/cryptomator",
+    "origin": "github",
+    "keywords": [
+      "cloud-storage",
+      "crypto",
+      "cryptography",
+      "cryptomator",
+      "encryption",
+      "java",
+      "privacy",
+      "security"
+    ],
+    "possibilities": [
+      "Client-side AES vault that encrypts files and names on your machine before they sync to Drive, Dropbox, Nextcloud, or any folder cloud."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ba97d53e665087b5164bd1b5eac816a9b17e6e8f",
+      "checkedAt": "2026-12-30T22:44:01.195Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![cryptomator](cryptomator.png)](https://cryptomator.org/)\n\n[![Build](https://github.com/cryptomator/cryptomator/workflows/Build/badge.svg)](https://github.com/cryptomator/cryptomator/actions/workflows/build.yml?query=branch%3Adevelop)\n[![Known Vulnerabilities](https://snyk.io/test/github/cryptomator/cryptomator/badge.svg)](https://snyk.io/test/github/cryptomator/cryptomator)\n[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=cryptomator_cryptomator&metric=alert_status)](https://sonarcloud.io/dashboard?id=cryptomator_cryptomator)\n[![Mastodon](https://img.shields.io/mastodon/follow/176112?domain=mastodon.online&style=flat)](https://mastodon.online/@cryptomator)\n[![Crowdin](https://badges.crowdin.net/cryptomator/localized.svg)](https://translate.cryptomator.org/)\n[![Latest Release](https://img.shields.io/github/release/cryptomator/cryptomator.svg)](https://github.com/cryptomator/cryptomator/releases/latest)\n[![Community](https://img.shields.io/badge/help-Community-orange.svg)](https://community.cryptomator.org)\n\n## Supporting Cryptomator\n\nCryptomator is provided free of charge as an open-source project despite the high development effort and is therefore dependent on donations. If you are also interested in further development, we offer you the opportunity to support us:\n\n- [One-time or recurring donation via Cryptomator's website.](https://cryptomator.org/donate/)\n- [Become a sponsor via Cryptomator's sponsors website.](https://cryptomator.org/sponsors/)\n\n### Gold Sponsors\n\nBecome our Gold Sponsor and showcase your brand to a targeted audience! Please contact us if you are interested.\n\n### Silver Sponsors\n\n<table>\n  <tbody>\n    <tr>\n      <td><a href=\"https://www.route4me.com/\"><img src=\"https://cryptomator.org/img/sponsors/route4me.svg\" al",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T10:38:31Z",
+    "homepage": "https://cryptomator.org",
+    "defaultBranch": "develop",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:eikek/docspell",
+    "name": "docspell",
+    "title": "Self-hosted document organizer that ingests scanner and email piles, OCRs them, and",
+    "description": "Self-hosted document organizer that ingests scanner and email piles, OCRs them, and suggests tags, dates, and correspondents.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "eikek/docspell",
+    "source": "https://github.com/eikek/docspell",
+    "origin": "github",
+    "keywords": [
+      "dms",
+      "docspell",
+      "document",
+      "document-management",
+      "document-management-system",
+      "edms",
+      "elm",
+      "nlp",
+      "ocr",
+      "pdf",
+      "personal-document-system",
+      "scala",
+      "self-hosted",
+      "spa",
+      "stanford-corenlp",
+      "webapp"
+    ],
+    "possibilities": [
+      "Self-hosted document organizer that ingests scanner and email piles, OCRs them, and suggests tags, dates, and correspondents."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "eb30cd92f6ffd712486a603705c28cadc0193d15",
+      "checkedAt": "2026-12-30T22:44:02.277Z",
+      "license": null,
+      "licensePath": "LICENSE.txt",
+      "additionalLicensePaths": [
+        "NOTICE.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<img align=\"right\" src=\"./artwork/logo-only.svg\" height=\"150px\" style=\"padding-left: 20px\"/>\n\n[![License](https://img.shields.io/github/license/eikek/docspell.svg?style=for-the-badge&color=steelblue)](https://github.com/eikek/docspell/blob/master/LICENSE.txt)\n[![Matrix chat](https://img.shields.io/matrix/docspell%3Amatrix.org)](https://matrix.to/#/#eikek_docspell:gitter.im)\n\n# Docspell - Document Management System (DMS)\n\nDocspell is a personal document organizer. Or sometimes called a\n\"Document Management System\" (DMS). You'll need a scanner to convert\nyour papers into files. Docspell can then assist in organizing the\nresulting mess :wink:. It can unify your files from scanners, emails\nand other sources. It is targeted for home use, i.e. families,\nhouseholds and also for smaller groups/companies.\n\nYou can associate tags, set correspondends and lots of other\npredefined and custom metadata. If your documents are associated with\nsuch meta data, you can quickly find them later using the search\nfeature. But adding this manually is a tedious task. Docspell can help\nby suggesting correspondents, guessing tags or finding dates using\nmachine learning. It can learn metadata from existing documents and\nfind things using NLP. This makes adding metadata to your documents a\nlot easier. For machine learning, it relies on the free (GPL)\n[Stanford Core NLP library](https://github.com/stanfordnlp/CoreNLP).\n\nDocspell also runs OCR (if needed) on your documents, can provide\nfulltext search and has great e-mail integration. Everything is\naccessible via a REST/HTTP api. A mobile friendly SPA web application\nis the default user interface. An [Android\napp](https://github.com/docspell/android-client) exists for\nconveniently uploading files from your phone/tablet and a\n[cli](https://github.com/d",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:52:33Z",
+    "homepage": "https://docspell.org",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/eikek/docspell/eb30cd92f6ffd712486a603705c28cadc0193d15/website/site/content/docs/webapp/dashboards-01_dark.png",
+      "creditUrl": "https://github.com/eikek/docspell/blob/eb30cd92f6ffd712486a603705c28cadc0193d15/README.md",
+      "creditLabel": "Screenshot · eikek/docspell",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:zen-browser/desktop",
+    "name": "desktop",
+    "title": "Firefox-based desktop browser with calmer chrome, containers, and privacy-minded",
+    "description": "Firefox-based desktop browser with calmer chrome, containers, and privacy-minded defaults you can build from source.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "zen-browser/desktop",
+    "source": "https://github.com/zen-browser/desktop",
+    "origin": "github",
+    "keywords": [
+      "firefox",
+      "firefox-based",
+      "firefox-browser",
+      "zen-browser"
+    ],
+    "possibilities": [
+      "Firefox-based desktop browser with calmer chrome, containers, and privacy-minded defaults you can build from source."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c5fdd56625e236eb8d309b9cad5fdfc4fbd4b70a",
+      "checkedAt": "2026-12-30T22:44:03.255Z",
+      "license": "MPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Mozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that creates, contributes to\n    the creation of, or owns Covered Software.\n\n1.2. \"Contributor Version\"\n    means the combination of the Contributions of oth",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!--\n   - This Source Code Form is subject to the terms of the Mozilla Public\n   - License, v. 2.0. If a copy of the MPL was not distributed with this\n   - file, You can obtain one at http://mozilla.org/MPL/2.0/.\n   -->\n<!-- TODO: Get a job -->\n<img src=\"./docs/assets/zen-dark.svg\" width=\"100px\" align=\"left\">\n\n### `Zen Browser`\n\n[![Downloads](https://img.shields.io/github/downloads/zen-browser/desktop/total.svg)](https://github.com/zen-browser/desktop/releases)\n[![Crowdin](https://badges.crowdin.net/zen-browser/localized.svg)](https://crowdin.com/project/zen-browser)\n[![Zen Release builds](https://github.com/zen-browser/desktop/actions/workflows/build.yml/badge.svg?branch=stable)](https://github.com/zen-browser/desktop/actions/workflows/build.yml)\n\nZen is a firefox-based browser with the aim of pushing your productivity to a new level!\n\n<div flex=\"true\">\n  <a href=\"https://zen-browser.app/download\">\n    Download\n  </a>\n  •\n  <a href=\"https://zen-browser.app\">\n    Website\n  </a>\n  •\n  <a href=\"https://docs.zen-browser.app\">\n    Documentation\n  </a>\n  •\n  <a href=\"https://zen-browser.app/release-notes/latest\">\n    Release Notes\n  </a>\n</div>\n\n### Contributing\n\nIf you'd like to report a bug, please do so on our [GitHub Issues page](https://github.com/zen-browser/desktop/issues/) and for feature requests, you can use [GitHub Discussions](https://github.com/zen-browser/desktop/discussions).\n\nZen is an open-source project, and we welcome contributions from the community! Please take a look at the [contribution guidelines](./CONTRIBUTING.md) before getting started!\n\n#### Partners\n\nThanks to all the [sponsors](https://zen-browser.app/#sponsors) of Zen for their support and contributions, including:\n\n<a href=\"https://blacksmith.sh\">\n  <img src=\"./docs/assets/blacksmith-yellow.pn",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:49:28Z",
+    "homepage": "https://zen-browser.app",
+    "defaultBranch": "dev",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/zen-browser/desktop/c5fdd56625e236eb8d309b9cad5fdfc4fbd4b70a/docs/assets/blacksmith-yellow.png",
+      "creditUrl": "https://github.com/zen-browser/desktop/blob/c5fdd56625e236eb8d309b9cad5fdfc4fbd4b70a/README.md",
+      "creditLabel": "Project media · zen-browser/desktop",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:papra-hq/papra",
+    "name": "papra",
+    "title": "Minimal self-hosted document archive: upload scans and receipts, OCR/full-text search,",
+    "description": "Minimal self-hosted document archive: upload scans and receipts, OCR/full-text search, tags, and email ingest in a light Docker stack.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "papra-hq/papra",
+    "source": "https://github.com/papra-hq/papra",
+    "origin": "github",
+    "keywords": [
+      "app",
+      "archive",
+      "document",
+      "documents",
+      "self-hosted"
+    ],
+    "possibilities": [
+      "Minimal self-hosted document archive: upload scans and receipts, OCR/full-text search, tags, and email ingest in a light Docker stack."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8475d32791d0bc3bb5f45c8da9daf164d6ff3c0c",
+      "checkedAt": "2026-12-30T22:44:05.062Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n<picture>\n    <source srcset=\"./.github/icon-dark.png\" media=\"(prefers-color-scheme: light)\">\n    <source srcset=\"./.github/icon-light.png\" media=\"(prefers-color-scheme: dark)\">\n    <img src=\"./.github/icon-dark.png\" alt=\"Header banner\">\n</picture>\n</p>\n\n<h1 align=\"center\">\n  Papra - Document management platform\n</h1>\n<p align=\"center\">\n  Minimalistic document management and archiving platform.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://demo.papra.app\">Demo</a>\n  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n  <a href=\"https://docs.papra.app\">Docs</a>\n  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n  <a href=\"https://docs.papra.app/self-hosting/using-docker\">Self-hosting</a>\n  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n  <a href=\"https://github.com/orgs/papra-hq/projects/2\">Roadmap</a>\n  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n  <a href=\"https://papra.app/discord\">Discord</a>\n  <!-- <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n  <a href=\"https://dashboard.papra.app\">Managed instance</a> -->\n</p>\n\n## Introduction\n\n**Papra** is a minimalistic document management and archiving platform. It is designed to be simple to use and accessible to everyone. Papra is a platform for long-term document storage and management, like a digital archive for your documents.\n\nForget about that receipt of that gift you bought for your friend last year, or that warranty for your new phone. With Papra, you can easily store, forget, and retrieve your documents whenever you need them.\n\nA live demo of the platform is available at [demo.papra.app](https://demo.papra.app) (no backend, client-side local storage only).\n\n[![Papra](./.github/papra-screenshot.png)](https://demo.papra.app)\n\n## Features\n\n- **Document management**: Upload, store, and manage your documents in one place.\n- **Organizations**: Creat",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:38:38Z",
+    "homepage": "https://demo.papra.app",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/papra-hq/papra/8475d32791d0bc3bb5f45c8da9daf164d6ff3c0c/.github/papra-screenshot.png",
+      "creditUrl": "https://github.com/papra-hq/papra/blob/8475d32791d0bc3bb5f45c8da9daf164d6ff3c0c/README.md",
+      "creditLabel": "Screenshot · papra-hq/papra",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:kunzisoft/keepassdx",
+    "name": "KeePassDX",
+    "title": "Android KeePass client for a local encrypted .kdbx file: autofill, biometrics, TOTP,",
+    "description": "Android KeePass client for a local encrypted .kdbx file: autofill, biometrics, TOTP, no required account or cloud.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "Kunzisoft/KeePassDX",
+    "source": "https://github.com/Kunzisoft/KeePassDX",
+    "origin": "github",
+    "keywords": [
+      "android",
+      "android-application",
+      "autofill",
+      "credential-manager",
+      "fingerprint",
+      "keepass",
+      "keepass-dx",
+      "keepassdx",
+      "material",
+      "material-design",
+      "passkey",
+      "passkeys",
+      "password-manager",
+      "prf",
+      "vault"
+    ],
+    "possibilities": [
+      "Android KeePass client for a local encrypted .kdbx file: autofill, biometrics, TOTP, no required account or cloud."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e0500775e1d32b6deced41e5e3bb2ea4738b77c9",
+      "checkedAt": "2026-12-30T22:44:05.890Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Android KeePassDX\n\n<img alt=\"KeePassDX Icon\" src=\"https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/icon.png\"> **Lightweight password safe and manager for Android**, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.\n\n<img alt=\"KeePassDX Screenshot\" src=\"https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/screen.jpg\" width=\"220\">\n\n### Features\n\n - **Passkeys** for authentication and **local storage of private keys**.\n - **Biometric recognition** for fast unlocking (fingerprint / face unlock / …).\n - **One-Time Password** management (HOTP / TOTP) for two-factor authentication (2FA).\n - **Autofill** for easy form filling with passwords.\n - **Magikeyboard** to efficiently fill in any field.\n - Create **encrypted database files**.\n - Organisation of credentials by **entry** and in **group** trees.\n - Allows opening and **copying URI / URL fields quickly**.\n - Dynamic **templates**  for each type of entry.\n - **History** of each entry.\n - Precise management of **settings**.\n - Material design with **themes**.\n - Support for **.kdb** and **.kdbx** files (version 1 to 4) with AES - Twofish - ChaCha20 - Argon2 algorithm.\n - **Compatible** with the majority of alternative programs (KeePass, KeePassXC, KeeWeb, …).\n - Code written in **native languages** (Kotlin / Java / JNI / C).\n\nKeePassDX is **open source** and **ad-free**.\n\n## What is KeePassDX?\n\nAn alternative to remembering an endless list of passwords manually. This is made more difficult by **using different passwords for each account**. If you use one password everywhere and security fails only one of those places, it grants access to your e-mail account, website, etc, and you may not know about it or notice, before bad things hap",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-24T16:37:07Z",
+    "homepage": "https://www.keepassdx.com/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Kunzisoft/KeePassDX/e0500775e1d32b6deced41e5e3bb2ea4738b77c9/art/screen.jpg",
+      "creditUrl": "https://github.com/Kunzisoft/KeePassDX/blob/e0500775e1d32b6deced41e5e3bb2ea4738b77c9/README.md",
+      "creditLabel": "Screenshot · Kunzisoft/KeePassDX",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:passbolt/passbolt_api",
+    "name": "passbolt_api",
+    "title": "OpenPGP team password manager you self-host: share logins with people, not a vendor",
+    "description": "OpenPGP team password manager you self-host: share logins with people, not a vendor vault, through a browser and API.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "passbolt/passbolt_api",
+    "source": "https://github.com/passbolt/passbolt_api",
+    "origin": "github",
+    "keywords": [
+      "cakephp",
+      "cakephp5",
+      "credentials",
+      "passbolt",
+      "password",
+      "password-manager",
+      "php",
+      "productivity",
+      "security"
+    ],
+    "possibilities": [
+      "OpenPGP team password manager you self-host: share logins with people, not a vendor vault, through a browser and API."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c77ea0a8f6b81590a3e5329045334dba3c024118",
+      "checkedAt": "2026-12-30T22:44:06.873Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/passbolt/passbolt_styleguide/blob/master/src/img/logo/logo_white.svg\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/passbolt/passbolt_styleguide/blob/master/src/img/logo/logo.svg\">\n  <img alt=\"passbolt-logo\" src=\"https://github.com/passbolt/passbolt_styleguide/blob/master/src/img/logo/logo.svg\">\n</picture>\n<br>\n<br>\n\nThe open source password manager for teams.\n\n[![License](https://img.shields.io/github/license/passbolt/passbolt)](LICENSE.txt)\n[![PHPStan Enabled](https://img.shields.io/badge/PHPStan-level%206-brightgreen.svg?style=flat)](https://github.com/phpstan/phpstan)\n[![Psalm level](https://img.shields.io/badge/Psalm-level%204-brightgreen.svg?style=flat)](https://psalm.dev/)\n\n\n<details open=\"open\">\n<summary>Table of Contents</summary>\n\n- [Introducing Passbolt](#introducing-passbolt)\n- [Get Started](#get-started)\n  - [Run it on your own server, natively](#run-it-on-your-own-server-natively)\n- [Available Clients & Apps](#available-clients-and-apps)\n  - [Browser Extensions](#browser-extensions)\n  - [Mobile Apps](#mobile-apps)\n  - [CLI](#cli)\n  - [Desktop App](#desktop-app)\n- [Contributing](#contributing)\n- [Reporting a security issue](#reporting-a-security-issue)\n- [License](#license)\n\n</details>\n\n---\n<br>\n\n![Passbolt on desktop, mobile, and cli](https://github.com/passbolt/passbolt-links/blob/main/assets/readme/passbolt-insitu.png)\n\n# Introducing Passbolt\n\nPassbolt is a security-first, open source password manager for teams. It helps organizations centralize, organize and share passwords and secrets securely.\n\nWhat makes passbolt different?\n- **Security:** Passbolt security model features user-owned secret keys and end-to-end encryption. It is audited mul",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-10T12:10:07Z",
+    "homepage": "https://passbolt.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:juanfont/headscale",
+    "name": "headscale",
+    "title": "Self-hosted Tailscale control server so official Tailscale clients join a mesh you",
+    "description": "Self-hosted Tailscale control server so official Tailscale clients join a mesh you operate, without Tailscale’s cloud dashboard.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "juanfont/headscale",
+    "source": "https://github.com/juanfont/headscale",
+    "origin": "github",
+    "keywords": [
+      "tailscale",
+      "tailscale-control-server",
+      "tailscale-server",
+      "wireguard"
+    ],
+    "possibilities": [
+      "Self-hosted Tailscale control server so official Tailscale clients join a mesh you operate, without Tailscale’s cloud dashboard."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "fe073de1c621ce3f729145a1271c8c2d70d42fb4",
+      "checkedAt": "2026-12-30T22:44:07.757Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "BSD 3-Clause License\n\nCopyright (c) 2020, Juan Font\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions a",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Requirements\n\nTo contribute to headscale you would need the latest version of [Go](https://golang.org)\nand [Buf](https://buf.build) (Protobuf generator).\n\nWe recommend using [Nix](https://nixos.org/) to setup a development environment. This can\nbe done with `nix develop`, which will install the tools and give you a shell.\nThis guarantees that you will have the same dev env as `headscale` maintainers.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T05:01:52Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:streetcomplete/streetcomplete",
+    "name": "StreetComplete",
+    "title": "Phone app that asks simple nearby questions (road names, hours, access) and writes",
+    "description": "Phone app that asks simple nearby questions (road names, hours, access) and writes answers to OpenStreetMap.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "streetcomplete/StreetComplete",
+    "source": "https://github.com/streetcomplete/StreetComplete",
+    "origin": "github",
+    "keywords": [
+      "android-app",
+      "editor",
+      "ios-app",
+      "kmp-app",
+      "mapping",
+      "openstreetmap",
+      "osm",
+      "survey"
+    ],
+    "possibilities": [
+      "Phone app that asks simple nearby questions (road names, hours, access) and writes answers to OpenStreetMap."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "41b0f4ade1ea8eb1e9cfcd3a67d36324efa6790a",
+      "checkedAt": "2026-12-30T22:44:08.888Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![StreetComplete](.github/images/feature_graphic.png)\n\nStreetComplete is an easy to use editor of OpenStreetMap data available for Android and iOS. It can be used without any OpenStreetMap-specific knowledge. It asks simple questions, with answers directly used to edit and improve OpenStreetMap data. The app is aimed at users who do not know anything about OSM tagging schemes but still want to contribute to OpenStreetMap.\n\nStreetComplete automatically looks for nearby places where a survey is needed and shows them as quest markers on its map. Each of these quests can then be solved on site by answering a simple question. For example, tapping on a marker may show the question \"What is the name of this road?\", with a text field to answer it.\nMore examples are shown in the screenshots below.\n\nThe user's answer is automatically processed and uploaded directly into the OSM database. Edits are done in meaningful changesets using the user's OSM account.\nSince the app is meant to be used on a survey, it can be used offline and is\neconomic with data usage.\n\nTo make the app easy to use, quests are limited to those answerable by asking simple questions.\n\n- See the [latest release notes](https://github.com/streetcomplete/StreetComplete/releases).\n\n## Screenshots\n\n<img src=\"metadata/en/images/phoneScreenshots/1_quests.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/2_cycleway.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/3_surface.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/4_places.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/5_note.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/6_collection_times.png\" width=\"240\"/> <img src=\"metadata/en/images/phoneScreenshots/7_parking.png\" width=\"240\"/",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T00:01:09Z",
+    "homepage": "https://streetcomplete.app",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/streetcomplete/StreetComplete/41b0f4ade1ea8eb1e9cfcd3a67d36324efa6790a/.github/images/feature_graphic.png",
+      "creditUrl": "https://github.com/streetcomplete/StreetComplete/blob/41b0f4ade1ea8eb1e9cfcd3a67d36324efa6790a/README.md",
+      "creditLabel": "Project media · streetcomplete/StreetComplete",
+      "kind": "media"
+    },
+    "platformHints": [
+      "Mobile"
+    ]
+  },
+  {
+    "id": "github:umap-project/umap",
+    "name": "umap",
+    "title": "Make custom interactive maps on OpenStreetMap layers in minutes and embed them on a site",
+    "description": "Make custom interactive maps on OpenStreetMap layers in minutes and embed them on a site.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "umap-project/umap",
+    "source": "https://github.com/umap-project/umap",
+    "origin": "github",
+    "keywords": [
+      "cartography",
+      "geodjango",
+      "geojson",
+      "gpx",
+      "map",
+      "openstreetmap"
+    ],
+    "possibilities": [
+      "Make custom interactive maps on OpenStreetMap layers in minutes and embed them on a site."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "c9cc7bdc63e0ebebbfc0de82eade0da9a36a205c",
+      "checkedAt": "2026-12-30T22:44:09.771Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "uMap lets you create maps with OpenStreetMap layers in a minute.\nCopyright (C) 2024 Yohan Boniface <yb@enix.org> & contributors\nhttps://github.com/umap-project/umap/graphs/contributors\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Affero General Public License as pu",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![Matrix](https://img.shields.io/matrix/umap:matrix.org?server_fqdn=matrix.org&logo=matrix)](https://matrix.to/#/#umap:matrix.org)\n[![Forum](https://img.shields.io/discourse/users?server=https://forum.openstreetmap.fr&label=Forum&logo=discourse)](https://forum.openstreetmap.fr/c/utiliser/umap/29)\n[![Mailing list](https://img.shields.io/badge/Mailing%20list-Subscribe-598dc1?labelColor=white&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAZCAYAAAAmNZ4aAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH5AICEi0F3iqxoQAAABl0RVh0Q29tbWVudABDcmVhdGVkIHdpdGggR0lNUFeBDhcAAATBSURBVEjHrZbPb5xHHcY/z+z6R+06cRzWJQGCSgKhxPturSIOwIFSIeCEOHHqMZeqkUoLUiH1rvddlEOFxAn4HxAXblwIoEoICRrlfScFi0PVxo0rQtYBJ3ZiZ3ceDruOYid2kqojzeH9vpr5zPc7zzwzAqjXFySpKinYrgABhA0SgBPgYU+wHZMlp6LomMdseuaZhUq1yglJc5I+a/s48BRo1Pa4pHFwD3zb1qbEJnAbWAU+BD4AroA2JN8Ar9tat30zxs6dPcGNxsIYuAaqpaTLMeZdgPn5xbF+P83YOhyCD4EPpRRmJWrArM00+KCkafA0aEvyNWDNZhVYAXXttCKFFfAV26sxdraG4GYNdAS8YfMtiaWiyP/4qCV79tn2ZL+fJiVPSZqymZaYsTkkMZJS2pDCJvgmcA3oSr33lWWtY+A5yechPGnzKni5LPNf8zG1+fnFkZT6o7bmwWtS/1KwMVADpoqifc3mnK16lrUWPi5wr+fRlPSizaiEoRICpDvAUQgTADG2bwKvgz+fZc2fnDrVDh8V2Gi0lGXNOeBXwFKM+fmUwrwdKiEEtoDDNk9sD4ixvSbpR6DnKpX+mXq9Nfr40OYBm9MS50JIrRjzPwFIZGAFu7IFmgBP3juwKNpXbf8Q+Ibk04+Zad3Wm7a/VK3e+F5RdN4bxj8peVyCYPu27RFb07sniDFftvUK6Pl6vfXyo0CzrPl92z8Gn48xf+Xtt39x11xsnrNZB1KIsd2TSBIHs6yl++Ht9yWfkfzVer314kOgp4Hv2vy8LPPf7P5v+yug67bSUDjqgmd093tnK4r8Q4mXJV5oNFrPPxjaehU4Dn4txrzcw6/mwO9KqR+GK+kCnwFV9sqmKPJV4DXwt7Os+ald0EXbt8oyf70sOzcevO8LRyQfs7VcFB0HgBBYBo7aVPcrZVm2u6BfAl+v18+ODCd8KQR+H+P+hpOSjgPrIbgLDEA27wLTDwM3Gm8crFRuXen1xt+SQi3LmjWJ3/b7Xn+Y6ELwF22t2fovQJifPzsGlcugCYmJfc7lnK3DFy68mcoyX+n3fX1rqxcvXsyvSkxnWfPk3n6+WLE1ByzZDMAphcmybF21XQVN7qHWF2xGUqq+tx17552f3VpaOpcGW5BfAcbr9daXHzTeTjOgI7bKGNtbAKEoOqtDR+kCUw9Q63dAG7bKS5daae9iekn",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T17:12:29Z",
+    "homepage": "https://umap-project.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:mailcow/mailcow-dockerized",
+    "name": "mailcow-dockerized",
+    "title": "Dockerized mail suite (Postfix, Dovecot, SOGo, and friends) with a web UI for domains,",
+    "description": "Dockerized mail suite (Postfix, Dovecot, SOGo, and friends) with a web UI for domains, mailboxes, and spam on your own server.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "mailcow/mailcow-dockerized",
+    "source": "https://github.com/mailcow/mailcow-dockerized",
+    "origin": "github",
+    "keywords": [
+      "acme",
+      "clamav",
+      "docker",
+      "docker-compose",
+      "dovecot",
+      "groupware",
+      "hacktoberfest",
+      "imap",
+      "mail",
+      "mailcow",
+      "mailserver",
+      "olefy",
+      "postfix",
+      "rspamd",
+      "servercow",
+      "smtp",
+      "sogo"
+    ],
+    "possibilities": [
+      "Dockerized mail suite (Postfix, Dovecot, SOGo, and friends) with a web UI for domains, mailboxes, and spam on your own server."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ef59675ebf73b37418dadaa7b2df244c2002649d",
+      "checkedAt": "2026-12-30T22:44:10.769Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n  <img src=\"data/web/img/cow_mailcow.svg\" alt=\"mailcow\" width=\"120\">\n</p>\n\n<h1 align=\"center\">mailcow: dockerized</h1>\n\n<p align=\"center\"><b>The open-source mail server with the \"moo\"</b> 🐮 + 🐋 = 💕<br><sub>Open source, GPL-3.0, since 2016</sub></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/mailcow/mailcow-dockerized/releases/latest\"><img src=\"https://img.shields.io/github/v/release/mailcow/mailcow-dockerized?label=release\" alt=\"Latest release\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/mailcow/mailcow-dockerized\" alt=\"License\"></a>\n  <a href=\"https://docs.mailcow.email/\"><img src=\"https://img.shields.io/badge/docs-docs.mailcow.email-blue\" alt=\"Documentation\"></a>\n  <a href=\"https://translate.mailcow.email/engage/mailcow-dockerized/\"><img src=\"https://translate.mailcow.email/widgets/mailcow-dockerized/-/translation/svg-badge.svg\" alt=\"Translation status\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://docs.mailcow.email/getstarted/install/\"><b>Get started</b></a> |\n  <a href=\"https://demo.mailcow.email\">Live demo</a> |\n  <a href=\"https://mailcow.email/\">Blog</a> |\n  <a href=\"https://mailcow.email/roadmap/\">Roadmap</a> |\n  <a href=\"https://community.mailcow.email\">Community</a>\n</p>\n\nmailcow: dockerized combines Postfix, Dovecot, Rspamd, SOGo and more into one complete mail server with webmail, calendars, contacts and spam protection. Docker-based, with a modern web interface, on your own server.\n\n## What's inside\n\nProven open source components, preconfigured and updated together.\n\n<table>\n  <tr><td><b>Postfix</b><br><sub>Mail transfer agent</sub></td><td><b>Dovecot</b><br><sub>IMAP, POP3 and Sieve</sub></td><td><b>Rspamd</b><br><sub>Spam filter and DKIM</sub></td><td><b>SOGo</b><br><sub>Webmail, calendar and co",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:34:57Z",
+    "homepage": "https://mailcow.email",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:keplergl/kepler.gl",
+    "name": "kepler.gl",
+    "title": "Browser app for exploring large geolocation datasets: drop in points or trips,",
+    "description": "Browser app for exploring large geolocation datasets: drop in points or trips, aggregate on the map, and scrub time.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "keplergl/kepler.gl",
+    "source": "https://github.com/keplergl/kepler.gl",
+    "origin": "github",
+    "keywords": [
+      "data-visualization",
+      "geospatial",
+      "kepler",
+      "mapbox",
+      "visualization"
+    ],
+    "possibilities": [
+      "Browser app for exploring large geolocation datasets: drop in points or trips, aggregate on the map, and scrub time."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "23265282e528dd4ea97d5b37cb2097101b585679",
+      "checkedAt": "2026-12-30T22:44:11.670Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright contributors to the kepler.gl project\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, d",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install kepler.gl modules\n\nKepler.gl consists of different modules. Each module can be added to the project like this:\n\n```sh\nnpm install --save @kepler.gl/components maplibre-gl\n// or\nyarn add @kepler.gl/components maplibre-gl\n```\n\nThe default basemaps use MapLibre. Load its stylesheet once in your application entry point:\n\n```js\nimport 'maplibre-gl/dist/maplibre-gl.css';\n```\n\nIf your application only uses Mapbox-hosted styles, install `mapbox-gl` and load\n`mapbox-gl/dist/mapbox-gl.css` instead. Applications that allow both MapLibre and\nMapbox styles should load both stylesheets.\n\nIf you don't use a module bundler, it's also fine. Kepler.gl npm package includes precompiled production UMD builds in the [umd folder](https://unpkg.com/kepler.gl/umd/).\nLoad the MapLibre stylesheet and add the script tag to your HTML file as follows\n(latest version of Kepler.gl):\n\n```html\n<link rel=\"stylesheet\" href=\"https://unpkg.com/maplibre-gl@^4/dist/maplibre-gl.css\" />\n<script src=\"https://unpkg.com/kepler.gl/umd/keplergl.min.js\" />\n```\n\nor if you would like, you can load a specific version:\n\n```html\n<link rel=\"stylesheet\" href=\"https://unpkg.com/maplibre-gl@^3/dist/maplibre-gl.css\" />\n<script src=\"https://unpkg.com/kepler.gl@3.0.0/umd/keplergl.min.js\" />\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T17:52:33Z",
+    "homepage": "http://kepler.gl",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/keplergl/kepler.gl/23265282e528dd4ea97d5b37cb2097101b585679/screenshots/screenshot.png",
+      "creditUrl": "https://github.com/keplergl/kepler.gl/blob/23265282e528dd4ea97d5b37cb2097101b585679/README.md",
+      "creditLabel": "Screenshot · keplergl/kepler.gl",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:adguardteam/adguardhome",
+    "name": "AdGuardHome",
+    "title": "Network-wide DNS filter for ads and trackers with DoH/DoT, a dashboard, and Docker or",
+    "description": "Network-wide DNS filter for ads and trackers with DoH/DoT, a dashboard, and Docker or binary install on a home box.",
+    "category": "Your Stuff, Your Way",
+    "categoryIds": [
+      "privacy"
+    ],
+    "art": "notes",
+    "repo": "AdguardTeam/AdGuardHome",
+    "source": "https://github.com/AdguardTeam/AdGuardHome",
+    "origin": "github",
+    "keywords": [
+      "adblock",
+      "adguard",
+      "dns",
+      "dns-over-https",
+      "dns-over-quic",
+      "dns-over-tls",
+      "dnscrypt",
+      "golang",
+      "open-source",
+      "privacy"
+    ],
+    "possibilities": [
+      "Network-wide DNS filter for ads and trackers with DoH/DoT, a dashboard, and Docker or binary install on a home box."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e5cfd23606c70f368a4a1c8ed4674ee839b2db88",
+      "checkedAt": "2026-12-30T22:44:12.567Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!-- markdownlint-disable first-line-h1 no-alt-text no-inline-html -->\n\n&nbsp;\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"doc/adguard_home_darkmode.svg\">\n    <img alt=\"AdGuard Home\" src=\"doc/adguard_home_lightmode.svg\" width=\"300px\">\n  </picture>\n</p>\n<h3 align=\"center\">Privacy protection center for you and your devices</h3>\n<p align=\"center\">\n  Free and open source, powerful network-wide ads & trackers blocking DNS server.\n</p>\n<p align=\"center\">\n  <a href=\"https://adguard.com/\">AdGuard.com</a> |\n  <a href=\"https://github.com/AdguardTeam/AdGuardHome/wiki\">Wiki</a> |\n  <a href=\"https://reddit.com/r/Adguard\">Reddit</a> |\n  <a href=\"https://twitter.com/AdGuard\">Twitter</a> |\n  <a href=\"https://t.me/adguard_en\">Telegram</a>\n  <br/><br/>\n  <a href=\"https://codecov.io/github/AdguardTeam/AdGuardHome?branch=master\">\n    <img src=\"https://img.shields.io/codecov/c/github/AdguardTeam/AdGuardHome/master.svg\" alt=\"Code Coverage\"/>\n  </a>\n  <a href=\"https://goreportcard.com/report/AdguardTeam/AdGuardHome\">\n    <img src=\"https://goreportcard.com/badge/github.com/AdguardTeam/AdGuardHome\" alt=\"Go Report Card\"/>\n  </a>\n  <a href=\"https://hub.docker.com/r/adguard/adguardhome\">\n    <img alt=\"Docker Pulls\" src=\"https://img.shields.io/docker/pulls/adguard/adguardhome.svg?maxAge=604800\"/>\n  </a>\n  <br/>\n  <a href=\"https://github.com/AdguardTeam/AdGuardHome/releases\">\n    <img src=\"https://img.shields.io/github/release/AdguardTeam/AdGuardHome/all.svg\" alt=\"Latest release\"/>\n  </a>\n  <a href=\"https://snapcraft.io/adguard-home\">\n    <img alt=\"adguard-home\" src=\"https://snapcraft.io/adguard-home/badge.svg\"/>\n  </a>\n</p>\n<br/>\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"doc/adguard_home_demo_v1_darkmode.gif\">",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T11:07:03Z",
+    "homepage": "https://adguard.com/adguard-home/overview.html",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/e5cfd23606c70f368a4a1c8ed4674ee839b2db88/doc/adguard_home_demo_v1_lightmode.gif",
+      "creditUrl": "https://github.com/AdguardTeam/AdGuardHome/blob/e5cfd23606c70f368a4a1c8ed4674ee839b2db88/README.md",
+      "creditLabel": "Animated demo · AdguardTeam/AdGuardHome",
+      "kind": "screenshot",
+      "animated": true
+    }
+  },
+  {
+    "id": "github:openspace/openspace",
+    "name": "OpenSpace",
+    "title": "NASA-backed 3D universe explorer for planets, missions, and catalogs, from a laptop to",
+    "description": "NASA-backed 3D universe explorer for planets, missions, and catalogs, from a laptop to a planetarium dome.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "OpenSpace/OpenSpace",
+    "source": "https://github.com/OpenSpace/OpenSpace",
+    "origin": "github",
+    "keywords": [
+      "astronomy",
+      "data-visualization",
+      "immersive",
+      "planetarium",
+      "science",
+      "space",
+      "universe",
+      "visualization"
+    ],
+    "possibilities": [
+      "NASA-backed 3D universe explorer for planets, missions, and catalogs, from a laptop to a planetarium dome."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "30d87e49f3c5efdf12a60c8d6ee92468d2f0bc3e",
+      "checkedAt": "2026-12-30T22:44:13.533Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "# License\nCopyright (c) 2014-2026\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to deal in the Software\nwithout restriction, including without limitation the rights to use, copy, modify,\nmerge, publish, distribute, sub",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![OpenSpace Logo](/data/openspace-horiz-logo-crop.png)\n\n<p align=\"center\">\n  <em>An open-source interactive data visualization software designed to visualize the entire known universe</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://docs.openspaceproject.com\"><b>Docs</b></a> · <a href=\"https://join.slack.com/t/openspacesupport/shared_invite/zt-24uhn3wvo-gCGHgjg2m9tHzKUEb_FyMQ\"><b>Slack</b></a> · <a href=\"http://openspaceproject.com\"><b>Website</b></a> · <a href=\"https://www.youtube.com/@OpenSpaceProj\"><b>YouTube</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE.md\"><img src=\"https://img.shields.io/badge/License-MIT-purple.svg?style=flat-square\" alt=\"License\"></a>\n  <a href=\"https://www.openspaceproject.com/installation\"><img src=\"https://img.shields.io/github/v/tag/OpenSpace/OpenSpace?label=Version&color=maroon&style=flat-square\" alt=\"Download\"></a>\n  <a href=\"https://join.slack.com/t/openspacesupport/shared_invite/zt-24uhn3wvo-gCGHgjg2m9tHzKUEb_FyMQ\"><img src=\"https://img.shields.io/badge/slack-join?style=social&logo=slack\" alt=\"Slack\"></a>\n</p>\n\n\n[OpenSpace](http://openspaceproject.com) is an open source, non-commercial, and freely available interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. Bringing the latest techniques from data visualization research to the general public, OpenSpace supports interactive presentation of dynamic data from observations, simulations, and space mission planning and operations. The software works on multiple operating systems (Windows and Linux) with an extensible architecture capable of powering both personal computers and also high resolution tiled displays and planetarium domes. In addition, OpenSpace enables simultaneous connections acr",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T22:27:23Z",
+    "homepage": "http://openspaceproject.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:osgeo/grass",
+    "name": "grass",
+    "title": "Desktop geospatial engine for processing rasters, vectors, and terrain and asking",
+    "description": "Desktop geospatial engine for processing rasters, vectors, and terrain and asking spatial questions.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "OSGeo/grass",
+    "source": "https://github.com/OSGeo/grass",
+    "origin": "github",
+    "keywords": [
+      "arrays",
+      "data-science",
+      "earth-observation",
+      "geospatial",
+      "geospatial-analysis",
+      "gis",
+      "grass-gis",
+      "hacktoberfest",
+      "image-processing",
+      "jupyter",
+      "machine-learning",
+      "open-science",
+      "parallel-computing",
+      "python",
+      "raster",
+      "remote-sensing",
+      "science",
+      "spatial",
+      "timeseries-analysis",
+      "vector"
+    ],
+    "possibilities": [
+      "Desktop geospatial engine for processing rasters, vectors, and terrain and asking spatial questions."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "58a5ddae76193e395c4becee3073404f7413a1e4",
+      "checkedAt": "2026-12-30T22:44:14.662Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright and License Statement\n\nThe Geographic Resources Analysis and Support System (GRASS)\nGeographic Information System (GIS) is Copyright by members\nof the GRASS Development Team.\n\nThis program is free software; you can redistribute it and/or modify it\nunder the terms of the GNU General Public License as published",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# GRASS Repository\n\n[![Anaconda-Server Badge](https://anaconda.org/conda-forge/grass/badges/version.svg)](https://anaconda.org/conda-forge/grass)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/OSGeo/grass/main?labpath=doc%2Fexamples%2Fnotebooks%2Fjupyter_example.ipynb)  \n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5176030.svg)](https://doi.org/10.5281/zenodo.5176030)\n[![Discourse](https://img.shields.io/badge/discourse-forum-blue?logo=discourse)](https://discourse.osgeo.org/c/grass/62)\n[![GCC C/C++ standards check](https://github.com/OSGeo/grass/workflows/GCC%20C/C++%20standards%20check/badge.svg)](https://github.com/OSGeo/grass/actions?query=workflow%3A%22GCC+C%2FC%2B%2B+standards+check%22)\n[![Python code quality check](https://github.com/OSGeo/grass/workflows/Python%20code%20quality%20check/badge.svg)](https://github.com/OSGeo/grass/actions?query=workflow%3A%22Python+code+quality+check%22)\n[![General linting](https://github.com/OSGeo/grass/workflows/General%20linting/badge.svg)](https://github.com/OSGeo/grass/actions?query=workflow%3A%22General+linting%22)\n[![Ubuntu](https://github.com/OSGeo/grass/workflows/Ubuntu/badge.svg)](https://github.com/OSGeo/grass/actions?query=workflow%3AUbuntu)\n[![OSGeo4W](https://github.com/OSGeo/grass/workflows/OSGeo4W/badge.svg)](https://github.com/OSGeo/grass/actions?query=workflow%3AOSGeo4W)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/OSGeo/grass/badge)](https://scorecard.dev/viewer/?uri=github.com/OSGeo/grass)\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/2470/badge)](https://www.bestpractices.dev/projects/2470)\n[![fair-software.eu](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F-green)]",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:13:45Z",
+    "homepage": "https://grass.osgeo.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:cds-astro/aladin-lite",
+    "name": "aladin-lite",
+    "title": "In-browser sky atlas from CDS: pan HiPS surveys, overlay catalogs, and look up objects",
+    "description": "In-browser sky atlas from CDS: pan HiPS surveys, overlay catalogs, and look up objects on the celestial sphere.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "cds-astro/aladin-lite",
+    "source": "https://github.com/cds-astro/aladin-lite",
+    "origin": "github",
+    "keywords": [
+      "astronomy",
+      "hips",
+      "images",
+      "javascript",
+      "map-viewer",
+      "rust",
+      "virtual-observatory",
+      "visualizer",
+      "webgl2"
+    ],
+    "possibilities": [
+      "In-browser sky atlas from CDS: pan HiPS surveys, overlay catalogs, and look up objects on the celestial sphere."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "60c5cf414d6d56a10b406761e62e8c2ce9f2a760",
+      "checkedAt": "2026-12-30T22:44:15.740Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "COPYING"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Publ",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# [Aladin Lite](https://aladin.cds.unistra.fr/AladinLite)\n\n**An astronomical HiPS visualizer in the browser** <img src=\"aladin-logo.png\" alt=\"Aladin Lite logo\" width=\"220\">\n\nAladin Lite is a Web application which enables HiPS visualization from the browser. It is developed at [CDS, Strasbourg astronomical data center](http://cds.unistra.fr/).\n\nSee [A&A 578, A114 (2015)](https://arxiv.org/abs/1505.02291) and [IVOA HiPS Recommendation](http://ivoa.net/documents/HiPS/index.html) for more details about the HiPS standard.\n\nAladin Lite is built to be easily embeddable in any web page. It powers astronomical portals like [ESASky](https://sky.esa.int/), [ESO Science Archive portal](http://archive.eso.org/scienceportal/) and [ALMA Portal](https://almascience.eso.org/asax/).\n\nMore details on [Aladin Lite documentation page](http://aladin.cds.unistra.fr/AladinLite/doc/).\nA new [API technical documentation](https://cds-astro.github.io/aladin-lite/) is now available.\n\n[![Run tests](https://github.com/cds-astro/aladin-lite/actions/workflows/test.yml/badge.svg)](https://github.com/cds-astro/aladin-lite/actions/workflows/test.yml)\n[![API Documentation](https://img.shields.io/badge/API-documentation-blue.svg)](https://cds-astro.github.io/aladin-lite)\n[![Release page](https://img.shields.io/badge/Release-download-yellow.svg)](https://aladin.cds.unistra.fr/AladinLite/doc/release/)\n\nTry Aladin Lite [here](https://aladin.cds.unistra.fr/AladinLite).\n\nAladin Lite is made possible thanks to pure Rust core libraries:\n* [cdshealpix](https://github.com/cds-astro/cds-healpix-rust) - for HEALPix projection and unprojection to/from sky coordinates \n* [mapproj](https://github.com/cds-astro/cds-mapproj-rust) - for computing (un)projections described by a WCS\n* [fitsrs](https://github.com/cds-astro/fit",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T15:25:03Z",
+    "homepage": "https://aladin.cds.unistra.fr/AladinLite/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/cds-astro/aladin-lite/60c5cf414d6d56a10b406761e62e8c2ce9f2a760/assets/vignettes/Basic%20Aladin%20Lite%20instanciation.png",
+      "creditUrl": "https://github.com/cds-astro/aladin-lite/blob/60c5cf414d6d56a10b406761e62e8c2ce9f2a760/README.md",
+      "creditLabel": "Project media · cds-astro/aladin-lite",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:saoimageds9/saoimageds9",
+    "name": "SAOImageDS9",
+    "title": "Smithsonian astronomical image and FITS viewer for inspecting, aligning, and",
+    "description": "Smithsonian astronomical image and FITS viewer for inspecting, aligning, and overlaying sky data.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "SAOImageDS9/SAOImageDS9",
+    "source": "https://github.com/SAOImageDS9/SAOImageDS9",
+    "origin": "github",
+    "keywords": [
+      "astronomy",
+      "astronomy-astrophysics",
+      "education",
+      "fits-image",
+      "visualization"
+    ],
+    "possibilities": [
+      "Smithsonian astronomical image and FITS viewer for inspecting, aligning, and overlaying sky data."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1c52c879db358b833b97d61fb887a04ed618327c",
+      "checkedAt": "2026-12-30T22:44:16.823Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "copyright"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18929399.svg)](https://doi.org/10.5281/zenodo.18929399)\n\n\n# SAOImageDS9\n\n[SAOImageDS9](https://ds9.si.edu/) is an astronomical imaging and data visualization application. DS9 supports FITS images and binary tables,  multiple frame buffers, region manipulation, and many scale algorithms and colormaps. It provides for easy communication with external analysis tasks and is highly configurable and extensible via XPA and SAMP.\n\nDS9 is a stand-alone application. It requires no installation or support files. All versions and platforms support a consistent set of GUI and functional capabilities.\n\nDS9 supports advanced features such as 2-D, 3-D and RGB frame buffers, mosaic images, tiling, blinking, geometric markers, colormap manipulation, scaling, arbitrary zoom, cropping, rotation, pan, and a variety of coordinate systems.\n\nThe GUI for DS9 is user configurable. GUI elements such as the coordinate display, panner, magnifier, horizontal and vertical graphs, button bar, and color bar can be configured via menus or the command line.\n\nSAOImageDS9 is fully funded by the Chandra X-ray Science Center (CXC) and is licensed in part under the GNU General Public License, version 3.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:35:50Z",
+    "homepage": "https://ds9.si.edu",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:nasa/openmct",
+    "name": "openmct",
+    "title": "NASA’s web mission-control framework for plotting telemetry, layouts, and time-series",
+    "description": "NASA’s web mission-control framework for plotting telemetry, layouts, and time-series from spacecraft and experiments.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "nasa/openmct",
+    "source": "https://github.com/nasa/openmct",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "NASA’s web mission-control framework for plotting telemetry, layouts, and time-series from spacecraft and experiments."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1deac4633fa14ed0fbe69ec3962aecea847da36c",
+      "checkedAt": "2026-12-30T22:44:17.756Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "additionalLicensePaths": [
+        "copyright-notice.html",
+        "copyright-notice.js"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "# Open MCT License\n\nOpen MCT, Copyright (c) 2014-2024, United States Government as represented by the Administrator of the National Aeronautics and Space Administration. All rights reserved.\n\nOpen MCT is licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Open MCT [![license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0) [![codecov](https://codecov.io/gh/nasa/openmct/branch/master/graph/badge.svg?token=7DQIipp3ej)](https://codecov.io/gh/nasa/openmct) [![This project is using Percy.io for visual regression testing.](https://percy.io/static/images/percy-badge.svg)](https://percy.io/b2e34b17/openmct) [![npm version](https://img.shields.io/npm/v/openmct.svg)](https://www.npmjs.com/package/openmct) ![CodeQL](https://github.com/nasa/openmct/workflows/CodeQL/badge.svg)\n\nOpen MCT (Open Mission Control Technologies) is a next-generation mission control framework for visualization of data on desktop and mobile devices. It is developed at NASA's Ames Research Center, and is being used by NASA for data analysis of spacecraft missions, as well as planning and operation of experimental rover systems. As a generalizable and open source framework, Open MCT could be used as the basis for building applications for planning, operation, and analysis of any systems producing telemetry data.\n\n> [!NOTE]\n> Please visit our [Official Site](https://nasa.github.io/openmct/) and [Getting Started Guide](https://nasa.github.io/openmct/getting-started/)\n\nOnce you've created something amazing with Open MCT, showcase your work in our GitHub Discussions [Show and Tell](https://github.com/nasa/openmct/discussions/categories/show-and-tell) section. We love seeing unique and wonderful implementations of Open MCT!\n\n![Screen Shot 2022-11-23 at 9 51 36 AM](https://user-images.githubusercontent.com/4215777/203617422-4d912bfc-766f-4074-8324-409d9bbe7c05.png)\n\n## Building and Running Open MCT Locally\n\nBuilding and running Open MCT in your local dev environment is very easy. Be sure you have [Git](https:",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T20:11:08Z",
+    "homepage": "https://nasa.github.io/openmct/",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/4215777/203617422-4d912bfc-766f-4074-8324-409d9bbe7c05.png",
+      "creditUrl": "https://github.com/nasa/openmct/blob/1deac4633fa14ed0fbe69ec3962aecea847da36c/README.md",
+      "creditLabel": "Project media · nasa/openmct",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:apache/superset",
+    "name": "superset",
+    "title": "Self-hosted data exploration and dashboard platform: connect a database, chart it, and",
+    "description": "Self-hosted data exploration and dashboard platform: connect a database, chart it, and share views.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "apache/superset",
+    "source": "https://github.com/apache/superset",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "apache",
+      "apache-superset",
+      "asf",
+      "bi",
+      "business-analytics",
+      "business-intelligence",
+      "data-analysis",
+      "data-analytics",
+      "data-engineering",
+      "data-science",
+      "data-visualization",
+      "data-viz",
+      "flask",
+      "python",
+      "react",
+      "sql-editor",
+      "superset"
+    ],
+    "possibilities": [
+      "Self-hosted data exploration and dashboard platform: connect a database, chart it, and share views."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "57ee062d18a4fb7fe3e7f941e422742f88c34223",
+      "checkedAt": "2026-12-30T22:44:18.631Z",
+      "license": null,
+      "licensePath": "LICENSE.txt",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mean the terms and conditions for use, reproduction,\n   and distribution as defined by Sections 1 throu",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation and Configuration\n\nTry out Superset's [quickstart](https://superset.apache.org/docs/quickstart/) guide or learn about [the options for production deployments](https://superset.apache.org/docs/installation/architecture/).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:37:41Z",
+    "homepage": "https://superset.apache.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:simonw/datasette",
+    "name": "datasette",
+    "title": "Turn SQLite (and other) datasets into a browsable, queryable website you can publish",
+    "description": "Turn SQLite (and other) datasets into a browsable, queryable website you can publish.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "simonw/datasette",
+    "source": "https://github.com/simonw/datasette",
+    "origin": "github",
+    "keywords": [
+      "asgi",
+      "automatic-api",
+      "csv",
+      "datasets",
+      "datasette",
+      "datasette-io",
+      "docker",
+      "json",
+      "python",
+      "sql",
+      "sqlite"
+    ],
+    "possibilities": [
+      "Turn SQLite (and other) datasets into a browsable, queryable website you can publish."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "fa8ff0888421c6a68da33ac223072d0afbbc7462",
+      "checkedAt": "2026-12-30T22:44:19.398Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nIf you are on a Mac, [Homebrew](https://brew.sh/) is the easiest way to install Datasette:\n\n    brew install datasette\n\nYou can also install it using `pip` or `pipx`:\n\n    pip install datasette\n\nDatasette requires Python 3.11 or higher. We also have [detailed installation instructions](https://docs.datasette.io/en/stable/installation.html) covering other options such as Docker.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-24T01:11:57Z",
+    "homepage": "https://datasette.io",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:quarto-dev/quarto-cli",
+    "name": "quarto-cli",
+    "title": "A scientific publishing system on Pandoc: write papers and books in Markdown with live",
+    "description": "A scientific publishing system on Pandoc: write papers and books in Markdown with live code, figures, and citations, then render to PDF, Word, HTML, and more.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "quarto-dev/quarto-cli",
+    "source": "https://github.com/quarto-dev/quarto-cli",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A scientific publishing system on Pandoc: write papers and books in Markdown with live code, figures, and citations, then render to PDF, Word, HTML, and more."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "aef946894558c82f83992fd814426b7b83e94b8b",
+      "checkedAt": "2026-12-30T22:44:20.366Z",
+      "license": null,
+      "licensePath": "COPYING.md",
+      "additionalLicensePaths": [
+        "COPYRIGHT"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2020-2024 Posit Software, PBC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, p",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<!-- -*- mode: gfm -*- -->\n[![GitHub Release](https://img.shields.io/github/v/release/quarto-dev/quarto-cli)](https://github.com/quarto-dev/quarto-cli/releases/latest)\n[![GitHub PreRelease](https://img.shields.io/github/v/release/quarto-dev/quarto-cli?include_prereleases&label=prerelease)](https://github.com/quarto-dev/quarto-cli/releases/)\n[![Build Installers](https://github.com/quarto-dev/quarto-cli/actions/workflows/create-release.yml/badge.svg)](https://github.com/quarto-dev/quarto-cli/actions/workflows/create-release.yml)\n[![Parallel Smokes Tests](https://github.com/quarto-dev/quarto-cli/actions/workflows/test-smokes-parallel.yml/badge.svg)](https://github.com/quarto-dev/quarto-cli/actions/workflows/test-smokes-parallel.yml)\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/quarto-dev/quarto-cli)\n\n# Quarto\n\nQuarto is an open-source scientific and technical publishing system built on [Pandoc](https://pandoc.org). Quarto documents are authored using [Markdown](https://en.wikipedia.org/wiki/Markdown), an easy to write plain text format.\n\nIn addition to the core capabilities of Pandoc, Quarto includes:\n\n1.  Embedding code and output from Python, R, Julia, and JavaScript via integration with [Jupyter](https://jupyter.org/), [Knitr](https://yihui.org/knitr/), and [Observable](https://github.com/observablehq/).\n\n2.  A variety of extensions to Pandoc Markdown useful for technical writing including cross-references, sub-figures, layout panels, hoverable citations and footnotes, callouts, and more.\n\n3.  A project system for rendering groups of documents at once, sharing options across documents, and producing aggregate output like [websites](https://quarto.org/docs/websites/) and [books](https://quarto.org/docs/books/).\n\n4.  Authoring using a wide variet",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T10:52:58Z",
+    "homepage": "https://quarto.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:rawgraphs/rawgraphs-app",
+    "name": "rawgraphs-app",
+    "title": "Browser tool: paste a table, pick a chart grammar, and export SVG visualizations",
+    "description": "Browser tool: paste a table, pick a chart grammar, and export SVG visualizations.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "rawgraphs/rawgraphs-app",
+    "source": "https://github.com/rawgraphs/rawgraphs-app",
+    "origin": "github",
+    "keywords": [
+      "d3js",
+      "data",
+      "data-visualization",
+      "ddj",
+      "design",
+      "rawgraphs",
+      "svg",
+      "vector-graphics",
+      "visualization"
+    ],
+    "possibilities": [
+      "Browser tool: paste a table, pick a chart grammar, and export SVG visualizations."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "48c3b2ee9ff412721a2c99c7bed38e734b3fa534",
+      "checkedAt": "2026-12-30T22:44:21.297Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nIf you want to run your instance of RAWGraphs locally on your machine, be sure you have the following requirements installed. The following guide is for intermediate users (you will have to open your console and type some commands, it's better if you know what you are doing).\n\n### Requirements\n\nIf you want to run your instance of RAWGraphs locally on your machine, be sure you have the following requirements installed.\n\n- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) (it could be used through the interface of [GitHub Desktop](https://desktop.github.com/))\n- [Node.js](https://nodejs.org/en/) (LTS release recommended; npm ships with it)\n\n### Instructions (macOS)\n\nIn the terminal, navigate to the folder where you want to install the app and clone the `RAWGraphs-app` GitHub repository:\n\n```shell\ngit clone https://github.com/rawgraphs/rawgraphs-app.git\n```\n\nBrowse the folder containing the repository:\n\n```shell\ncd rawgraphs-app\n```\n\nInstall the needed dependencies through npm:\n\n```shell\nnpm install\n```\n\nNow you can run the project locally in development mode with the command:\n\n```shell\nnpm start\n```\n\nYou can also build your own version and upload it on your server by running the command:\n\n```shell\nnpm run build\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-10-08T14:13:25Z",
+    "homepage": "https://rawgraphs.io",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:gephi/gephi",
+    "name": "gephi",
+    "title": "Desktop graph visualization for laying out networks, filtering nodes, and reading",
+    "description": "Desktop graph visualization for laying out networks, filtering nodes, and reading connection patterns.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "gephi/gephi",
+    "source": "https://github.com/gephi/gephi",
+    "origin": "github",
+    "keywords": [
+      "graph",
+      "graph-analytics",
+      "interactive",
+      "java",
+      "opengl",
+      "visualization"
+    ],
+    "possibilities": [
+      "Desktop graph visualization for laying out networks, filtering nodes, and reading connection patterns."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "4ffb2a58859328bbbf691581f0bf4a23f8ccec59",
+      "checkedAt": "2026-12-30T22:44:22.215Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "additionalLicensePaths": [
+        "COPYING.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n                            Preamble\n\nThe GNU General Pu",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install and use Gephi\n\nDownload and [Install](https://gephi.github.io/users/install/) Gephi on your computer. \n\nGet started with the [Quick Start](https://gephi.org/quickstart/) and follow the [Tutorials](https://gephi.org/quickstart/). Load a sample [dataset](https://docs.gephi.org/desktop/User_Manual/Datasets/) and start to play with the data.\n\nIf you run into any trouble or have questions consult our [discussions](https://github.com/gephi/gephi/discussions).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T19:26:36Z",
+    "homepage": "http://gephi.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:evidence-dev/evidence",
+    "name": "evidence",
+    "title": "SQL plus Markdown that builds into interactive charts and a static data-product site",
+    "description": "SQL plus Markdown that builds into interactive charts and a static data-product site.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "evidence-dev/evidence",
+    "source": "https://github.com/evidence-dev/evidence",
+    "origin": "github",
+    "keywords": [
+      "analytics",
+      "business-intelligence",
+      "dashboard",
+      "data-engineering",
+      "data-science",
+      "data-visualization",
+      "dbt",
+      "duckdb",
+      "exploratory-data-analysis",
+      "self-hosted",
+      "sql",
+      "svelte",
+      "tailwindcss",
+      "webassembly"
+    ],
+    "possibilities": [
+      "SQL plus Markdown that builds into interactive charts and a static data-product site."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0653f7ddf64506d589d73597a5c9b0992860baee",
+      "checkedAt": "2026-12-30T22:44:23.132Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Evidence\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribu",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Install\n\n### macOS / Linux\n\n```bash\ncurl -fsSL https://evidence.studio/install.sh | sh\nevidence help\n```\n\n### Windows\n\n```powershell\nirm https://evidence.studio/install.ps1 | iex\nevidence help\n```\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:35:25Z",
+    "homepage": "https://evidence.dev",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:jupyterlab/jupyterlab",
+    "name": "jupyterlab",
+    "title": "The standard computational notebook environment for writing, running, and sharing",
+    "description": "The standard computational notebook environment for writing, running, and sharing analysis in the browser.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "jupyterlab/jupyterlab",
+    "source": "https://github.com/jupyterlab/jupyterlab",
+    "origin": "github",
+    "keywords": [
+      "jupyter",
+      "jupyterlab"
+    ],
+    "possibilities": [
+      "The standard computational notebook environment for writing, running, and sharing analysis in the browser."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49",
+      "checkedAt": "2026-12-30T22:44:24.341Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2015-2026 Project Jupyter Contributors\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started\n\n### Installation\n\nIf you use [conda](https://docs.conda.io/en/latest/), [mamba](https://mamba.readthedocs.io/en/latest/), or [pip](https://docs.python.org/3/installing/index.html), you can install JupyterLab with one of the following commands.\n\n- If you use conda:\n  ```shell\n  conda install -c conda-forge jupyterlab\n  ```\n- If you use mamba:\n  ```shell\n  mamba install -c conda-forge jupyterlab\n  ```\n- If you use pip:\n  ```shell\n  pip install jupyterlab\n  ```\n  If installing using `pip install --user`, you must add the user-level `bin` directory to your `PATH` environment variable in order to launch `jupyter lab`. If you are using a Unix derivative (e.g., FreeBSD, GNU/Linux, macOS), you can do this by running `export PATH=\"$HOME/.local/bin:$PATH\"`.\n\nFor more detailed instructions, consult the [installation guide](http://jupyterlab.readthedocs.io/en/latest/getting_started/installation.html). Project installation instructions from the git sources are available in the [contributor documentation](CONTRIBUTING.md).\n\n#### Installing with Previous Versions of Jupyter Notebook\n\nWhen using a version of Jupyter Notebook earlier than 5.3, the following command must be run after installing JupyterLab to enable the JupyterLab server extension:\n\n```bash\njupyter serverextension enable --py jupyterlab --sys-prefix\n```\n\n### Running\n\nStart up JupyterLab using:\n\n```bash\njupyter lab\n```\n\nJupyterLab will open automatically in the browser. See the [documentation](http://jupyterlab.readthedocs.io/en/latest/getting_started/starting.html) for additional details.\n\nIf you encounter an error like \"Command 'jupyter' not found\", please make sure `PATH` environment variable is set correctly. Alternatively, you can start up JupyterLab using `~/.local/bin/jupyter lab` without changin",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-23T10:31:57Z",
+    "homepage": "https://jupyterlab.readthedocs.io/",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:mltframework/shotcut",
+    "name": "shotcut",
+    "title": "Cross-platform nonlinear editor on MLT, Qt, FFmpeg, and Frei0r",
+    "description": "Cross-platform nonlinear editor on MLT, Qt, FFmpeg, and Frei0r. Multi-track timeline, filters, keyframes, and wide format support with regular binaries.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "mltframework/shotcut",
+    "source": "https://github.com/mltframework/shotcut",
+    "origin": "github",
+    "keywords": [
+      "cross-platform",
+      "gplv3",
+      "mlt",
+      "shotcut",
+      "video-editor"
+    ],
+    "possibilities": [
+      "Cross-platform nonlinear editor on MLT, Qt, FFmpeg, and Frei0r. Multi-track timeline, filters, keyframes, and wide format support with regular binaries."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "aeee75762b86b6373cccfbcac0186b655572f787",
+      "checkedAt": "2026-12-30T22:44:25.205Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install\n\nBinaries are regularly built and are available at https://www.shotcut.org/download/.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:34:39Z",
+    "homepage": "https://www.shotcut.org",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:mifi/lossless-cut",
+    "name": "lossless-cut",
+    "title": "Desktop FFmpeg GUI for trimming, merging, remuxing, and extracting tracks without",
+    "description": "Desktop FFmpeg GUI for trimming, merging, remuxing, and extracting tracks without re-encoding, so camera and drone files can be cut in seconds.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "mifi/lossless-cut",
+    "source": "https://github.com/mifi/lossless-cut",
+    "origin": "github",
+    "keywords": [
+      "codec",
+      "cut",
+      "editor",
+      "ffmpeg",
+      "lossless",
+      "losslesscut",
+      "player",
+      "video",
+      "video-editor",
+      "video-files"
+    ],
+    "possibilities": [
+      "Desktop FFmpeg GUI for trimming, merging, remuxing, and extracting tracks without re-encoding, so camera and drone files can be cut in seconds."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9a66f96f729d1389999758660c51b8392e8ddbd2",
+      "checkedAt": "2026-12-30T22:44:26.096Z",
+      "license": "GPL-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n\t<br>\n  <p><a href=\"https://losslesscut.app/\"><img src=\"src/renderer/src/icon.svg\" width=\"120\" alt=\"LosslessCut\" /></a></p>\n  <p><a href=\"https://losslesscut.app/\"><b>LosslessCut</b></a></p>\n  The swiss army knife of lossless video/audio editing\n\t<br>\n  <img src=\"https://github.com/mifi/lossless-cut/workflows/Build/release/badge.svg\" />\n  <a href=\"https://paypal.me/mifino/usd\"><img src=\"https://img.shields.io/badge/Donate-PayPal-green.svg\" /></a> <a href=\"https://github.com/mifi/lossless-cut#download\"><img src=\"https://img.shields.io/github/v/release/mifi/lossless-cut\" /></a> <a href=\"https://discord.gg/fhnEREfUJ3\"><img src=\"https://img.shields.io/discord/986051448385183804\" /></a> <a href=\"https://twitter.com/losslesscut\"><img src=\"https://img.shields.io/twitter/follow/losslesscut?label=Twitter&style=social\" alt=\"Twitter\"></a> <a href=\"https://bsky.app/profile/losslesscut.app\"><img src=\"https://img.shields.io/badge/Bluesky-losslesscut.app-0085ff?logo=bluesky&logoColor=white\" alt=\"Bluesky\"></a> <a href=\"https://mastodon.social/@losslesscut\"><img src=\"https://img.shields.io/badge/Mastodon-@losslesscut-6364ff?logo=mastodon&logoColor=white\" alt=\"Mastodon\"></a> <a href=\"https://www.instagram.com/losslesscut.app/\"><img src=\"https://img.shields.io/badge/Instagram-losslesscut.app-e4405f?logo=instagram&logoColor=white\" alt=\"Instagram\"></a>\n\t<br>\n\t<br>\n  <a href=\"https://mifi.no/thanks/\">Thanks to my supporters</a> and everyone who purchased LosslessCut!\n\t<br>\n\t<br>\n  <p align=\"center\"><img src=\"https://static.mifi.no/media/InHeghy_4DwVeujK/2000.jpg\" width=\"600\" alt=\"screenshot\" /></p>\n\t<br>\n\t<br>\n</div>\n\nLosslessCut aims to be the ultimate cross platform FFmpeg GUI for extremely fast and lossless operations on video, audio, subtitle and other related media ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T07:37:14Z",
+    "homepage": "https://losslesscut.app/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:wyattblue/auto-editor",
+    "name": "auto-editor",
+    "title": "Command-line first-pass editor that cuts silence or low-motion stretches from",
+    "description": "Command-line first-pass editor that cuts silence or low-motion stretches from talking-head, podcast, and tutorial footage, then hands you a tighter timeline.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "WyattBlue/auto-editor",
+    "source": "https://github.com/WyattBlue/auto-editor",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "audio-editing",
+      "audio-processing",
+      "automatic",
+      "nim",
+      "video",
+      "video-editing",
+      "video-processing"
+    ],
+    "possibilities": [
+      "Command-line first-pass editor that cuts silence or low-motion stretches from talking-head, podcast, and tutorial footage, then hands you a tighter timeline."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Unlicense",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "88b184227488b917a2fdefe45e32dce9298c6cdf",
+      "checkedAt": "2026-12-30T22:44:26.851Z",
+      "license": "Unlicense",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "This is free and unencumbered software released into the public domain.\n\nAnyone is free to copy, modify, publish, use, compile, sell, or\ndistribute this software, either in source code form or as a compiled\nbinary, for any purpose, commercial or non-commercial, and by any\nmeans.\n\nIn jurisdictions that recognize copyrig",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\"><img src=\"https://auto-editor.com/img/auto-editor-banner.webp\" title=\"Auto-Editor\" width=\"700\"></p>\n\n**Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of methods, most notably audio loudness.\n\n---\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20server-5865F2?style=flat&logo=discord&logoColor=white)](https://basswood.io/discord)\n[![Nim](https://img.shields.io/badge/nim-%23FFE953.svg?style=flat&logo=nim&logoColor=black)](https://nim-lang.org)\n\nBefore doing the real editing, you first cut out the \"dead space\" which is typically silence. This is known as a \"first pass\". Cutting these is a boring task, especially if the video is very long.\n\n```\nauto-editor path/to/your/video.mp4\n```\n\n<h2 align=\"center\">Installing</h2>\n\nSee [Installing](https://auto-editor.com/installing) for more information.\n\n<h2 align=\"center\">Skills</h2>\n\n```\nnpx skills add WyattBlue/auto-editor\n```\n\n<h2 align=\"center\">Cutting</h2>\n\nChange the **pace** of the edited video by using `--margin`.\n\n`--margin` adds in some \"silent\" sections to make the editing feel nicer.\n\n```\n# Add 0.2 seconds of padding before and after to make the edit nicer.\n# `0.2s` is the default value for `--margin`\nauto-editor example.mp4 --margin 0.2sec\n\n# Add 0.3 seconds of padding before, 1.5 seconds after\nauto-editor example.mp4 --margin 0.3s,1.5sec\n```\n\n### Methods for Making Automatic Cuts\nThe `--edit` option is how auto-editor makes automated cuts.\n\nFor example, edit out motionlessness in a video by setting `--edit motion`.\n\n```\n# cut out sections where the total motion is less than 2%.\nauto-editor example.mp4 --edit motion:threshold=0.02\n\n# `--edit audio:threshold=0.04,stream=all` is used by default.\nauto-editor example.mp4\n\n# Different t",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:28:33Z",
+    "homepage": "https://auto-editor.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:openshot/openshot-qt",
+    "name": "openshot-qt",
+    "title": "Beginner-friendly desktop editor for Linux, macOS, and Windows with unlimited tracks,",
+    "description": "Beginner-friendly desktop editor for Linux, macOS, and Windows with unlimited tracks, transitions, chroma key, image-sequence 2D animation, and 3D title clips.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "OpenShot/openshot-qt",
+    "source": "https://github.com/OpenShot/openshot-qt",
+    "origin": "github",
+    "keywords": [
+      "c-plus-plus",
+      "ffmpeg",
+      "gplv3",
+      "openshot",
+      "python",
+      "qt5",
+      "video",
+      "video-editing",
+      "video-production"
+    ],
+    "possibilities": [
+      "Beginner-friendly desktop editor for Linux, macOS, and Windows with unlimited tracks, transitions, chroma key, image-sequence 2D animation, and 3D title clips."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "8ed4fbb688d6a845d219b1a87cae1d57f28e1efe",
+      "checkedAt": "2026-12-30T22:44:27.822Z",
+      "license": null,
+      "licensePath": "COPYING",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\nThe quickest way to get started using OpenShot is to download one of \nour pre-built installers. On our download page, click the **Daily Builds** \nbutton to view the latest, experimental builds, which are created for each \nnew commit to this repo.\n\nhttps://www.openshot.org/download/\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T02:12:41Z",
+    "homepage": "http://www.openshot.org",
+    "defaultBranch": "develop",
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:napari/napari",
+    "name": "napari",
+    "title": "Fast multi-dimensional image viewer for Python: layers, points, and labels for",
+    "description": "Fast multi-dimensional image viewer for Python: layers, points, and labels for scientific imagery.",
+    "category": "Explore Science, Maps & Data",
+    "categoryIds": [
+      "science"
+    ],
+    "art": "notes",
+    "repo": "napari/napari",
+    "source": "https://github.com/napari/napari",
+    "origin": "github",
+    "keywords": [
+      "napari",
+      "numpy",
+      "python",
+      "visualization"
+    ],
+    "possibilities": [
+      "Fast multi-dimensional image viewer for Python: layers, points, and labels for scientific imagery."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "2c255b0913a9322ef8b120d78fb46ff56acfaef3",
+      "checkedAt": "2026-12-30T22:44:28.703Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "BSD 3-Clause License\n\nCopyright (c) 2018, Napari\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions and th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## installation\nFor a full installation, we recommend installing napari into a virtual environment, like this:\n\n```sh\nconda create -y -n napari-env -c conda-forge python=3.13\nconda activate napari-env\npython -m pip install \"napari[all]\"\n```\n\nIf you prefer conda over pip, you can replace the last line with: `conda install -c conda-forge napari pyqt6`\n\nSee here for the full [installation guide](https://napari.org/stable/tutorials/fundamentals/installation.html).\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T19:54:35Z",
+    "homepage": "https://napari.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:opencut-app/editor",
+    "name": "editor",
+    "title": "Timeline video editor aimed at CapCut-style short-form work in the browser, on",
+    "description": "Timeline video editor aimed at CapCut-style short-form work in the browser, on desktop, and on mobile. MIT-licensed; the public app still runs the classic codebase while a Rust rewrite is in progress.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "OpenCut-app/editor",
+    "source": "https://github.com/OpenCut-app/editor",
+    "origin": "github",
+    "keywords": [
+      "editor",
+      "oss",
+      "videoeditor"
+    ],
+    "possibilities": [
+      "Timeline video editor aimed at CapCut-style short-form work in the browser, on desktop, and on mobile. MIT-licensed; the public app still runs the classic codebase while a Rust rewrite is in progress."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e668010778568641babef2cc40be4703ae6916d6",
+      "checkedAt": "2026-12-30T22:44:29.671Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright 2026 OpenCut\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<table width=\"100%\">\n  <tr>\n    <td align=\"left\" width=\"120\">\n      <img src=\"https://assets.opencut.app/branding/symbol.svg\" alt=\"OpenCut Logo\" width=\"100\" />\n    </td>\n    <td align=\"right\">\n      <h1>OpenCut</h1>\n      <h3 style=\"margin-top: -10px;\">A free and open source video editor for web, desktop, and mobile.</h3>\n    </td>\n  </tr>\n</table>\n\n[![Discord](https://img.shields.io/discord/1386309140057690133?label=Discord&logo=discord&logoColor=fff&color=5865F2&style=flat)](https://discord.gg/zmR9N35cjK)\n[![X](https://img.shields.io/badge/follow-%40opencutapp-000?logo=x&logoColor=fff&style=flat)](https://x.com/opencutapp)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)\n\n## Status\n\n**OpenCut is being rewritten from the ground up.** What's coming:\n\n- An Editor API\n- First-class third party plugins (made possible by a plugin-first architecture)\n- Desktop, mobile, and browser from one codebase (Rust core)\n- MCP server (for AI agents)\n- Headless mode (automation, batch rendering)\n- A scripting tab directly in the editor\n\nYou can still find the previous version at [opencut-app/opencut-classic](https://github.com/opencut-app/opencut-classic), which is the one to reach for today. [opencut.app](https://opencut.app) still runs the classic version. The rewrite will live at [new.opencut.app](https://new.opencut.app) until it's ready to take over.\n\n## Development\n\nInstall [proto](https://moonrepo.dev/proto) if you haven't already:\n\n**Linux, macOS, WSL:**\n\n```sh\nbash <(curl -fsSL https://moonrepo.dev/install/proto.sh)\n```\n\n**Windows (PowerShell):**\n\n```powershell\nirm https://moonrepo.dev/install/proto.ps1 | iex\n```\n\nIf shims fail to run, allow local scripts for your user:\n\n```powershell\nSet-ExecutionPolicy -Scope CurrentUser RemoteSigned\n```\n\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-09-24T09:24:44Z",
+    "homepage": "https://opencut.app",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:fournarin/claymation",
+    "name": "claymation",
+    "title": "Browser clay-stop-motion kit on three.js: draw or generate clay figures, pose them at",
+    "description": "Browser clay-stop-motion kit on three.js: draw or generate clay figures, pose them at 12 fps, and export MP4, GIF, WebP, or GLB. MIT; includes a coding-agent skill.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "fournarin/claymation",
+    "source": "https://github.com/fournarin/claymation",
+    "origin": "github",
+    "keywords": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "claymation",
+      "codex",
+      "creative-coding",
+      "procedural-animation",
+      "stop-motion",
+      "threejs",
+      "webgl"
+    ],
+    "possibilities": [
+      "Browser clay-stop-motion kit on three.js: draw or generate clay figures, pose them at 12 fps, and export MP4, GIF, WebP, or GLB. MIT; includes a coding-agent skill."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "575137c03c6c2b464adab777426abf7471a5a02d",
+      "checkedAt": "2026-12-30T22:44:30.447Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2026 Narinthon Yangngam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<h1 align=\"center\"><a href=\"https://fournarin.github.io/claymation/\"><img src=\"gallery/title.webp\" width=\"640\" alt=\"claymation\"></a></h1>\n\n<p align=\"center\"><a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a> · <a href=\"README.de.md\">Deutsch</a> · <a href=\"README.fr.md\">Français</a> · <a href=\"README.pt-BR.md\">Português</a></p>\n\n<p align=\"center\"><b>A clay kit for three.js and your coding agent.</b><br>Draw something and it comes alive. Describe a scene and it becomes a film.</p>\n\n<p align=\"center\"><a href=\"https://news.ycombinator.com/item?id=51090336\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"gallery/number-one-dark.webp\"><img src=\"gallery/number-one-light.webp\" width=\"440\" alt=\"Number one on Hacker News, 28 December 2026\"></picture></a><br>Shared by <a href=\"https://x.com/threejs/status/2137535652090810645\">Three.js</a>, on the <a href=\"https://tympanus.net/codrops/discover/claymation/\">Codrops</a> Discover page, and built by <a href=\"#come-and-help\">39 people</a>.</p>\n\n<p align=\"center\"><a href=\"https://www.npmjs.com/package/claymation\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://fournarin.github.io/claymation/proof/npm-dark.svg\"><img src=\"https://fournarin.github.io/claymation/proof/npm-light.svg\" height=\"24\" alt=\"On npm\"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=\"https://github.com/fournarin/claymation/actions/workflows/test.yml?query=branch%3Amain\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://fournarin.github.io/claymation/proof/tests-dark.svg\"><img src=\"https://fournarin.github.io/claymation/proof/tests-light.svg\" height=\"24\" alt=\"Tests on the main branch\"></picture></a></p>\n\n<p align=\"center\"><a h",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T18:00:35Z",
+    "homepage": "https://fournarin.github.io/claymation/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/fournarin/claymation/575137c03c6c2b464adab777426abf7471a5a02d/gallery/number-one-dark.webp",
+      "creditUrl": "https://github.com/fournarin/claymation/blob/575137c03c6c2b464adab777426abf7471a5a02d/README.md",
+      "creditLabel": "Screenshot · fournarin/claymation",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:midudev/midulive",
+    "name": "midulive",
+    "title": "Native Apple Silicon Mac app in Rust that live-streams to Twitch, YouTube, Kick,",
+    "description": "Native Apple Silicon Mac app in Rust that live-streams to Twitch, YouTube, Kick, TikTok, Instagram, and X at once from one hardware encode, and can record MP4.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "midudev/midulive",
+    "source": "https://github.com/midudev/midulive",
+    "origin": "github",
+    "keywords": [
+      "gpui",
+      "live-streaming",
+      "macos",
+      "metal",
+      "multistreaming",
+      "rtmp",
+      "rust",
+      "streaming",
+      "twitch",
+      "videotoolbox",
+      "youtube"
+    ],
+    "possibilities": [
+      "Native Apple Silicon Mac app in Rust that live-streams to Twitch, YouTube, Kick, TikTok, Instagram, and X at once from one hardware encode, and can record MP4."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "ed3525e1374fae094d327dc5a30bf1e10dd8d544",
+      "checkedAt": "2026-12-30T22:44:31.243Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE.md"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Gener",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Install\n\nWith [Homebrew](https://brew.sh):\n\n```sh\nbrew install --cask midudev/tap/midulive\n```\n\nOr by hand:\n\n1. Download the latest `Midulive-…-macos-arm64.zip` (Apple Silicon) or `Midulive-…-macos-x86_64.zip` (Intel, beta) from [Releases](https://github.com/midudev/midulive/releases/latest).\n2. Unzip it and move **Midulive** to Applications.\n3. Open it, add your stream keys in **Settings → Stream** (`⌘,`) and hold **Start Streaming**.\n\nRequires macOS 15 or later. On macOS 14, use [Midulive 0.4.0](https://github.com/midudev/midulive/releases/tag/v0.4.0).\n\n> [!WARNING]\n> The Intel version is a **beta**. So far it has only been tested with Rosetta on Apple Silicon, not on a real Intel Mac. Record a test before going live and [report any problem](https://github.com/midudev/midulive/issues). Without a hardware encoder it falls back to the CPU, and background removal is heavier because there is no Neural Engine.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-28T10:27:27Z",
+    "homepage": "https://midu.live",
+    "defaultBranch": "main",
+    "platformHints": [
+      "Mac"
+    ]
+  },
+  {
+    "id": "github:capsoftware/cap",
+    "name": "Cap",
+    "title": "Open Loom-style recorder: capture screen, camera, and mic, then share a link or export",
+    "description": "Open Loom-style recorder: capture screen, camera, and mic, then share a link or export. Instant Mode uploads while you record; Studio Mode edits locally. Self-host or use S3.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "CapSoftware/Cap",
+    "source": "https://github.com/CapSoftware/Cap",
+    "origin": "github",
+    "keywords": [
+      "app",
+      "cap",
+      "coss",
+      "loom",
+      "mac",
+      "nextjs",
+      "nextjs15",
+      "open-source",
+      "oss",
+      "react",
+      "record",
+      "rust",
+      "screen-capture",
+      "screen-recorder",
+      "screenshot",
+      "solidjs",
+      "tauri",
+      "tauri-app",
+      "typescript",
+      "vite"
+    ],
+    "possibilities": [
+      "Open Loom-style recorder: capture screen, camera, and mic, then share a link or export. Instant Mode uploads while you record; Studio Mode edits locally. Self-host or use S3."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "540de8a3ab9f6bf9b8908f701ac8d14b70ae03e5",
+      "checkedAt": "2026-12-30T22:44:32.077Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "licenseStatus": "custom-or-unrecognized",
+      "licenseExcerpt": "Copyright (c) 2023-present Cap Software, Inc.\n\nPortions of this software are licensed as follows:\n\n- All code residing in the `cap-camera*` and `scap-*` families of crates is licensed under the MIT License (see licenses/LICENSE-MIT).\n- All third party components are licensed under the original license provided by the o",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<p align=\"center\">\n\t<img width=\"150\" height=\"150\" src=\"https://github.com/CapSoftware/Cap/blob/main/apps/desktop-gpui/icons/Square310x310Logo.png\" alt=\"Cap logo\">\n</p>\n\n<h1 align=\"center\">Cap</h1>\n\n<p align=\"center\">\n\tBeautiful, shareable screen recordings. Open source, fast, and built for teams that want to own their data.\n</p>\n\n<p align=\"center\">\n\t<a href=\"https://cap.so\">Website</a>\n\t |\n\t<a href=\"https://cap.so/download\">Download</a>\n\t |\n\t<a href=\"https://cap.so/docs\">Docs</a>\n\t |\n\t<a href=\"https://cap.so/pricing\">Pricing</a>\n\t |\n\t<a href=\"https://cap.link/discord\">Discord</a>\n</p>\n\n<p align=\"center\">\n\t<a href=\"https://console.algora.io/org/CapSoftware/bounties?status=open\">\n\t\t<img src=\"https://img.shields.io/endpoint?url=https%3A%2F%2Fconsole.algora.io%2Fapi%2Fshields%2FCapSoftware%2Fbounties%3Fstatus%3Dopen\" alt=\"Open bounties\">\n\t</a>\n</p>\n\n<img src=\"https://raw.githubusercontent.com/CapSoftware/Cap/refs/heads/main/apps/web/public/landing-cover.png\" alt=\"Cap app preview\">\n\nCap is the open source alternative to Loom. It gives you fast screen recording, polished local editing, instant share links, comments, transcripts, analytics, team workspaces, custom domains, custom S3 storage, and full self-hosting when you need complete control.\n\nUse Cap for product demos, bug reports, onboarding, tutorials, design reviews, engineering walkthroughs, async standups, client updates, and any moment where showing the work is faster than scheduling another call.\n\n## Why Cap\n\n- **Record, edit, share.** Capture your screen, camera, and microphone, then share a link or export a finished video.\n- **Instant Mode for speed.** Upload while recording and get a shareable link the moment you stop.\n- **Studio Mode for polish.** Record locally, edit with backgrounds, zooms, trimming, captions, ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T06:54:11Z",
+    "homepage": "https://cap.so",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/CapSoftware/Cap/540de8a3ab9f6bf9b8908f701ac8d14b70ae03e5/heads/main/apps/web/public/landing-cover.png",
+      "creditUrl": "https://github.com/CapSoftware/Cap/blob/540de8a3ab9f6bf9b8908f701ac8d14b70ae03e5/README.md",
+      "creditLabel": "Screenshot · CapSoftware/Cap",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Mac"
+    ]
+  },
+  {
+    "id": "github:academysoftwarefoundation/openrv",
+    "name": "OpenRV",
+    "title": "Open source of Autodesk RV: hardware-accelerated image and sequence review for VFX and",
+    "description": "Open source of Autodesk RV: hardware-accelerated image and sequence review for VFX and animation, with pipeline hooks and high-bit-depth playback.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "AcademySoftwareFoundation/OpenRV",
+    "source": "https://github.com/AcademySoftwareFoundation/OpenRV",
+    "origin": "github",
+    "keywords": [
+      "media",
+      "playback",
+      "review-tools"
+    ],
+    "possibilities": [
+      "Open source of Autodesk RV: hardware-accelerated image and sequence review for VFX and animation, with pipeline hooks and high-bit-depth playback."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "d96c62cb40517e0e4a41151db478a9f288652690",
+      "checkedAt": "2026-12-30T22:44:32.986Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "Notice.txt"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Open RV code base is licensed pursuant to Apache 2.0, except as otherwise required by the specific licenses of components of the code base.  A non-exhaustive list of components which deviate from the requirements of Apache 2.0 are listed in [Notice.txt](Notice.txt)\n\n   \n                                 Apache License",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Open RV\n\n---\n\n[![Open RV](docs/images/OpenRV_icon.png)](https://github.com/AcademySoftwareFoundation/OpenRV.git)\n---\n\n![Supported Versions](https://img.shields.io/badge/python-3.11-blue)\n[![Supported VFX Platform Versions](https://img.shields.io/badge/vfx%20platform-2025-lightgrey.svg)](http://www.vfxplatform.com/)\n[![docs](https://readthedocs.org/projects/aswf-openrv/badge/?version=latest)](https://aswf-openrv.readthedocs.io/en/latest)\n\n## Overview\n\nOpen RV is an image and sequence viewer for VFX and animation artists.\nOpen RV is high-performant, hardware accelerated, and pipeline-friendly.\n\n[Open RV Documentation on Read the Docs](https://aswf-openrv.readthedocs.io/en/latest/)\n\n## Cloning the repository\n\nThe quickest way to download OpenRV's source code is to clone this repository.\n\n```bash\n# Don't forget the --recursive flag! \ngit clone --recursive https://github.com/AcademySoftwareFoundation/OpenRV.git\n```\n\nHowever, if you'd like to actually build Open RV or contribute to the project, we recommend you follow the instructions below *before* cloning the repository, as it involves quite a lot more setup than just cloning. If that's your case, skip this step for now, we'll get to cloning in a bit.\n\n## Contributing to Open RV\n\nWe welcome community contributions. In general, to maximize your chances of successfully building and contributing to Open RV, you should:\n\n- Be very familiar with git/github and its usage.\n- Have your own github account, where you will fork this repository\n- Clone your forked repository instead of the main Open RV repository\n- Create a branch from your fork's 'main' branch before modifying code\n- Fix conflicts prior to creating a pull request\n- Update your branch (git pull, git rebase) before creating your pull request\n\nIf you're comfortable and",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-21T17:10:25Z",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:gafferhq/gaffer",
+    "name": "gaffer",
+    "title": "Node-based VFX application for lookdev, lighting, scene assembly, and render",
+    "description": "Node-based VFX application for lookdev, lighting, scene assembly, and render automation, with Python and OSL in the graph. Used in studio pipelines on Linux and Windows.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "GafferHQ/gaffer",
+    "source": "https://github.com/GafferHQ/gaffer",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "Node-based VFX application for lookdev, lighting, scene assembly, and render automation, with Python and OSL in the graph. Used in studio pipelines on Linux and Windows."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "8b267e049aedf5e2b139fc854285804a87e95e3f",
+      "checkedAt": "2026-12-30T22:44:33.941Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright (c) 2011-2019 John Haddon. All rights reserved.\nCopyright (c) 2011-2019 Image Engine Design Inc. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redistributions of source code must retai",
+      "readmePath": "README.md",
+      "readmeExcerpt": "![Gaffer Logo](resources/GafferLogo.svg)\n\n# Gaffer #\n\nGaffer is a VFX application that enables look developers, lighters, and compositors to easily build, tweak, iterate, and render scenes. Gaffer supports in-application scripting in Python and [OSL](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage), so VFX artists and technical directors can design shaders, automate processes, and build production workflows.\n\nAn open-source project, Gaffer also provides an application framework for studios to design and create their own VFX production pipeline tools. Built using the [Cortex](https://github.com/ImageEngine/cortex) libraries, Gaffer ships with a multi-threaded, deferred evaluation engine and a flexible user interface framework.\n\nMore information about Gaffer and its use in studios can be found at [GafferHQ](https://gafferhq.org).\n\nUsers can learn how to use Gaffer through the [documentation](https://gafferhq.org/documentation).\n\nDeveloper notes are available on the [Gaffer developer wiki](https://github.com/GafferHQ/gaffer/wiki).\n\nParticipating in the Gaffer community requires abiding by the project's [Code of Conduct](CODE_OF_CONDUCT.md).\n\n\n## Download ##\n\nCompiled binary releases are available for download from the [releases page](https://github.com/GafferHQ/gaffer/releases).\n\nGaffer is officially supported and tested on **Linux** (RHEL/Rocky/AlmaLinux 9) and **Windows** (Windows 10/11).\n\n\n## Building ##\n\n[![CI](https://github.com/GafferHQ/gaffer/workflows/CI/badge.svg)](https://github.com/GafferHQ/gaffer/actions?query=workflow%3ACI)\n\nGaffer targets the [VFX Reference Platform](https://vfxplatform.com). We are currently on **CY2025**. Aside from general platform development packages, we specifically require the following tools that may not be installed ",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-25T03:07:31Z",
+    "homepage": "http://www.gafferhq.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:datarhei/restreamer",
+    "name": "restreamer",
+    "title": "Self-hosted live streaming server with a visual UI: take RTMP/SRT from OBS and",
+    "description": "Self-hosted live streaming server with a visual UI: take RTMP/SRT from OBS and republish to YouTube, Twitch, Facebook, Vimeo, or another Wowza-style destination.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "datarhei/restreamer",
+    "source": "https://github.com/datarhei/restreamer",
+    "origin": "github",
+    "keywords": [
+      "ffmpeg",
+      "ffmpeg-api",
+      "ffmpeg-server",
+      "h264",
+      "hls",
+      "multi-streaming-server",
+      "obs",
+      "rest-api",
+      "rtmp",
+      "rtsp",
+      "rtsp-server",
+      "srt",
+      "streaming",
+      "streaming-server",
+      "streaming-video",
+      "twitch-livestream",
+      "video",
+      "video-streaming",
+      "videohoster",
+      "youtube-livestream"
+    ],
+    "possibilities": [
+      "Self-hosted live streaming server with a visual UI: take RTMP/SRT from OBS and republish to YouTube, Twitch, Facebook, Vimeo, or another Wowza-style destination."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Apache-2.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "fd12aee2a289e9be4fbf45fc1dfa50838cfb149f",
+      "checkedAt": "2026-12-30T22:44:34.833Z",
+      "license": "Apache-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined b",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<h1 align=\"center\">Restreamer</h1>\n<h3 align=\"center\">A really nice and free alternative for handling live streams.</h3>\n<p align=\"center\">\n<a href=\"https://github.com/datarhei/restreamer/blob/2.x/LICENSE\" target=\"_blank\"><img src=\"https://img.shields.io/github/license/datarhei/restreamer\" alt=\"License\" /></a>\n<a href=\"https://github.com/datarhei/restreamer/releases\" target=\"_blank\"><img src=\"https://img.shields.io/github/v/release/datarhei/restreamer?include_prereleases\" alt=\"License\" /></a>\n<a href=\"https://hub.docker.com/r/datarhei/restreamer\" target=\"_blank\"><img src=\"https://img.shields.io/docker/pulls/datarhei/restreamer\" alt=\"Docker pulls\" /></a>\n<a href=\"https://docs.datarhei.com/restreamer/getting-started/quick-start\" target=\"_blank\"><img src=\"https://img.shields.io/badge/documentation-get%20started-green\" alt=\"Documentation\" /></a>\n</p>\n<p align=\"center\"><a href=\"https://demo.datarhei.com/ui\" target=\"_blank\">Try live demo</a><br />\n<a href=\"https://demo.datarhei.com/ui\" target=\"_blank\"><img src=\"https://img.shields.io/badge/username-admin-blue\" alt=\"demo username\" /></a>\n<a href=\"https://demo.datarhei.com/ui\" target=\"_blank\"><img src=\"https://img.shields.io/badge/password-demo-blue\" alt=\"demo password\" /></a>\n\n<p align=\"center\">\n  <a href=\"https://datarhei.com\">\n    <img src=\"https://github.com/datarhei/restreamer/blob/2.x/readme-promo.gif\" alt=\"Restreamer Promo Video\" />\n  </a>\n</p>\n\n<p align=\"center\">Self-hosting solution to stream live to your website and publish to many like YouTube-Live, Twitter, Twitch, Vimeo, and other platforms or services. Our Docker-Image is easy to install and runs on Linux environments (MacOS/Windows by Docker Desktop). Moreover, combine the Restreamer with single-board computers like Raspberry Pi or GPU powered systems for Video-E",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-05-22T06:57:59Z",
+    "homepage": "https://docs.datarhei.com/restreamer/",
+    "defaultBranch": "2.x"
+  },
+  {
+    "id": "github:paulpacifico/shutter-encoder",
+    "name": "shutter-encoder",
+    "title": "FFmpeg GUI for editors: transcode to H.264/HEVC/ProRes/DNxHR/AV1, lossless cut, remux,",
+    "description": "FFmpeg GUI for editors: transcode to H.264/HEVC/ProRes/DNxHR/AV1, lossless cut, remux, burn subtitles, apply LUTs, and batch a queue on Windows, macOS, and Linux.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "paulpacifico/shutter-encoder",
+    "source": "https://github.com/paulpacifico/shutter-encoder",
+    "origin": "github",
+    "keywords": [
+      "converter-app",
+      "ffmpeg",
+      "ffmpeg-gui",
+      "java",
+      "multiplatform",
+      "video-transcoding"
+    ],
+    "possibilities": [
+      "FFmpeg GUI for editors: transcode to H.264/HEVC/ProRes/DNxHR/AV1, lossless cut, remux, burn subtitles, apply LUTs, and batch a queue on Windows, macOS, and Linux."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "1c373ac9b5536251f6afd4b95425c766c4107fc7",
+      "checkedAt": "2026-12-30T22:44:35.690Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# 🎬 Shutter Encoder\n\n![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fwww.shutterencoder.com%2Fdownloads-badge.php%3Fcolor%3De05d44%26labelColor%3D555&style=flat-square&v=1)\n[![GitHub stars](https://img.shields.io/github/stars/paulpacifico/shutter-encoder?style=flat-square&color=f1c40f&labelColor=555)](https://github.com/paulpacifico/shutter-encoder/stargazers)\n[![GitHub license](https://img.shields.io/github/license/paulpacifico/shutter-encoder?style=flat-square)](LICENSE)\n[![GitHub last commit](https://img.shields.io/github/last-commit/paulpacifico/shutter-encoder?style=flat-square&color=2ea44f&labelColor=555)](https://github.com/paulpacifico/shutter-encoder/commits)\n\n<img src=\"https://www.shutterencoder.com/wp-content/uploads/2026/08/Shutter-Encoder-interface-cuts-2026.webp\">\n\n## 📌 Overview\n\nShutter Encoder is a **free and open-source** media transcoding, conversion, and processing application built on top of **FFmpeg**.  \nIt is designed for video editors, post-production professionals, and advanced users who require reliable, reproducible, and transparent media workflows through a graphical interface.\n\nThe application supports **batch processing**, **presets**, and **lossless operations**, making it suitable for both quick conversions and complex production pipelines.\n\n---\n\n## ✨ Features\n\n### 🎞️ Media Encoding and Conversion\n\n- Video, audio, and image transcoding using FFmpeg\n- Support for common and professional codecs (H.264, H.265, ProRes, DNxHR, AV1, VP9, etc.)\n- Container remuxing without re-encoding\n- Image sequence generation and conversion\n\n### ♾️ Lossless Operations\n\n- Lossless cut and trim\n- Audio track replacement and removal\n- Stream extraction and remuxing\n- Subtitle extraction and multiplexing\n\n### 🛠️ Editing and Processing Tools\n\n- S",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:21:59Z",
+    "homepage": "https://www.shutterencoder.com",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:triliumnext/trilium",
+    "name": "Trilium",
+    "title": "A hierarchical personal wiki for large note collections: cloning notes into several",
+    "description": "A hierarchical personal wiki for large note collections: cloning notes into several places, full-text search, tables/math/code, and optional per-note encryption.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "TriliumNext/Trilium",
+    "source": "https://github.com/TriliumNext/Trilium",
+    "origin": "github",
+    "keywords": [
+      "electron",
+      "electron-app",
+      "knowledge-base",
+      "knowledge-graph",
+      "knowledge-management",
+      "knowledge-management-graph",
+      "local-first",
+      "note-managment",
+      "note-taker",
+      "note-taking",
+      "notebook",
+      "notes",
+      "notes-app",
+      "personal-knowledge-base",
+      "personal-wiki",
+      "scriptable",
+      "self-hosted",
+      "self-hosting",
+      "wiki"
+    ],
+    "possibilities": [
+      "A hierarchical personal wiki for large note collections: cloning notes into several places, full-text search, tables/math/code, and optional per-note encryption."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "887f1a6e97a42a88cd5cdc58f18d3ec0de1ce5e5",
+      "checkedAt": "2026-12-30T22:44:36.565Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Trilium Notes\n\n[![Latest release](https://img.shields.io/github/v/release/TriliumNext/Trilium)](https://github.com/TriliumNext/Trilium/releases/latest) [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/triliumnext/trilium/total)](https://github.com/TriliumNext/Trilium/releases) [![Docker Pulls](https://img.shields.io/docker/pulls/triliumnext/trilium)](https://hub.docker.com/r/triliumnext/trilium) [![License](https://img.shields.io/github/license/TriliumNext/Trilium)](https://github.com/TriliumNext/Trilium/blob/main/LICENSE) [![GitHub Sponsors](https://img.shields.io/github/sponsors/eliandoran)](https://github.com/sponsors/eliandoran) [![LiberaPay patrons](https://img.shields.io/liberapay/patrons/ElianDoran)](https://liberapay.com/ElianDoran)\n\n<!-- translate:off -->\n<!-- LANGUAGE SWITCHER -->\n[Arabic](./docs/README-ar.md) | [Chinese (Simplified Han script)](./docs/README-ZH_CN.md) | [Chinese (Traditional Han script)](./docs/README-ZH_TW.md) | [Czech](./docs/README-cs.md) | [English (United Kingdom)](./docs/README-en_GB.md) | [English](./docs/README.md) | [French](./docs/README-fr.md) | [German](./docs/README-de.md) | [Greek](./docs/README-el.md) | [Indonesian](./docs/README-id.md) | [Irish](./docs/README-ga.md) | [Italian](./docs/README-it.md) | [Japanese](./docs/README-ja.md) | [Korean](./docs/README-ko.md) | [Persian](./docs/README-fa.md) | [Polish](./docs/README-pl.md) | [Romanian](./docs/README-ro.md) | [Russian](./docs/README-ru.md) | [Spanish](./docs/README-es.md) | [Turkish](./docs/README-tr.md) | [Ukrainian](./docs/README-uk.md) | [Urdu](./docs/README-ur.md) | [Uyghur](./docs/README-ug.md) | [Vietnamese](./docs/README-vi.md)\n<!-- translate:on -->\n\nTrilium Notes (sometimes misspelled \"Trillium Notes\") is a free and open-sour",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:02:02Z",
+    "homepage": "https://triliumnotes.org",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/TriliumNext/Trilium/887f1a6e97a42a88cd5cdc58f18d3ec0de1ce5e5/docs/app.png",
+      "creditUrl": "https://github.com/TriliumNext/Trilium/blob/887f1a6e97a42a88cd5cdc58f18d3ec0de1ce5e5/README.md",
+      "creditLabel": "Screenshot · TriliumNext/Trilium",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:ffmpeg/ffmpeg",
+    "name": "FFmpeg",
+    "title": "The command-line multimedia engine: convert, cut, mux, filter, and encode almost any",
+    "description": "The command-line multimedia engine: convert, cut, mux, filter, and encode almost any video or audio format. Most open editors and converters wrap this library.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "FFmpeg/FFmpeg",
+    "source": "https://github.com/FFmpeg/FFmpeg",
+    "origin": "github",
+    "keywords": [
+      "audio",
+      "c",
+      "ffmpeg",
+      "fft",
+      "hevc",
+      "hls",
+      "matroska",
+      "mp4",
+      "mpeg",
+      "multimedia",
+      "rtmp",
+      "rtsp",
+      "streaming",
+      "video",
+      "webm"
+    ],
+    "possibilities": [
+      "The command-line multimedia engine: convert, cut, mux, filter, and encode almost any video or audio format. Most open editors and converters wrap this library."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "cf5d3bd7cd0158ace938895f8c5bda4fd948b50b",
+      "checkedAt": "2026-12-30T22:44:37.275Z",
+      "license": null,
+      "licensePath": "LICENSE.md",
+      "additionalLicensePaths": [
+        "COPYING.GPLv2",
+        "COPYING.GPLv3",
+        "COPYING.LGPLv2.1",
+        "COPYING.LGPLv3"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "# License\n\nMost files in FFmpeg are under the GNU Lesser General Public License version 2.1\nor later (LGPL v2.1+). Read the file `COPYING.LGPLv2.1` for details. Some other\nfiles have MIT/X11/BSD-style licenses. In combination the LGPL v2.1+ applies to\nFFmpeg.\n\nSome optional parts of FFmpeg are licensed under the GNU Ge",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# FFmpeg README\n\nFFmpeg is a collection of libraries and tools to process multimedia content\nsuch as audio, video, subtitles and related metadata.\n\n## Libraries\n\n* `libavcodec` provides implementation of a wider range of codecs.\n* `libavformat` implements streaming protocols, container formats and basic I/O access.\n* `libavutil` includes hashers, decompressors and miscellaneous utility functions.\n* `libavfilter` provides means to alter decoded audio and video through a directed graph of connected filters.\n* `libavdevice` provides an abstraction to access capture and playback devices.\n* `libswresample` implements audio mixing and resampling routines.\n* `libswscale` implements color conversion and scaling routines.\n\n## Tools\n\n* [ffmpeg](https://ffmpeg.org/ffmpeg.html) is a command line toolbox to\n  manipulate, convert and stream multimedia content.\n* [ffplay](https://ffmpeg.org/ffplay.html) is a minimalistic multimedia player.\n* [ffprobe](https://ffmpeg.org/ffprobe.html) is a simple analysis tool to inspect\n  multimedia content.\n* Additional small tools such as `aviocat`, `ismindex` and `qt-faststart`.\n\n## Documentation\n\nThe offline documentation is available in the **doc/** directory.\n\nThe online documentation is available in the main [website](https://ffmpeg.org)\nand in the [wiki](https://trac.ffmpeg.org).\n\n### Examples\n\nCoding examples are available in the **doc/examples** directory.\n\n## License\n\nFFmpeg codebase is mainly LGPL-licensed with optional components licensed under\nGPL. Please refer to the LICENSE file for detailed information.\n\n## Contributing\n\nPatches should be submitted to [Forgejo](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls) or the [ffmpeg-devel mailing list](https://lists.ffmpeg.org/mailman3/lists/ffmpeg-devel.ffmpeg.org/) using `git format-patch` or `g",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:53:04Z",
+    "homepage": "https://ffmpeg.org/",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:siyuan-note/siyuan",
+    "name": "siyuan",
+    "title": "A privacy-first, self-hosted knowledge workspace with bidirectional links, block-level",
+    "description": "A privacy-first, self-hosted knowledge workspace with bidirectional links, block-level notes, and local-first files you can keep entirely on your own machine.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "siyuan-note/siyuan",
+    "source": "https://github.com/siyuan-note/siyuan",
+    "origin": "github",
+    "keywords": [
+      "ai-agent",
+      "knowledge-base",
+      "local-first",
+      "markdown",
+      "mcp",
+      "mindmap",
+      "note-taking",
+      "self-hosted",
+      "siyuan",
+      "workspace"
+    ],
+    "possibilities": [
+      "A privacy-first, self-hosted knowledge workspace with bidirectional links, block-level notes, and local-first files you can keep entirely on your own machine."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "44355b20959fb68dae34639cb940563c0486c399",
+      "checkedAt": "2026-12-30T22:44:38.041Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Installation Package\n\n- [B3log](https://b3log.org/siyuan/en/download.html)\n- [GitHub](https://github.com/siyuan-note/siyuan/releases)\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:30:04Z",
+    "homepage": "https://b3log.org/siyuan",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:handbrake/handbrake",
+    "name": "HandBrake",
+    "title": "Desktop transcoder with presets for ripping and compressing video to MP4, MKV, or WebM",
+    "description": "Desktop transcoder with presets for ripping and compressing video to MP4, MKV, or WebM using FFmpeg, x264, x265, and SVT-AV1. Batch queue on Windows, macOS, and Linux.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "HandBrake/HandBrake",
+    "source": "https://github.com/HandBrake/HandBrake",
+    "origin": "github",
+    "keywords": [
+      "gplv2",
+      "multi-platform",
+      "video-transcoding"
+    ],
+    "possibilities": [
+      "Desktop transcoder with presets for ripping and compressing video to MP4, MKV, or WebM using FFmpeg, x264, x265, and SVT-AV1. Batch queue on Windows, macOS, and Linux."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "0e3cde638eb62e53d13b609ef5928748a5d8b087",
+      "checkedAt": "2026-12-30T22:44:38.934Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "COPYING"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "HandBrake License\n\nMost files in HandBrake are under the GNU General Public License Version 2\n(GPLv2) license; read the file COPYING for details.\n\nSome files are under the GNU General Public License Version 2 or any later\nversion (GPLv2+), the GNU Lesser General Public License Version 2.1 or any later\nversion (LGPLv2.1",
+      "readmePath": "README.markdown",
+      "readmeExcerpt": "# HandBrake [![macOS Build](https://github.com/HandBrake/HandBrake/workflows/macOS%20build/badge.svg)](https://github.com/HandBrake/HandBrake/actions?query=workflow%3A%22macOS+build%22) [![Windows Build](https://github.com/HandBrake/HandBrake/workflows/Windows%20Build/badge.svg)](https://github.com/HandBrake/HandBrake/actions?query=workflow%3A%22Windows+Build%22) [![Linux Build](https://github.com/HandBrake/HandBrake/workflows/Linux%20Build/badge.svg)](https://github.com/HandBrake/HandBrake/actions?query=workflow%3A%22Linux+Build%22)\n\n\nHandBrake is an open-source video transcoder available for Linux, Mac, and Windows, licensed under the [GNU General Public License (GPL) Version 2](LICENSE).\n\nHandBrake takes videos you already have and makes new ones that work on your mobile phone, tablet, TV media player, game console, computer, or web browser—nearly anything that supports modern video formats.\n\nHandBrake works with most common video files and formats, including ones created by consumer and professional video cameras, mobile devices such as phones and tablets, game and computer screen recordings, and DVD and Blu-ray discs. HandBrake leverages tools such as FFmpeg, x264, and x265, SVT-AV1 to create new MP4, MKV or WebM video files from these *Sources*.\n\nFor information on downloading, building/installing, and using HandBrake, see the official [HandBrake Documentation](https://handbrake.fr/docs).\n\n## Community Support\n\nFor information on HandBrake's community support channels, please see [Community Support](https://handbrake.fr/docs/en/latest/help/community-support.html).\n\nPlease familiarise yourself with our [code of conduct](https://github.com/HandBrake/HandBrake/blob/master/CODE_OF_CONDUCT.md).\n\n## Contributing\n\nWe welcome most contributions. While it is our goal to al",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:12:06Z",
+    "homepage": "https://handbrake.fr",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:grizzlypeak3d/djv",
+    "name": "DJV",
+    "title": "High bit-depth EXR sequence player for film and VFX: frame-accurate dailies, A/B",
+    "description": "High bit-depth EXR sequence player for film and VFX: frame-accurate dailies, A/B wipes, OpenTimelineIO timelines, and OpenColorIO. Linux, macOS, Windows.",
+    "category": "Video, Film & Animation",
+    "categoryIds": [
+      "video"
+    ],
+    "art": "media",
+    "repo": "grizzlypeak3d/DJV",
+    "source": "https://github.com/grizzlypeak3d/DJV",
+    "origin": "github",
+    "keywords": [
+      "cineon",
+      "dpx",
+      "graphics",
+      "jpeg",
+      "openexr",
+      "playback",
+      "player",
+      "png",
+      "quicktime",
+      "tga",
+      "tiff",
+      "vfx",
+      "viewer"
+    ],
+    "possibilities": [
+      "High bit-depth EXR sequence player for film and VFX: frame-accurate dailies, A/B wipes, OpenTimelineIO timelines, and OpenColorIO. Linux, macOS, Windows."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "BSD-3-Clause",
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e380e687ece315e9f4dad823a4ba49876d0da1c8",
+      "checkedAt": "2026-12-30T22:44:39.853Z",
+      "license": "BSD-3-Clause",
+      "licensePath": "LICENSE.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "Copyright Contributors to the DJV project.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions, and the following disclaimer.\n*",
+      "readmePath": "README.md",
+      "readmeExcerpt": "[![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)\n[![Build Status](https://github.com/grizzlypeak3d/DJV/actions/workflows/ci-workflow.yml/badge.svg)](https://github.com/grizzlypeak3d/DJV/actions/workflows/ci-workflow.yml)\n[![PyPI](https://img.shields.io/pypi/v/DJV-viewer.svg)](https://pypi.org/project/DJV-viewer/)\n\n# ![DJV Icon](https://raw.githubusercontent.com/grizzlypeak3d/DJV/main/etc/Icons/DJV_Icon_32.png)&nbsp;DJV\n\nDJV is a free, open source media player built for professional image review. Real-time, high bit-depth EXR playback, A/B comparison, OTIO color management and more. \nNever compromise on your renders again.\n\n**[DJV Studio](https://grizzlypeak3d.com/djv-studio/?utm_source=github&utm_medium=readme&utm_campaign=djv-studio)**, the commercial version of\nDJV, adds H.264, HEVC, ProRes and AAC playback and Blackmagic Design video\noutput.\n\nFeatures:\n* Support for high resolution and high bit depth images\n* A/B comparison with wipe, overlay, and difference modes\n* Timeline support with OpenTimelineIO\n* Color management with OpenColorIO\n* Multi-track audio with variable speed and reverse playback\n* Experimental support for USD files\n* Available for Linux, macOS, and Windows\n\n[Documentation](https://grizzlypeak3d.github.io/DJV/index.html)\n\nExample of two images being compared with a wipe:\n\n![Screenshot](https://raw.githubusercontent.com/grizzlypeak3d/DJV/main/etc/Images/djv_screenshot1.png)\n\nExample of two images being compared with a horizontal layout:\n\n![Screenshot](https://raw.githubusercontent.com/grizzlypeak3d/DJV/main/etc/Images/djv_screenshot2.png)\n\n\n## Downloads\n\nPackages for Linux, macOS, and Windows are on the\n[releases page](https://github.com/grizzlypeak3d/DJV/releases). DJV can also",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:38:04Z",
+    "homepage": "https://grizzlypeak3d.github.io/DJV",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/grizzlypeak3d/DJV/e380e687ece315e9f4dad823a4ba49876d0da1c8/etc/Images/djv_screenshot1.png",
+      "creditUrl": "https://github.com/grizzlypeak3d/DJV/blob/e380e687ece315e9f4dad823a4ba49876d0da1c8/README.md",
+      "creditLabel": "Screenshot · grizzlypeak3d/DJV",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:ganelson/inform",
+    "name": "inform",
+    "title": "A natural-language authoring system for parser-style interactive fiction (text",
+    "description": "A natural-language authoring system for parser-style interactive fiction (text adventures), including the compiler and supporting materials.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "ganelson/inform",
+    "source": "https://github.com/ganelson/inform",
+    "origin": "github",
+    "keywords": [
+      "interactive-fiction",
+      "natural-language",
+      "programming-language"
+    ],
+    "possibilities": [
+      "A natural-language authoring system for parser-style interactive fiction (text adventures), including the compiler and supporting materials."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "Artistic-2.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "unknown",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "5c7ba42b74db69b93b1290453c65189fa60cfc67",
+      "checkedAt": "2026-12-30T22:44:40.686Z",
+      "license": "Artistic-2.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The Artistic License 2.0\n\n\t    Copyright (c) 2000-2006, The Perl Foundation.\n\n     Everyone is permitted to copy and distribute verbatim copies\n      of this license document, but changing it is not allowed.\n\nPreamble\n\nThis license establishes the terms under which a given free software\nPackage may be copied, modified,",
+      "readmePath": "README.md",
+      "readmeExcerpt": "# Inform 7\n\n[Version](notes/versioning.md): 10.2.0-beta+6Y13 'Krypton' (24 June 2026)\n\n## About Inform\n\nInform is a programming language for creating interactive fiction, using natural\nlanguage syntax. Using natural language and drawing on ideas from linguistics\nand from literate programming, Inform is widely used as a medium for literary\nwriting, as a prototyping tool in the games industry, and in education, both at\nschool and university level (where Inform is often assigned material for courses\non digital narrative). It has several times ranked in the top 100 most\ninfluential programming languages according to the TIOBE index. Created in April\n2006, it was open-sourced in April 2022.\n\nInform is itself a literate program ([written with inweb](https://github.com/ganelson/inweb)),\none of the largest in the world. This means that a human-readable form of the\ncode is continuously maintained alongside it: see &#9733; [Inform: The Program](https://ganelson.github.io/inform)\n\nSoftware in this repository is [copyright Graham Nelson 2006-2022](notes/copyright.md)\nexcept where otherwise stated, and available under the [Artistic License 2.0](https://opensource.org/licenses/Artistic-2.0).\n\nTo consult...                     | Turn to...\n--------------------------------- | -----------------------------------------\nBrief news about ongoing work     | [notes/working_notes.md](notes/working_notes.md)\nLicencing and copyright policy    | [notes/copyright.md](notes/copyright.md)\nBranching and versioning policy   | [notes/versioning.md](notes/versioning.md)\nLanguage evolution policy         | [https://github.com/ganelson/inform-evolution](https://github.com/ganelson/inform-evolution)\nVersion history and release notes | [notes/version_history.md](notes/version_history.md)\nPending changes no",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-06-24T16:52:59Z",
+    "defaultBranch": "master"
+  },
+  {
+    "id": "github:suitenumerique/docs",
+    "name": "docs",
+    "title": "A web-native collaborative editor for structured documents and sub-documents with",
+    "description": "A web-native collaborative editor for structured documents and sub-documents with real-time editing and full ownership of the data (Django + React).",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "suitenumerique/docs",
+    "source": "https://github.com/suitenumerique/docs",
+    "origin": "github",
+    "keywords": [
+      "blocknotejs",
+      "collaborative",
+      "django",
+      "documentation",
+      "g2g",
+      "government",
+      "knowledge",
+      "knowledge-base",
+      "mit",
+      "mit-license",
+      "opensource",
+      "reactjs",
+      "realtime-collaboration",
+      "self-hosted",
+      "wiki",
+      "yjs"
+    ],
+    "possibilities": [
+      "A web-native collaborative editor for structured documents and sub-documents with real-time editing and full ownership of the data (Django + React)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9d18b99f064247302847b67c275fdf7e5bce24a4",
+      "checkedAt": "2026-12-30T22:44:41.551Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2023 Direction Interministérielle du Numérique - Gouvernement Français\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Prerequisites\n\n- Docker\n- Docker Compose\n- GNU Make\n- Node.js with `npx`, only to generate the agent skills with `make skills`\n\nVerify installation:\n\n```bash\ndocker -v\ndocker compose version\n```\n\n> If you encounter permission errors, you may need to use `sudo`, or add your user to the `docker` group.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T15:12:45Z",
+    "homepage": "https://docs.la-suite.eu/",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/suitenumerique/docs/9d18b99f064247302847b67c275fdf7e5bce24a4/documentation/assets/mirabeau.png",
+      "creditUrl": "https://github.com/suitenumerique/docs/blob/9d18b99f064247302847b67c275fdf7e5bce24a4/README.md",
+      "creditLabel": "Screenshot · suitenumerique/docs",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:sigil-ebook/sigil",
+    "name": "Sigil",
+    "title": "A desktop EPUB 2/3 editor with code and preview views for cleaning body text, tables",
+    "description": "A desktop EPUB 2/3 editor with code and preview views for cleaning body text, tables of contents, covers, and ebook metadata.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "Sigil-Ebook/Sigil",
+    "source": "https://github.com/Sigil-Ebook/Sigil",
+    "origin": "github",
+    "keywords": [],
+    "possibilities": [
+      "A desktop EPUB 2/3 editor with code and preview views for cleaning body text, tables of contents, covers, and ebook metadata."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "install",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "a603dfdcaa8b8a1ea1b61ac535a75e39e7dce280",
+      "checkedAt": "2026-12-30T22:44:42.356Z",
+      "license": "GPL-3.0",
+      "licensePath": "COPYING.txt",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Genera",
+      "readmePath": "README.md",
+      "readmeExcerpt": "Sigil\n=====\n\nSigil is a free, open source, multi-platform ebook editor that uses\nQt6 (and QtWebEngine). It is designed to edit books in ePub format (both ePub 2 and ePub 3).\n\n\nLinks\n=====\n\n* Its website is located at http://sigil-ebook.com\n\n* Its current code repository is located at https://github.com/Sigil-Ebook/Sigil\n\n* Translations are located at https://explore.transifex.com/zdpo/sigil/\n\n* Support forums are located at http://www.mobileread.com/forums\n    Select Sigil from the list of main forums\n\n* Sigil Plugin Index (hosted by www.mobileread.com) at \n    http://www.mobileread.com/forums/showthread.php?t=247431\n\n* Sigil User Guide is located at https://github.com/Sigil-Ebook/sigil-user-guide/releases/latest\n\n* An online version of the User Guide is available at: https://sigil-ebook.com/sigil-user-guide\n\nIssue Tracker\n=============\n\nPlease do not use the issue tracker to ask questions or suggest new features.  Both of the main developers\nof Sigil monitor the Sigil Forum at https://www.mobileread.com/forums.\nAll questions and feature requests should be directed there so that other interested users can help or comment.\n\nIssue tracking is intended for discussion around issues with the code. \nIt is also intended for actual bug tracking.\n\nFeature requests opened on the issue tracker will be closed.\n\n\nLinux Build and Install\n=======================\n\nStarting with Sigil 2.3.0, Qt6.4 is the minimum requirement to build Sigil. You'll need to use an older version if you need to build with Qt5.\n\nFor newer Linux systems like Ubuntu 23.04 (and its derivatives), or Arch Linux, or Debian Trixie or Unstable, you should be able to compile Sigil using repo-provided dependencies. Instructions for doing so can be found in:\n\n> [docs/Building_on_Linux.md](./docs/Building_on_Linux.md)\n\nT",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T16:34:05Z",
+    "defaultBranch": "master",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Sigil-Ebook/Sigil/a603dfdcaa8b8a1ea1b61ac535a75e39e7dce280/docs/screencaps/preview_inspector.png?raw=true",
+      "creditUrl": "https://github.com/Sigil-Ebook/Sigil/blob/a603dfdcaa8b8a1ea1b61ac535a75e39e7dce280/README.md",
+      "creditLabel": "Screenshot · Sigil-Ebook/Sigil",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:readest/readest",
+    "name": "readest",
+    "title": "A modern cross-platform ebook reader (desktop, mobile, and web) for immersive reading",
+    "description": "A modern cross-platform ebook reader (desktop, mobile, and web) for immersive reading with library tools, annotations, and sync.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "readest/readest",
+    "source": "https://github.com/readest/readest",
+    "origin": "github",
+    "keywords": [
+      "calibre",
+      "calibre-plugin",
+      "cross-platform",
+      "crosspoint-plugin",
+      "ebook",
+      "ebook-reader",
+      "epub",
+      "foliate",
+      "kindle",
+      "koreader",
+      "koreader-plugin",
+      "mobi",
+      "nextjs",
+      "opds",
+      "pdf",
+      "reader",
+      "sync",
+      "tauri",
+      "tts",
+      "webdav"
+    ],
+    "possibilities": [
+      "A modern cross-platform ebook reader (desktop, mobile, and web) for immersive reading with library tools, annotations, and sync."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "9747f1da49a5aed9c7d111acce0072a2a3fd69a5",
+      "checkedAt": "2026-12-30T22:44:50.017Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n  <a href=\"https://readest.com?utm_source=github&utm_medium=referral&utm_campaign=readme\" target=\"_blank\">\n    <img src=\"https://github.com/readest/readest/blob/main/apps/readest-app/src-tauri/icons/icon.png?raw=true\" alt=\"Readest Logo\" width=\"20%\" />\n  </a>\n  <h1>Readest</h1>\n  <br>\n\n[Readest][link-website] is an open-source ebook reader designed for immersive and deep reading experiences. Built as a modern rewrite of [Foliate](https://github.com/johnfactotum/foliate), it leverages [Next.js 16](https://github.com/vercel/next.js) and [Tauri v2](https://github.com/tauri-apps/tauri) to deliver a smooth, cross-platform experience across macOS, Windows, Linux, Android, iOS, and the Web.\n\n[![Website][badge-website]][link-website]\n[![Web App][badge-web-app]][link-web-readest]\n[![OS][badge-platforms]][link-website]\n<br>\n[![Discord][badge-discord]][link-discord]\n[![Reddit][badge-reddit]][link-reddit]\n[![AGPL Licence][badge-license]](LICENSE)\n[![Language Coverage][badge-language-coverage]][link-locales]\n[![Donate][badge-donate]][link-donate]\n[![Latest release][badge-release]][link-gh-releases]\n[![Last commit][badge-last-commit]][link-gh-commits]\n[![Commits][badge-commit-activity]][link-gh-pulse]\n[![][badge-hellogithub]][link-hellogithub]\n[![Ask DeepWiki][badge-deepwiki]][link-deepwiki]\n\n</div>\n\n<p align=\"center\">\n  <a href=\"#features\">Features</a> •\n  <a href=\"#planned-features\">Planned Features</a> •\n  <a href=\"#screenshots\">Screenshots</a> •\n  <a href=\"#downloads\">Downloads</a> •\n  <a href=\"#documentation\">Documentation</a> •\n  <a href=\"#getting-started\">Getting Started</a> •\n  <a href=\"#troubleshooting\">Troubleshooting</a> •\n  <a href=\"#support\">Support</a> •\n  <a href=\"#license\">License</a>\n</p>\n\n<div align=\"center\">\n  <a href=\"https://readest.com\" targe",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T21:33:43Z",
+    "homepage": "https://readest.com",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/readest/readest/9747f1da49a5aed9c7d111acce0072a2a3fd69a5/data/screenshots/landing_all_platforms.png",
+      "creditUrl": "https://github.com/readest/readest/blob/9747f1da49a5aed9c7d111acce0072a2a3fd69a5/README.md",
+      "creditLabel": "Screenshot · readest/readest",
+      "kind": "screenshot"
+    }
+  },
+  {
+    "id": "github:typst/typst",
+    "name": "typst",
+    "title": "A markup typesetting system that compiles documents to PDF with math,",
+    "description": "A markup typesetting system that compiles documents to PDF with math, cross-references, and bibliographies, aimed at reports, papers, and print layouts.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "typst/typst",
+    "source": "https://github.com/typst/typst",
+    "origin": "github",
+    "keywords": [
+      "compiler",
+      "markup",
+      "typesetting",
+      "typst"
+    ],
+    "possibilities": [
+      "A markup typesetting system that compiles documents to PDF with math, cross-references, and bibliographies, aimed at reports, papers, and print layouts."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "172df910adba27499c471d187b2b4461ea109828",
+      "checkedAt": "2026-12-30T22:44:50.886Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "NOTICE"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mean the terms and conditions for use, reproduction,\n   and distribution as defined by Sections 1 throu",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\nTypst's CLI is available from different sources:\n\n- You can get sources and pre-built binaries for the latest release of Typst\n  from the [releases page][releases]. Download the archive for your platform and\n  place it in a directory that is in your `PATH`. To stay up to date with future\n  releases, you can simply run `typst update`.\n\n- You can install Typst through different package managers. Note that the\n  versions in the package managers might lag behind the latest release.\n  - Linux:\n      - View [Typst on Repology][repology]\n      - View [Typst's Snap][snap]\n  - macOS: `brew install typst`\n  - Windows: `winget install --id Typst.Typst`\n\n- If you have a [Rust][rust] toolchain installed, you can install\n  - the latest released Typst version with\n    `cargo install --locked typst-cli`\n  - a development version with\n    `cargo install --git https://github.com/typst/typst --locked typst-cli`\n\n- Nix users can\n  - use the `typst` package with `nix-shell -p typst`\n  - build and run the [Typst flake](https://github.com/typst/typst-flake) with\n    `nix run github:typst/typst-flake -- --version`.\n\n- Docker users can run a prebuilt image with\n  `docker run ghcr.io/typst/typst:latest --help`.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T05:59:44Z",
+    "homepage": "https://typst.app",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://user-images.githubusercontent.com/17899797/228031796-ced0e452-fcee-4ae9-92da-b9287764ff25.png",
+      "creditUrl": "https://github.com/typst/typst/blob/172df910adba27499c471d187b2b4461ea109828/README.md",
+      "creditLabel": "Project media · typst/typst",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:pagedjs/pagedjs",
+    "name": "pagedjs",
+    "title": "A browser library that paginates HTML/CSS into print pages so you can preview and",
+    "description": "A browser library that paginates HTML/CSS into print pages so you can preview and generate print-ready books, zines, and booklets from the web.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "pagedjs/pagedjs",
+    "source": "https://github.com/pagedjs/pagedjs",
+    "origin": "github",
+    "keywords": [
+      "html",
+      "paged-media",
+      "pdf",
+      "polyfill",
+      "printing",
+      "typesetting"
+    ],
+    "possibilities": [
+      "A browser library that paginates HTML/CSS into print pages so you can preview and generate print-ready books, zines, and booklets from the web."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "browser",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "74f84c194e7b9995a2875f3abff6d3246ecf627d",
+      "checkedAt": "2026-12-30T22:44:51.762Z",
+      "license": "MIT",
+      "licensePath": "LICENSE.md",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "The MIT License (MIT)\n\nCopyright (c) 2018 Adam Hyde\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publis",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<img style=\"display: block; margin: 5em 0 auto;\" src=\"assets/pagedjs.png\" alt=\"Paged.js logo - pagination in the browser\"/>\n\nPaged.js - Paged Media Tools\n===========\n\nCSS Paged Media layout, preview, and polyfill for the browser. Implements\nfeatures of the CSS [Paged Media](https://www.w3.org/TR/css-page-3/) and\n[Generated Content for Paged Media](https://www.w3.org/TR/css-gcpm-3/) modules.\n\nExamples:\n\n- [Alice's Adventures in Wonderland](https://pagedjs.github.io/pagedjs-examples/alice-in-wonderland/)\n- [Auroræ: Their Characters and Spectra](https://pagedjs.github.io/pagedjs-examples/aurorae/)\n- [Report on the Geology of the Henry Mountains](https://pagedjs.github.io/pagedjs-examples/henry-mountains/)\n- [Moby-Dick](https://pagedjs.github.io/pagedjs-examples/moby-dick/)\n\nMore sample publications are available at\n[pagedjs.github.io/pagedjs-examples](https://pagedjs.github.io/pagedjs-examples/)\nand in the [pagedjs-examples repository](https://github.com/pagedjs/pagedjs-examples).\n\n## Package\n\n> [!NOTE]\n> This is the upcoming 1.0 alpha release (`pagedjs@alpha`). Paged.js 0.5 remains `latest`, with ongoing development on the [`v0.5`](https://github.com/pagedjs/pagedjs/tree/v0.5) branch.\n\n```sh\nnpm install pagedjs@alpha\n```\n\n```js\nimport { PagedPreview } from \"pagedjs\";\n\nconst preview = new PagedPreview();\nconst flow = await preview.preview(content, [\"path/to/css/file.css\"], document.body);\nconsole.log(\"Rendered\", flow.fragments.length, \"pages.\");\n```\n\nUse the module for embedded previews. The polyfill paginates the entire document by default.\n\n```html\n<script type=\"module\">\n  import \"pagedjs\";\n</script>\n\n<paged-preview>\n  <template>\n    <article>…</article>\n  </template>\n</paged-preview>\n```\n\nOptions and events are documented in [`src/preview/PagedPreview.js`](src/preview/P",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T21:04:34Z",
+    "homepage": "https://pagedjs.org",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:lfnovo/open-notebook",
+    "name": "open-notebook",
+    "title": "A self-hosted NotebookLM-style research notebook: ingest PDFs, Office files, web",
+    "description": "A self-hosted NotebookLM-style research notebook: ingest PDFs, Office files, web pages, and video, then chat with cited sources (including local models).",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "lfnovo/open-notebook",
+    "source": "https://github.com/lfnovo/open-notebook",
+    "origin": "github",
+    "keywords": [
+      "assistant",
+      "learning",
+      "note-taking",
+      "notebook",
+      "notes-app",
+      "self-learning"
+    ],
+    "possibilities": [
+      "A self-hosted NotebookLM-style research notebook: ingest PDFs, Office files, web pages, and video, then chat with cited sources (including local models)."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "MIT",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "579728c6e7004ca4f328b742340a3331a4404112",
+      "checkedAt": "2026-12-30T22:44:52.587Z",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "MIT License\nCopyright (c) 2024 Luis Novo\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribut",
+      "readmePath": "README.md",
+      "readmeExcerpt": "### Prerequisites\n- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (macOS, Windows) or Docker Engine with the Compose plugin (Linux)\n- An API key from an AI provider, or a local model server such as Ollama. You add it in the UI, not in config files.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T15:39:16Z",
+    "homepage": "https://www.open-notebook.ai",
+    "defaultBranch": "main",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/lfnovo/open-notebook/579728c6e7004ca4f328b742340a3331a4404112/docs/assets/asset_list.png",
+      "creditUrl": "https://github.com/lfnovo/open-notebook/blob/579728c6e7004ca4f328b742340a3331a4404112/README.md",
+      "creditLabel": "Project media · lfnovo/open-notebook",
+      "kind": "media"
+    }
+  },
+  {
+    "id": "github:docmost/docmost",
+    "name": "docmost",
+    "title": "A self-hosted collaborative wiki with real-time editing, spaces, and permissions,",
+    "description": "A self-hosted collaborative wiki with real-time editing, spaces, and permissions, aimed as an open Confluence/Notion-style team knowledge base.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "docmost/docmost",
+    "source": "https://github.com/docmost/docmost",
+    "origin": "github",
+    "keywords": [
+      "ai",
+      "ai-agents",
+      "collaborative",
+      "confluence",
+      "document",
+      "documentation",
+      "documents",
+      "dot",
+      "dots",
+      "drawio",
+      "knowledge-base",
+      "mediawiki",
+      "miro",
+      "notion",
+      "notion-alternative",
+      "open-source",
+      "opensource",
+      "quip",
+      "realtime-collaboration",
+      "wiki"
+    ],
+    "possibilities": [
+      "A self-hosted collaborative wiki with real-time editing, spaces, and permissions, aimed as an open Confluence/Notion-style team knowledge base."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "793705123521bbce4e5de9589a0a2d444921cd73",
+      "checkedAt": "2026-12-30T22:44:53.388Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  Th",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting started\n\nTo get started with Docmost, please refer to our [documentation](https://docmost.com/docs) or try our [cloud version](https://docmost.com/pricing) .\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T19:27:49Z",
+    "homepage": "https://docmost.com",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:zettlr/zettlr",
+    "name": "Zettlr",
+    "title": "A Markdown workbench for long-form and academic writing with Zettelkasten links,",
+    "description": "A Markdown workbench for long-form and academic writing with Zettelkasten links, Zotero/JabRef citations, and Pandoc export to PDF, Word, and LaTeX.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "Zettlr/Zettlr",
+    "source": "https://github.com/Zettlr/Zettlr",
+    "origin": "github",
+    "keywords": [
+      "desktop",
+      "docx",
+      "electron",
+      "html",
+      "languages",
+      "libreoffice",
+      "linux",
+      "macos",
+      "markdown",
+      "nodejs",
+      "office",
+      "offline",
+      "pandoc",
+      "pdf",
+      "productivity",
+      "windows",
+      "zettlr"
+    ],
+    "possibilities": [
+      "A Markdown workbench for long-form and academic writing with Zettelkasten links, Zotero/JabRef citations, and Pandoc export to PDF, Word, and LaTeX."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "GPL-3.0",
+    "vetted": true,
+    "kind": "library",
+    "effort": "install",
+    "developerOnly": true,
+    "evidence": {
+      "revision": "20f54980b04e61cc6a36571a9615f16d171c697a",
+      "checkedAt": "2026-12-30T22:44:55.258Z",
+      "license": "GPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU GENERAL PUBLIC LICENSE\n   Version 3, 29 June 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n        Preamble\n\nThe GNU General Public License is a free, copyleft license",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Getting Started\n\n[Download the latest release](https://www.zettlr.com/download/) and install it\nas you would any other app. Currently supported are macOS, Windows, and most\nLinux distributions.\n\nOn our website and here on GitHub, we provide a set of installers for the most\ncommon use-cases. We provide both 64-bit installers as well as installers for\nARM systems (called \"Apple Silicon\" in the macOS ecosystem). 32-bit is not\nsupported. We offer the following binaries directly:\n\n* macOS (Intel and Apple Silicon)\n* Windows (x64)\n* Debian/Ubuntu (x64 and ARM) \n* Fedora/Red Hat (x64 and ARM)\n* AppImage (x64 and ARM)\n\nThanks to our community, we can also offer you a variety of other setup\nopportunities via package managers:\n\n* [Homebrew (macOS)](https://formulae.brew.sh/cask/zettlr)\n* [Aptitude (Ubuntu/Debian)](https://apt.zettlr.com)\n* [Flathub (Linux)](https://flathub.org/apps/details/com.zettlr.Zettlr)\n* [WinGet (Windows)](https://winstall.app/apps/Zettlr.Zettlr)\n* [Chocolatey (Windows)](https://community.chocolatey.org/packages/zettlr/)\n* [Arch Linux](https://wiki.archlinux.org/title/Zettlr)\n\nAll other [platforms that Electron supports](https://www.electronjs.org/docs/latest/development/build-instructions-gn#platform-prerequisites)\nare supported as well, but you will need to build the app yourself.\n\n> [!TIP]\n> Zettlr is fully supported by community donations. You can donate once, or\n> monthly. [Learn more on our website](https://www.zettlr.com/supporters).\n> Thank you!\n\nAfter you have installed Zettlr, [head over to our documentation](https://docs.zettlr.com/)\nto get to know Zettlr. The app ships with a small tutorial which covers the basics.\n\nIf you are new to Zettlr, refer to our\n[first time users guide](https://docs.zettlr.com/en/first-time-users/first-steps/).\nYou m",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-29T02:37:32Z",
+    "homepage": "https://www.zettlr.com",
+    "defaultBranch": "develop",
+    "thumbnail": {
+      "url": "https://raw.githubusercontent.com/Zettlr/Zettlr/20f54980b04e61cc6a36571a9615f16d171c697a/resources/screenshots/zettlr_view.png",
+      "creditUrl": "https://github.com/Zettlr/Zettlr/blob/20f54980b04e61cc6a36571a9615f16d171c697a/README.md",
+      "creditLabel": "Screenshot · Zettlr/Zettlr",
+      "kind": "screenshot"
+    },
+    "platformHints": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
+  },
+  {
+    "id": "github:meta/docusaurus",
+    "name": "docusaurus",
+    "title": "A React + Markdown site generator for versioned product documentation, blogs, and",
+    "description": "A React + Markdown site generator for versioned product documentation, blogs, and searchable public docs sites.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "meta/docusaurus",
+    "source": "https://github.com/meta/docusaurus",
+    "origin": "github",
+    "keywords": [
+      "documentation",
+      "hacktoberfest",
+      "javascript",
+      "open-source",
+      "react",
+      "website"
+    ],
+    "possibilities": [
+      "A React + Markdown site generator for versioned product documentation, blogs, and searchable public docs sites."
+    ],
+    "requirements": "Pinned license is dual, custom, or unrecognized — read the license file(s) before reuse. Follow the README setup.",
+    "license": null,
+    "vetted": true,
+    "kind": "software",
+    "effort": "unknown",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "bcf897286ce6c5a834f8735464f89c20532af552",
+      "checkedAt": "2026-12-30T22:44:56.250Z",
+      "license": null,
+      "licensePath": "LICENSE",
+      "additionalLicensePaths": [
+        "LICENSE-docs"
+      ],
+      "licenseStatus": "dual-or-multi-file",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) Facebook, Inc. and its affiliates.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, mer",
+      "readmePath": "README.md",
+      "readmeExcerpt": "## Installation\n\nUse the initialization CLI to create your site:\n\n```bash\nnpm init docusaurus@latest\n```\n\n[Read the docs](https://docusaurus.io/docs/installation) for any further information.\n",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T20:15:03Z",
+    "homepage": "https://docusaurus.io",
+    "defaultBranch": "main"
+  },
+  {
+    "id": "github:requarks/wiki",
+    "name": "wiki",
+    "title": "A self-hosted wiki with Markdown, multiple storage backends, and a modern admin UI for",
+    "description": "A self-hosted wiki with Markdown, multiple storage backends, and a modern admin UI for team manuals and public knowledge bases.",
+    "category": "Writing, Publishing & Knowledge",
+    "categoryIds": [
+      "writing"
+    ],
+    "art": "notes",
+    "repo": "requarks/wiki",
+    "source": "https://github.com/requarks/wiki",
+    "origin": "github",
+    "keywords": [
+      "cross-platform",
+      "documentation",
+      "git",
+      "markdown",
+      "nodejs",
+      "open-source",
+      "wiki"
+    ],
+    "possibilities": [
+      "A self-hosted wiki with Markdown, multiple storage backends, and a modern admin UI for team manuals and public knowledge bases."
+    ],
+    "requirements": "Follow the README setup.",
+    "license": "AGPL-3.0",
+    "vetted": true,
+    "kind": "software",
+    "effort": "server",
+    "developerOnly": false,
+    "evidence": {
+      "revision": "e047e5209b2d1a408da65777f7a44546ab5c78d7",
+      "checkedAt": "2026-12-30T22:44:54.249Z",
+      "license": "AGPL-3.0",
+      "licensePath": "LICENSE",
+      "licenseStatus": "single-spdx",
+      "licenseExcerpt": "GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The",
+      "readmePath": "README.md",
+      "readmeExcerpt": "<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://static.requarks.io/logo/wikijs-full-darktheme.svg\">\n  <img alt=\"Wiki.js\" src=\"https://static.requarks.io/logo/wikijs-full.svg\" width=\"600\">\n</picture>\n\n![GitHub Release](https://img.shields.io/github/v/release/requarks/wiki?style=flat&logo=wiki.js&cacheSeconds=300)\n[![License](https://img.shields.io/badge/license-AGPLv3-blue.svg?style=flat)](https://github.com/requarks/wiki/blob/master/LICENSE)\n[![GitHub Sponsors](https://img.shields.io/github/sponsors/ngpixel?logo=github&color=ea4aaa)](https://github.com/users/NGPixel/sponsorship)\n[![Open Collective backers and sponsors](https://img.shields.io/opencollective/all/wikijs?label=backers&color=218bff&logo=opencollective&logoColor=white)](https://opencollective.com/wikijs)  \n[![Chat on Discord](https://img.shields.io/badge/discord-join-8D96F6.svg?style=flat&logo=discord&logoColor=white)](https://discord.gg/rcxt9QS2jd)\n[![Follow on Bluesky](https://img.shields.io/badge/bluesky-%40js.wiki-blue.svg?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/js.wiki)\n[![Follow on Telegram](https://img.shields.io/badge/telegram-%40wiki__js-blue.svg?style=flat&logo=telegram)](https://t.me/wiki_js)\n[![Reddit](https://img.shields.io/badge/reddit-%2Fr%2Fwikijs-orange?logo=reddit&logoColor=white)](https://www.reddit.com/r/wikijs/)\n\n##### Next Generation Open Source Wiki\n\n</div>\n\n- **[Official Website](https://js.wiki)**\n- **[Documentation](https://docs.js.wiki)**\n- [Requirements](https://docs.js.wiki/setup/requirements)\n- [Installation](https://docs.js.wiki/setup/installation)\n- [Changelog](https://github.com/requarks/wiki/releases)\n- [Feature Requests](https://feedback.js.wiki/)\n- Chat with us on [Discord](https://discord.gg/rcxt9QS2",
+      "retrievalMode": "ref-and-raw"
+    },
+    "updatedAt": "2026-12-30T22:32:28Z",
+    "homepage": "https://js.wiki",
+    "defaultBranch": "scarlett"
   }
 ];

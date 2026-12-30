@@ -3,6 +3,7 @@
 ## Unreleased: pre-testing hardening
 
 ### Explore
+- Catalog bolster (2026-12-30) added 251 inspected Explore cards across all 17 categories (art, music, video, photography, writing, games, physical making, home, privacy, community, learn, science, AI, business, assets, experimental, accessibility).
 - The live site opens on Explore (shelves and screenshots). Source board is still in the menu.
 - Share pages: the OpenSorts mark opens that project on Explore. Discover and Export stay green and are italic; hyphens are white (including the social image).
 - Share links for X and other social apps now put Open Graph and Twitter tags in the real document head, so preview cards can load. The React share page still streams metadata in the body (a Vinext limit); crawlers are sent a separate HTML card instead. Share images are cached as public PNGs so X can mirror them. Hosted share links use `/share/github/owner/repo` (and the matching `.png`) instead of a query string. Share PNG/HTML responses drop Vinext `Vary` and CSP headers that blocked X’s image proxy, and Share on X puts the link on the first line of the draft.
